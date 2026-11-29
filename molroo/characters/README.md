@@ -60,3 +60,10 @@ The component CC0 notice is not a blanket license for the entire character. Stag
 Father v003 uses a regenerated body with a narrow neck and the adjusted head placement. It uses separate Body and Head meshes, fitted to the shared KayKit Medium rig with 21 joints and hand sockets. The GLB contains 209,970 triangles, two embedded 1024×1024 maps, and zero embedded clips. The thumbnail renders shared Idle_A at 0.3s.
 
 External playback matched the recombined library across 544 sampled poses. Walking_C soles reached about 69mm below ground in samples. Full deformation quality and continuous collision are unverified.
+
+
+## Long hair cardigan
+
+- Source: `handmade-assets/assets/models/characters/full/long-hair-cardigan/v003/model.glb`. The [distribution GLB](long-hair-cardigan.glb) removes the eight embedded clips and preserves the source meshes, skin, hand sockets and five embedded base-color textures. The [512px preview](long-hair-cardigan.png) is the source v005 three-quarter bind-pose render.
+- Three.js loaded the model and bound all tracks of the 29 clips used by Meta's shared character and battle playback. The sampled skinned vertices moved and stayed finite in each clip. The source's eight embedded clips also passed those checks before stripping.
+- Across 21 samples per shared clip, edges at least 1 mm long stretched up to 2.97× in Walking_A, 3.26× in sit_floor and 3.31× in Lie_StandUp. This sampled check leaves continuous clipping and in-scene contact unverified.

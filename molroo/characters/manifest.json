@@ -1,7 +1,7 @@
 {
   "namespace": "molroo/characters",
   "format": "GLB",
-  "count": 4,
+  "count": 5,
   "assets": [
     {
       "id": "bob-coat",
@@ -468,6 +468,48 @@
         "Walking_C sampled soles reach about 69mm below ground",
         "Continuous collision and full deformation quality are unverified"
       ],
+      "notices": [
+        "licenses/License-KayKit.txt",
+        "licenses/License-Hunyuan3D-2.0.txt",
+        "licenses/NOTICE-Hunyuan3D-2.0.txt"
+      ]
+    },
+    {
+      "id": "long-hair-cardigan",
+      "file": "long-hair-cardigan.glb",
+      "preview": "long-hair-cardigan.png",
+      "source_project": "handmade-assets",
+      "source_path": "assets/models/characters/full/long-hair-cardigan/v003/model.glb",
+      "source_version": "v003",
+      "bytes": 9957184,
+      "sha256": "f3d2c88a0ac5ad8176cfef51ecc7136a2fe4e97d4a96f3da8df5e7644f389c9f",
+      "triangles": 178516,
+      "vertices": 103027,
+      "meshes": [
+        "Body",
+        "Head"
+      ],
+      "units": "metres",
+      "up_axis": "+Y",
+      "forward_axis": "+Z",
+      "bind_height_m": 2.047,
+      "rig": {
+        "family": "KayKit Rig_Medium",
+        "skin_joints": 21,
+        "sockets": [
+          "handslot.l",
+          "handslot.r"
+        ]
+      },
+      "animations": [],
+      "preview_size_px": [
+        512,
+        512
+      ],
+      "textures": {
+        "embedded_base_color_maps": 5
+      },
+      "shared_animations": "../animations/kaykit-medium.glb",
       "notices": [
         "licenses/License-KayKit.txt",
         "licenses/License-Hunyuan3D-2.0.txt",
