@@ -19,3 +19,5 @@ meta 저장소 `node scripts/earth.mjs <signboard|flagpole|boat>` → 3d-maker `
 `flags/space.webp` (added 2026-11-28): 768×512, 우주 (나로 우주센터) 푯말의 깃발. 국기가 아니라 meta에서 PIL로 그린 것(남색 밤하늘·고리 두른 지구·별).
 
 `flags/brazil.webp` (added 2026-11-29): 731×512, converted from the same set's br.svg (아마존 푯말).
+
+`flags/morocco.webp`, `flags/india.webp` (added 2026-11-29): 768×512, the 모로코·인도 signposts' flags. Drawn in PIL from the flags' official geometry by meta `scripts/earth-flags.py` (not from the SVG set).
