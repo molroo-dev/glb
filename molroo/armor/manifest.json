@@ -1,0 +1,150 @@
+{
+  "namespace": "molroo/armor",
+  "count": 8,
+  "assets": [
+    {
+      "tier": "basic",
+      "role": "body",
+      "file": "basic-body.glb",
+      "source_path": "assets/models/characters/parts/body/basic-armor/v016/model.glb",
+      "bytes": 8948100,
+      "sha256": "fb34b8a336b4dbd238f079d63944a4e2f1ba3631f4eb768fb9d814853d80a647",
+      "verification": {
+        "inspect": {
+          "issues": [],
+          "warnings": []
+        },
+        "texture-inspect": {
+          "issues": [],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "tier": "basic",
+      "role": "drop",
+      "file": "basic-drop.glb",
+      "source_path": "assets/models/props/armor-drops/basic/v004/model.glb",
+      "bytes": 1946892,
+      "sha256": "762810b4463117bfd1fc6792a34facea7d95eadc4cf37c69fec09be952cf500f",
+      "verification": {
+        "inspect": {
+          "issues": [],
+          "warnings": []
+        },
+        "texture-inspect": {
+          "issues": [],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "tier": "rare",
+      "role": "body",
+      "file": "rare-body.glb",
+      "source_path": "assets/models/characters/parts/body/rare-armor/v001/painted/model.glb",
+      "bytes": 9253540,
+      "sha256": "eb39833cd67bdcb1c0e26fa5fc73576c6c7ffc26db6157f4af478d52a4d744b7",
+      "verification": {
+        "inspect": {
+          "issues": [],
+          "warnings": []
+        },
+        "texture-inspect": {
+          "issues": [],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "tier": "rare",
+      "role": "drop",
+      "file": "rare-drop.glb",
+      "source_path": "assets/models/props/armor-drops/rare/v003/model.glb",
+      "bytes": 2062296,
+      "sha256": "4c15d5ae5e01ea167b77ca5aec58e81779a08e26a1275f12247409bedbdde6e0",
+      "verification": {
+        "inspect": {
+          "issues": [],
+          "warnings": []
+        },
+        "texture-inspect": {
+          "issues": [],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "tier": "epic",
+      "role": "body",
+      "file": "epic-body.glb",
+      "source_path": "assets/models/characters/parts/body/epic-armor/v001/painted/model.glb",
+      "bytes": 9032324,
+      "sha256": "2f60a7b1e2e0ec05ebf2206d6fab0f748303f28f173d4c6dad5818d1bc3798ff",
+      "verification": {
+        "inspect": {
+          "issues": [],
+          "warnings": []
+        },
+        "texture-inspect": {
+          "issues": [],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "tier": "epic",
+      "role": "drop",
+      "file": "epic-drop.glb",
+      "source_path": "assets/models/props/armor-drops/epic/v003/model.glb",
+      "bytes": 1892624,
+      "sha256": "d1ae4066e062233cff9b9328bdd2d93720d3f288bea013dbd0b095affbf6afd1",
+      "verification": {
+        "inspect": {
+          "issues": [],
+          "warnings": []
+        },
+        "texture-inspect": {
+          "issues": [],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "tier": "legendary",
+      "role": "body",
+      "file": "legendary-body.glb",
+      "source_path": "assets/models/characters/parts/body/legendary-armor/v001/painted/model.glb",
+      "bytes": 9416156,
+      "sha256": "924cd3afa1af1b5e0c86655580470beb88c1b405faceb1f47aa031d457eef2b5",
+      "verification": {
+        "inspect": {
+          "issues": [],
+          "warnings": []
+        },
+        "texture-inspect": {
+          "issues": [],
+          "warnings": []
+        }
+      }
+    },
+    {
+      "tier": "legendary",
+      "role": "drop",
+      "file": "legendary-drop.glb",
+      "source_path": "assets/models/props/armor-drops/legendary/v005/model.glb",
+      "bytes": 1773896,
+      "sha256": "41d6ab65b7f5d3b6d58c913bf25d70d495b9fd1f5e34c120e0795480b9abeac2",
+      "verification": {
+        "inspect": {
+          "issues": [],
+          "warnings": []
+        },
+        "texture-inspect": {
+          "issues": [],
+          "warnings": []
+        }
+      }
+    }
+  ]
+}
