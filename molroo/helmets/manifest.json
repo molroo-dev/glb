@@ -1,6 +1,6 @@
 {
   "namespace": "molroo/helmets",
-  "count": 8,
+  "count": 12,
   "assets": [
     {
       "tier": "basic",
@@ -65,6 +65,42 @@
       "source_path": "assets/models/props/helmet-drops/legendary-helmet/v002/paint/painted-static.glb",
       "bytes": 1925828,
       "sha256": "38acc04257c43a15efe384424a259707d2b25221d95c78ea0ca7f2871f254052"
+    },
+    {
+      "tier": "basic",
+      "role": "head",
+      "variant": "female",
+      "file": "basic-female-head.glb",
+      "source_path": "assets/models/characters/parts/head/bob-coat-basic-helmet/v002/paint/painted-static.glb",
+      "bytes": 1978060,
+      "sha256": "70e4c898bc8bc771daa5cae0fb13aaf78fca43f585c81536544d9ee6f064bdd4"
+    },
+    {
+      "tier": "rare",
+      "role": "head",
+      "variant": "female",
+      "file": "rare-female-head.glb",
+      "source_path": "assets/models/characters/parts/head/bob-coat-rare-helmet/v003/model.glb",
+      "bytes": 2189888,
+      "sha256": "3193b4c917f822384f59ca973263a9d1625de18bb2e45bf939670b532099f5f0"
+    },
+    {
+      "tier": "epic",
+      "role": "head",
+      "variant": "female",
+      "file": "epic-female-head.glb",
+      "source_path": "assets/models/characters/parts/head/bob-coat-epic-helmet/v002/paint/painted-static.glb",
+      "bytes": 2106864,
+      "sha256": "68ba4a4c5ec7c0da246f11b3c241f721284dd1461f2e2ffaa5ad903b33421287"
+    },
+    {
+      "tier": "legendary",
+      "role": "head",
+      "variant": "female",
+      "file": "legendary-female-head.glb",
+      "source_path": "assets/models/characters/parts/head/bob-coat-legendary-helmet/v002/paint/painted-static.glb",
+      "bytes": 2095564,
+      "sha256": "c949151143282905196ee55a5d25c61b17b03ce2cdcb10c09b770946ddb46456"
     }
   ]
 }
