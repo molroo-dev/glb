@@ -6,9 +6,9 @@
       "tier": "basic",
       "role": "body",
       "file": "basic-body.glb",
-      "source_path": "assets/models/characters/parts/body/basic-armor/v018/model.blend",
+      "source_path": "assets/models/characters/parts/body/basic-armor/v019/model.blend",
       "bytes": 4884312,
-      "sha256": "b4c7afe8e20f56d8fdb7e8e7c7e0a56800ae96bc29b5f3698b6398b694b4ffa3",
+      "sha256": "510a0d64b3e06317754b2030d57eb684ae5de394e1bf1316747f346e52caa5cf",
       "verification": {
         "inspect": {
           "issues": [],
@@ -44,9 +44,9 @@
       "tier": "rare",
       "role": "body",
       "file": "rare-body.glb",
-      "source_path": "assets/models/characters/parts/body/rare-armor/v003/model.blend",
+      "source_path": "assets/models/characters/parts/body/rare-armor/v004/model.blend",
       "bytes": 5227912,
-      "sha256": "d960161861bf1980512ec6140ea5cb6b3c6db46b170611516e54f0f508454de9",
+      "sha256": "7f8e4187b660417291e1a633db691a38c2a989d026c99e251ec01f5c3004d16f",
       "verification": {
         "inspect": {
           "issues": [],
@@ -82,9 +82,9 @@
       "tier": "epic",
       "role": "body",
       "file": "epic-body.glb",
-      "source_path": "assets/models/characters/parts/body/epic-armor/v003/model.blend",
+      "source_path": "assets/models/characters/parts/body/epic-armor/v004/model.blend",
       "bytes": 4977264,
-      "sha256": "c99073975b2b02b83e1562d96aa68ba44d5842db014c82189b573afc7a2c7c18",
+      "sha256": "7071efe48d1ea6b9b79091387715fc8e9196b7565335d2db5aa3ed2255c08b70",
       "verification": {
         "inspect": {
           "issues": [],
@@ -120,9 +120,9 @@
       "tier": "legendary",
       "role": "body",
       "file": "legendary-body.glb",
-      "source_path": "assets/models/characters/parts/body/legendary-armor/v003/model.blend",
+      "source_path": "assets/models/characters/parts/body/legendary-armor/v004/model.blend",
       "bytes": 5417784,
-      "sha256": "41ab5db44670f0a0ca05bd97f9255f0c969073d91e45a4f84ddf141c5c422e4d",
+      "sha256": "31f0b19640e3021e7e283c02f844710f485d0fb2ad829f2040bdde2b95418dc9",
       "verification": {
         "inspect": {
           "issues": [],
