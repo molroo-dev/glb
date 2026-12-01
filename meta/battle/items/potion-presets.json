@@ -1,0 +1,13 @@
+{
+  "liquidMesh": "Potion_Liquid",
+  "default": "red",
+  "presets": {
+    "red": {"color": "#D61C34", "roughness": 0.24},
+    "blue": {"color": "#1556D8", "roughness": 0.24},
+    "green": {"color": "#38A927", "roughness": 0.24},
+    "orange": {"color": "#F17413", "roughness": 0.24},
+    "purple": {"color": "#792FC5", "roughness": 0.24},
+    "white": {"color": "#EEE9DA", "roughness": 0.36},
+    "yellow": {"color": "#EFD414", "roughness": 0.24}
+  }
+}

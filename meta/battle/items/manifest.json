@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "potion": {
+    "basic": "potion-basic.glb",
+    "intermediate": "potion-intermediate.glb",
+    "advanced": "potion-advanced.glb",
+    "presets": "potion-presets.json"
+  },
+  "scroll": {
+    "model": "spell-scroll.glb",
+    "presets": "scroll-presets.json"
+  },
+  "sha256": {
+    "potion-advanced.glb": "e49afd8a37677b0c3ff46689e8005629d24e7b57e885f1b91ed6f7cd393cdc26",
+    "potion-basic.glb": "b622931210f76720adf80e81e696ae0522618a54d47250f7d742f5f187195194",
+    "potion-intermediate.glb": "03fea103c76746b695129199f19aac606d6d38af08f4e00f6f6f42768b23a4e0",
+    "potion-presets.json": "7f6668fc825ceac4101f969c3636b67f71f38b8c8dde8d2e552f3b1c078870ab",
+    "scroll-presets.json": "2e59afc1cd6717a82ee75897b998e965962295337d7afdc684fd962584e75268",
+    "spell-scroll.glb": "9df28dc533525e27ba4c6df2f046e3f612691971097339dc23d681c0b8a71fbe"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "cordMesh": "Scroll_Cord",
+  "default": "red",
+  "presets": {
+    "red": {"color": "#891D28", "roughness": 0.78},
+    "blue": {"color": "#2657A0", "roughness": 0.78},
+    "green": {"color": "#53762A", "roughness": 0.78}
+  }
+}
