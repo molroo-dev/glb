@@ -1,0 +1,70 @@
+{
+  "namespace": "molroo/helmets",
+  "count": 8,
+  "assets": [
+    {
+      "tier": "basic",
+      "role": "head",
+      "file": "basic-head.glb",
+      "source_path": "assets/models/characters/parts/head/basic-helmet/v002/paint/painted-static.glb",
+      "bytes": 1874456,
+      "sha256": "ae063adb590099ac4871b0248bf218a538e4cc589812ca68d8ed3c684cc77b5c"
+    },
+    {
+      "tier": "basic",
+      "role": "drop",
+      "file": "basic-drop.glb",
+      "source_path": "assets/models/props/helmet-drops/basic-helmet/v002/paint/painted-static.glb",
+      "bytes": 1812664,
+      "sha256": "1659798628b68f5a8b75201a393f26b28b01d303d96f84d6d9941204498df622"
+    },
+    {
+      "tier": "rare",
+      "role": "head",
+      "file": "rare-head.glb",
+      "source_path": "assets/models/characters/parts/head/rare-helmet/v002/paint/painted-static.glb",
+      "bytes": 2430100,
+      "sha256": "a373199bd2eb66084b61dec7979a6422bb6b231d79b271fa0f364ab0f396a9f1"
+    },
+    {
+      "tier": "rare",
+      "role": "drop",
+      "file": "rare-drop.glb",
+      "source_path": "assets/models/props/helmet-drops/rare-helmet/v002/paint/painted-static.glb",
+      "bytes": 2386012,
+      "sha256": "26b0cc56a24699166e37ac59285c5f9c8abaed7381a2846b30de6076b2611f68"
+    },
+    {
+      "tier": "epic",
+      "role": "head",
+      "file": "epic-head.glb",
+      "source_path": "assets/models/characters/parts/head/epic-helmet/v002/paint/painted-static.glb",
+      "bytes": 2056440,
+      "sha256": "34d0556091ca3e3f337ffc504652ce5b7ad145c89b05e5c51f645d11c8ede619"
+    },
+    {
+      "tier": "epic",
+      "role": "drop",
+      "file": "epic-drop.glb",
+      "source_path": "assets/models/props/helmet-drops/epic-helmet/v002/paint/painted-static.glb",
+      "bytes": 1815880,
+      "sha256": "ff16a0887bbdfba0297432cd85e043c93293e40d41945bee4c892676493319a0"
+    },
+    {
+      "tier": "legendary",
+      "role": "head",
+      "file": "legendary-head.glb",
+      "source_path": "assets/models/characters/parts/head/legendary-helmet/v002/paint/painted-static.glb",
+      "bytes": 2110088,
+      "sha256": "0ed1cdd36e282702031171358b973cb941a6718f670ed967d6a3bfa4b1f29d20"
+    },
+    {
+      "tier": "legendary",
+      "role": "drop",
+      "file": "legendary-drop.glb",
+      "source_path": "assets/models/props/helmet-drops/legendary-helmet/v002/paint/painted-static.glb",
+      "bytes": 1925828,
+      "sha256": "38acc04257c43a15efe384424a259707d2b25221d95c78ea0ca7f2871f254052"
+    }
+  ]
+}
