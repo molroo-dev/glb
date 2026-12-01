@@ -7,8 +7,8 @@
       "role": "body",
       "file": "basic-body.glb",
       "source_path": "assets/models/characters/parts/body/basic-armor/v016/model.glb",
-      "bytes": 8965604,
-      "sha256": "eea177cc046883eef1b96be3c78e40a04fbb618e5ca189156f4a0ff148c50bb0",
+      "bytes": 8965600,
+      "sha256": "48620789849291d4b1fcf00fd558e7516036c46c3190222437611c8b95ac03bf",
       "verification": {
         "inspect": {
           "issues": [],
@@ -45,8 +45,8 @@
       "role": "body",
       "file": "rare-body.glb",
       "source_path": "assets/models/characters/parts/body/rare-armor/v001/painted/model.glb",
-      "bytes": 9271040,
-      "sha256": "fe94fed348b05bbbdd85577f9488d5bdef4dd623541562bdf7ccdc9e39f40164",
+      "bytes": 9271036,
+      "sha256": "0a3e376f3e98127b07b55bd9a92e34a618196510bfc48840a8307013e8ae01a7",
       "verification": {
         "inspect": {
           "issues": [],
@@ -83,8 +83,8 @@
       "role": "body",
       "file": "epic-body.glb",
       "source_path": "assets/models/characters/parts/body/epic-armor/v001/painted/model.glb",
-      "bytes": 9049828,
-      "sha256": "059c06879ae23f233de90c3b8866588e95fa137059b64ce777b11ed82ed4459a",
+      "bytes": 9049824,
+      "sha256": "464a2edf08f38e79577a63c23af2c47d448c241f2030ecaceef66e4286d24717",
       "verification": {
         "inspect": {
           "issues": [],
@@ -122,7 +122,7 @@
       "file": "legendary-body.glb",
       "source_path": "assets/models/characters/parts/body/legendary-armor/v001/painted/model.glb",
       "bytes": 9433656,
-      "sha256": "6ec3e6430d5e7d2cbcbefc31c9ee58e6f1f76a7b6db1e4d57a6ed5dba24d1071",
+      "sha256": "425faa35cd319825c58b119223aa5d36b698dd346bd4ad36a49b93384afb692c",
       "verification": {
         "inspect": {
           "issues": [],
