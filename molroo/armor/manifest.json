@@ -6,9 +6,9 @@
       "tier": "basic",
       "role": "body",
       "file": "basic-body.glb",
-      "source_path": "assets/models/characters/parts/body/basic-armor/v016/model.glb",
-      "bytes": 8965600,
-      "sha256": "48620789849291d4b1fcf00fd558e7516036c46c3190222437611c8b95ac03bf",
+      "source_path": "assets/models/characters/parts/body/basic-armor/v018/model.blend",
+      "bytes": 4884312,
+      "sha256": "b4c7afe8e20f56d8fdb7e8e7c7e0a56800ae96bc29b5f3698b6398b694b4ffa3",
       "verification": {
         "inspect": {
           "issues": [],
@@ -44,9 +44,9 @@
       "tier": "rare",
       "role": "body",
       "file": "rare-body.glb",
-      "source_path": "assets/models/characters/parts/body/rare-armor/v001/painted/model.glb",
-      "bytes": 9271036,
-      "sha256": "0a3e376f3e98127b07b55bd9a92e34a618196510bfc48840a8307013e8ae01a7",
+      "source_path": "assets/models/characters/parts/body/rare-armor/v003/model.blend",
+      "bytes": 5227912,
+      "sha256": "d960161861bf1980512ec6140ea5cb6b3c6db46b170611516e54f0f508454de9",
       "verification": {
         "inspect": {
           "issues": [],
@@ -82,9 +82,9 @@
       "tier": "epic",
       "role": "body",
       "file": "epic-body.glb",
-      "source_path": "assets/models/characters/parts/body/epic-armor/v001/painted/model.glb",
-      "bytes": 9049824,
-      "sha256": "464a2edf08f38e79577a63c23af2c47d448c241f2030ecaceef66e4286d24717",
+      "source_path": "assets/models/characters/parts/body/epic-armor/v003/model.blend",
+      "bytes": 4977264,
+      "sha256": "c99073975b2b02b83e1562d96aa68ba44d5842db014c82189b573afc7a2c7c18",
       "verification": {
         "inspect": {
           "issues": [],
@@ -120,9 +120,9 @@
       "tier": "legendary",
       "role": "body",
       "file": "legendary-body.glb",
-      "source_path": "assets/models/characters/parts/body/legendary-armor/v001/painted/model.glb",
-      "bytes": 9433656,
-      "sha256": "425faa35cd319825c58b119223aa5d36b698dd346bd4ad36a49b93384afb692c",
+      "source_path": "assets/models/characters/parts/body/legendary-armor/v003/model.blend",
+      "bytes": 5417784,
+      "sha256": "41ab5db44670f0a0ca05bd97f9255f0c969073d91e45a4f84ddf141c5c422e4d",
       "verification": {
         "inspect": {
           "issues": [],

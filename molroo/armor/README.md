@@ -14,3 +14,5 @@ Bodies use KayKit Rig_Medium with 21 joints, embedded 1024px color and no embedd
 All eight staged GLBs passed structure and texture checks. Three.js loaded, attached, animated and detached the four bodies for each of the five Molroo avatars. The neck update was also checked in the browser on Mom with rare armor from four angles. Continuous clearance across all animations was not tested. Source production and motion limits are described in the handmade-assets source folders listed in the manifest.
 
 Licenses and notices are shared with [Molroo characters](../characters/README.md#sources-and-notices).
+
+The body revisions from Blender include recessed collar interiors and localized hand shape and color cleanup. The exported bodies use the existing inverse bind matrices, hand sockets, and ArmorNeck meshes. Three.js attachment, walking, and detachment were rechecked on all 20 avatar and tier combinations.
