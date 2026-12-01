@@ -431,10 +431,10 @@
       "file": "father.glb",
       "preview": "father.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/father/v005/model.glb",
-      "source_version": "v005",
+      "source_path": "assets/models/characters/full/father/v006/model.glb",
+      "source_version": "v006",
       "bytes": 9639060,
-      "sha256": "7697992fe71ef4febb1a9efe2afe88d9b18d053eedd8c3b28c4f70a32c3393eb",
+      "sha256": "112ee5805879b20a0f63b83f2fd7db10d52583e1d9fbb08b2522348214e91d5b",
       "triangles": 209970,
       "vertices": 120173,
       "meshes": [

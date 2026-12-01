@@ -57,7 +57,7 @@ The component CC0 notice is not a blanket license for the entire character. Stag
 
 ## Father
 
-Father v005 blends the nose skin tone using the existing atlas, building on the hair and nose profile fixes from v004. It uses separate Body and Head meshes, fitted to the shared KayKit Medium rig with 21 joints and hand sockets. The GLB contains 209,970 triangles, two embedded 1024×1024 maps, and zero embedded clips. The thumbnail renders shared Idle_A at 0.3s.
+Father v006 removes the upper nose's dark UV patch, building on v005's nose skin tone correction. It uses separate Body and Head meshes, fitted to the shared KayKit Medium rig with 21 joints and hand sockets. The GLB contains 209,970 triangles, two embedded 1024×1024 maps, and zero embedded clips. The thumbnail renders shared Idle_A at 0.3s.
 
 External playback matched the recombined library across 544 sampled poses. Walking_C soles reached about 69mm below ground in samples. Full deformation quality and continuous collision are unverified.
 
