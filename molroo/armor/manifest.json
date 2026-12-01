@@ -7,8 +7,8 @@
       "role": "body",
       "file": "basic-body.glb",
       "source_path": "assets/models/characters/parts/body/basic-armor/v016/model.glb",
-      "bytes": 8948100,
-      "sha256": "fb34b8a336b4dbd238f079d63944a4e2f1ba3631f4eb768fb9d814853d80a647",
+      "bytes": 8965604,
+      "sha256": "eea177cc046883eef1b96be3c78e40a04fbb618e5ca189156f4a0ff148c50bb0",
       "verification": {
         "inspect": {
           "issues": [],
@@ -18,7 +18,9 @@
           "issues": [],
           "warnings": []
         }
-      }
+      },
+      "neck_recipe": "scripts/add-armor-neck.mjs",
+      "neck_input": "molroo/characters/boy.glb@eda2bb6f2fe0afc92db4617f510cbcafc8fd2be8"
     },
     {
       "tier": "basic",
@@ -43,8 +45,8 @@
       "role": "body",
       "file": "rare-body.glb",
       "source_path": "assets/models/characters/parts/body/rare-armor/v001/painted/model.glb",
-      "bytes": 9253540,
-      "sha256": "eb39833cd67bdcb1c0e26fa5fc73576c6c7ffc26db6157f4af478d52a4d744b7",
+      "bytes": 9271040,
+      "sha256": "fe94fed348b05bbbdd85577f9488d5bdef4dd623541562bdf7ccdc9e39f40164",
       "verification": {
         "inspect": {
           "issues": [],
@@ -54,7 +56,9 @@
           "issues": [],
           "warnings": []
         }
-      }
+      },
+      "neck_recipe": "scripts/add-armor-neck.mjs",
+      "neck_input": "molroo/characters/boy.glb@eda2bb6f2fe0afc92db4617f510cbcafc8fd2be8"
     },
     {
       "tier": "rare",
@@ -79,8 +83,8 @@
       "role": "body",
       "file": "epic-body.glb",
       "source_path": "assets/models/characters/parts/body/epic-armor/v001/painted/model.glb",
-      "bytes": 9032324,
-      "sha256": "2f60a7b1e2e0ec05ebf2206d6fab0f748303f28f173d4c6dad5818d1bc3798ff",
+      "bytes": 9049828,
+      "sha256": "059c06879ae23f233de90c3b8866588e95fa137059b64ce777b11ed82ed4459a",
       "verification": {
         "inspect": {
           "issues": [],
@@ -90,7 +94,9 @@
           "issues": [],
           "warnings": []
         }
-      }
+      },
+      "neck_recipe": "scripts/add-armor-neck.mjs",
+      "neck_input": "molroo/characters/boy.glb@eda2bb6f2fe0afc92db4617f510cbcafc8fd2be8"
     },
     {
       "tier": "epic",
@@ -115,8 +121,8 @@
       "role": "body",
       "file": "legendary-body.glb",
       "source_path": "assets/models/characters/parts/body/legendary-armor/v001/painted/model.glb",
-      "bytes": 9416156,
-      "sha256": "924cd3afa1af1b5e0c86655580470beb88c1b405faceb1f47aa031d457eef2b5",
+      "bytes": 9433656,
+      "sha256": "6ec3e6430d5e7d2cbcbefc31c9ee58e6f1f76a7b6db1e4d57a6ed5dba24d1071",
       "verification": {
         "inspect": {
           "issues": [],
@@ -126,7 +132,9 @@
           "issues": [],
           "warnings": []
         }
-      }
+      },
+      "neck_recipe": "scripts/add-armor-neck.mjs",
+      "neck_input": "molroo/characters/boy.glb@eda2bb6f2fe0afc92db4617f510cbcafc8fd2be8"
     },
     {
       "tier": "legendary",
