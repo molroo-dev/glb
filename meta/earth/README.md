@@ -23,3 +23,5 @@ meta 저장소 `node scripts/earth.mjs <signboard|flagpole|boat>` → 3d-maker `
 `flags/morocco.webp`, `flags/india.webp` (added 2026-11-29): 768×512, the 모로코·인도 signposts' flags. Drawn in PIL from the flags' official geometry by meta `scripts/earth-flags.py` (not from the SVG set).
 
 `flags/namibia.webp`, `flags/turkmenistan.webp` (768×512) and `flags/tuvalu.webp` (768×384) (added 2026-12-04): converted from the same set's na.svg, tm.svg and tv.svg in headless Chromium. Their signposts were added without them, which broke /earth.
+
+`flags/peru.webp`, `flags/czechia.webp` (768×512), `flags/iceland.webp` (700×504, 18:25) and `flags/jordan.webp` (768×384) (added 2026-12-05): the 페루·체코·아이슬란드·요르단 signposts' flags, drawn in PIL from the flags' official geometry by meta `scripts/earth-flags.py peru czechia iceland jordan`. Peru's is the plain national flag (bandera nacional), without the state ensign's arms.
