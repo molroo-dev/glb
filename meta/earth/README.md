@@ -21,3 +21,5 @@ meta 저장소 `node scripts/earth.mjs <signboard|flagpole|boat>` → 3d-maker `
 `flags/brazil.webp` (added 2026-11-29): 731×512, converted from the same set's br.svg (아마존 푯말).
 
 `flags/morocco.webp`, `flags/india.webp` (added 2026-11-29): 768×512, the 모로코·인도 signposts' flags. Drawn in PIL from the flags' official geometry by meta `scripts/earth-flags.py` (not from the SVG set).
+
+`flags/namibia.webp`, `flags/turkmenistan.webp` (768×512) and `flags/tuvalu.webp` (768×384) (added 2026-12-04): converted from the same set's na.svg, tm.svg and tv.svg in headless Chromium. Their signposts were added without them, which broke /earth.
