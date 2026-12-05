@@ -15,6 +15,8 @@
 
 ## 원본·재현
 
+- 줄기 v002는 `handmade-assets/assets/models/vegetation/cherry-blossom/v002`에서 만든다. 수직을 지나는 줄기의 단면이 뒤집히면서 생기던 잘록함을 고정 기준축으로 없앴다. 기준 배포본 `da7b7644`의 꽃과 꽃술을 유지해 다시 압축했다. 세 나무를 Three.js Meshopt 로더로 디코딩해 재질별 삼각형 수, 전체 경계 상자와 퇴화 면 여부를 비교했다. 삼각형 수는 동일하고 경계 차이는 0.002m 이내이며 퇴화 면은 없었다.
+
 - 벚나무·꽃잎: `handmade-assets/assets/models/vegetation/cherry-blossom/v001` (`build.py`, `recipe.json`, Blender 5.3, 수동 편집 없음). gltfpack 1.3.0 `-cc -vp 16 -vn 10 -kn -km -ke -af 0 -ac`로 Meshopt 압축해 `EXT_meshopt_compression`이 필요하다. 삼각형 수는 원본과 같다.
 - 꽃 다듬기: v001의 꽃잎은 끝이 파인 삼각형 4장짜리 부채꼴이라 가까이서 뾰족한 조각처럼 보이고, 송이 가운데의 팔면체는 분홍 마름모로 보였다. meta 저장소 `node scripts/round-blossoms.mjs <이 디렉터리>`(`src/app/blossoms.ts`)가 꽃마다 꽃술(`Blossom-eye`)에서 다시 지어 둥글고 오목한 꽃잎 5장(각 6삼각형, 부드러운 법선)을 꽃 한 송이에 한 색으로 깔고 팔면체는 뺐다. 떨어지는 꽃잎도 같은 윤곽이다. 압축은 위와 같은 gltfpack 플래그.
 - 배·도리이·초롱·다리: meta 저장소 `scripts/sakura.mjs <boat|torii|lantern|bridge>` → 3d-maker `maker prop`. 레시피는 meta `assets/sakura-*.prop.json`. 압축하지 않았다.
