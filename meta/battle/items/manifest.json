@@ -16,6 +16,11 @@
     "potion-intermediate.glb": "03fea103c76746b695129199f19aac606d6d38af08f4e00f6f6f42768b23a4e0",
     "potion-presets.json": "7f6668fc825ceac4101f969c3636b67f71f38b8c8dde8d2e552f3b1c078870ab",
     "scroll-presets.json": "2e59afc1cd6717a82ee75897b998e965962295337d7afdc684fd962584e75268",
-    "spell-scroll.glb": "9df28dc533525e27ba4c6df2f046e3f612691971097339dc23d681c0b8a71fbe"
+    "spell-scroll.glb": "9df28dc533525e27ba4c6df2f046e3f612691971097339dc23d681c0b8a71fbe",
+    "spellbook.glb": "b14953cea62dad2123e92eb695046cab8478a4e1859b287a4fee499a72be8af7"
+  },
+  "spellbook": {
+    "model": "spellbook.glb",
+    "tint": "Book_Cover lerp 0.62 to #160f1c, Book_Gem = spell colour"
   }
 }
