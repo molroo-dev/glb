@@ -10,10 +10,10 @@
       "source_project": "handmade-assets",
       "source_path": "assets/models/characters/full/bob-coat/v033/model.glb",
       "source_version": "v033",
-      "bytes": 8259480,
-      "sha256": "01fa574973b5835060c32ab951ffbc5494df9501c23746211c281918f0648228",
-      "triangles": 180438,
-      "vertices": 103825,
+      "bytes": 3479932,
+      "sha256": "f52e45253f9025060dc1f962b9e976328776556deab03276563be30310995dd7",
+      "triangles": 40442,
+      "vertices": 29186,
       "meshes": [
         "Body",
         "Head",
@@ -109,7 +109,8 @@
         "grounding_reference": "bob-coat/v019"
       },
       "source_delivery_sha256": "a9cc5885c3685dff76230598e7729fcffeb26d3638f5b359ec7063a3d039210b",
-      "delivery_transform": "Skin v033 to the existing KayKit rig with continuous body/neck weights and single-joint head weights. Keep shared clips separate."
+      "delivery_transform": "Skin v033 to the existing KayKit rig with continuous body/neck weights and single-joint head weights. Keep shared clips separate.",
+      "reduction": "2026-12-05: head and body decimated to about 20,000 triangles each (handmade-assets validation/molroo-characters-distribution/v022); rig, weights, UVs, maps and shared-clip binding kept"
     },
     {
       "id": "boy",
@@ -118,10 +119,10 @@
       "source_project": "handmade-assets",
       "source_path": "assets/models/characters/full/boy/v008/model.glb",
       "source_version": "v008",
-      "bytes": 8981148,
-      "sha256": "d20b8e0166330c85213ccbb6fed470e9edd616c63f706af9267bd905de00fee8",
-      "triangles": 180444,
-      "vertices": 107506,
+      "bytes": 4102024,
+      "sha256": "ab71ff7c78361bee5a61a0e925909ea51d9a5b3b525d1f049da03d527511988b",
+      "triangles": 40444,
+      "vertices": 31089,
       "meshes": [
         "Body",
         "Head",
@@ -219,7 +220,8 @@
         "grounding_reference": "bob-coat/v019"
       },
       "source_delivery_sha256": "dca829739596bee456c45f087cc2e8e63db8c609b1b4b357c5354ca4857c387e",
-      "delivery_transform": "Center the lower neck in the collar and retain the user-painted atlas. Keep the existing Boy rig and shared animation library."
+      "delivery_transform": "Center the lower neck in the collar and retain the user-painted atlas. Keep the existing Boy rig and shared animation library.",
+      "reduction": "2026-12-05: head and body decimated to about 20,000 triangles each (handmade-assets validation/molroo-characters-distribution/v022); rig, weights, UVs, maps and shared-clip binding kept"
     },
     {
       "id": "flower-hat-girl",
@@ -228,10 +230,10 @@
       "source_project": "handmade-assets",
       "source_path": "assets/models/characters/full/flower-hat-girl/v001/model.glb",
       "source_version": "v001",
-      "bytes": 8585596,
-      "sha256": "8548c51b420d0db7e0743a28c1e6312f3e224050d7cf6ef2c76e8cb15c06ad66",
-      "triangles": 179440,
-      "vertices": 107889,
+      "bytes": 4257560,
+      "sha256": "f1ff4ac8e402721b7a4c1aa20c5dd4c96f5b0919078930b9289b39e5568d669a",
+      "triangles": 40244,
+      "vertices": 30700,
       "meshes": [
         "geometry_0",
         "geometry_0@head_0",
@@ -424,7 +426,8 @@
         "licenses/NOTICE-Hunyuan3D-2.0.txt"
       ],
       "source_delivery_sha256": "8548c51b420d0db7e0743a28c1e6312f3e224050d7cf6ef2c76e8cb15c06ad66",
-      "delivery_transform": "Byte-identical zero-clip source; user body paint, geometry, rig, weights and rigid head placement retained"
+      "delivery_transform": "Byte-identical zero-clip source; user body paint, geometry, rig, weights and rigid head placement retained",
+      "reduction": "2026-12-05: head and body decimated to about 20,000 triangles each (handmade-assets validation/molroo-characters-distribution/v022); rig, weights, UVs, maps and shared-clip binding kept"
     },
     {
       "id": "father",
@@ -433,10 +436,10 @@
       "source_project": "handmade-assets",
       "source_path": "assets/models/characters/full/father/v006/model.glb",
       "source_version": "v006",
-      "bytes": 9639060,
-      "sha256": "112ee5805879b20a0f63b83f2fd7db10d52583e1d9fbb08b2522348214e91d5b",
-      "triangles": 209970,
-      "vertices": 120173,
+      "bytes": 3821588,
+      "sha256": "9fa0e57ef597aa3ccbd8f6120591756be69130444e7ffe1c0f1690ec6d2726c2",
+      "triangles": 41992,
+      "vertices": 29784,
       "meshes": [
         "Body",
         "Head"
@@ -472,7 +475,8 @@
         "licenses/License-KayKit.txt",
         "licenses/License-Hunyuan3D-2.0.txt",
         "licenses/NOTICE-Hunyuan3D-2.0.txt"
-      ]
+      ],
+      "reduction": "2026-12-05: head and body decimated to about 20,000 triangles each (handmade-assets validation/molroo-characters-distribution/v022); rig, weights, UVs, maps and shared-clip binding kept"
     },
     {
       "id": "long-hair-cardigan",
@@ -481,10 +485,10 @@
       "source_project": "handmade-assets",
       "source_path": "assets/models/characters/full/long-hair-cardigan/v003/model.glb",
       "source_version": "v003",
-      "bytes": 9957184,
-      "sha256": "f3d2c88a0ac5ad8176cfef51ecc7136a2fe4e97d4a96f3da8df5e7644f389c9f",
-      "triangles": 178516,
-      "vertices": 103027,
+      "bytes": 5481964,
+      "sha256": "c067ae2afdf33a387c495ce878a6d1a6849092821686c56a37abdf58bf3d573d",
+      "triangles": 39724,
+      "vertices": 28389,
       "meshes": [
         "Body",
         "Head"
@@ -514,7 +518,8 @@
         "licenses/License-KayKit.txt",
         "licenses/License-Hunyuan3D-2.0.txt",
         "licenses/NOTICE-Hunyuan3D-2.0.txt"
-      ]
+      ],
+      "reduction": "2026-12-05: head and body decimated to about 20,000 triangles each (handmade-assets validation/molroo-characters-distribution/v022); rig, weights, UVs, maps and shared-clip binding kept"
     }
   ]
 }
