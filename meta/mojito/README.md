@@ -13,7 +13,7 @@
 | `sunbed.glb` | 선베드 두 개와 초가 파라솔, 모히또 한 잔 |
 | `dhoni.glb` | 몰디브 전통배 도니, 뱃머리 +z |
 | `seaplane.glb` | 수상비행기, 기수 +z |
-| `jelly-slime.glb` | 사냥 몬스터 젤리 슬라임(handmade-assets `animals/jelly-slime/v002`): 반투명 젤리, 높이 0.675, 원점 바닥 중심, 정면 +z. 클립 `Idle`·`Move`·`Attack`·`Hit`·`Death` |
+| `jelly-slime.glb` | 사냥 몬스터 젤리 슬라임(handmade-assets `animals/jelly-slime/v003`): 반투명 젤리, 높이 0.675, 원점 바닥 중심, 정면 +z. 클립 `Idle`·`Move`·`Attack`·`Hit`·`Death`(모프 `Melt`로 불규칙한 웅덩이·튄 방울) |
 
 ## 재현
 
