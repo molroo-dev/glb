@@ -1,7 +1,7 @@
 {
   "namespace": "molroo/characters",
   "format": "GLB",
-  "count": 5,
+  "count": 6,
   "assets": [
     {
       "id": "bob-coat",
@@ -520,6 +520,50 @@
         "licenses/NOTICE-Hunyuan3D-2.0.txt"
       ],
       "reduction": "2026-12-05: head and body decimated to about 20,000 triangles each (handmade-assets validation/molroo-characters-distribution/v022); rig, weights, UVs, maps and shared-clip binding kept"
+    },
+    {
+      "id": "astronaut",
+      "file": "astronaut.glb",
+      "preview": "astronaut.png",
+      "source_project": "handmade-assets",
+      "source_path": "assets/models/characters/full/astronaut/v001/model.glb",
+      "source_version": "v001",
+      "bytes": 7724356,
+      "sha256": "5e4b366a4d246ba0f17464b2210eeaba8409d372abadcf487249c97f9e39364d",
+      "triangles": 99982,
+      "vertices": 65514,
+      "meshes": [
+        "Mesh_0"
+      ],
+      "units": "metres",
+      "up_axis": "+Y",
+      "forward_axis": "+Z",
+      "bind_height_m": 2.195,
+      "rig": {
+        "family": "KayKit Rig_Medium",
+        "skin_joints": 21,
+        "sockets": [
+          "handslot.l",
+          "handslot.r"
+        ]
+      },
+      "animations": [],
+      "preview_size_px": [
+        700,
+        700
+      ],
+      "textures": {
+        "embedded_base_color_maps": 1,
+        "embedded_maps": 3,
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "shared_animations": "../animations/kaykit-medium.glb",
+      "notices": [
+        "licenses/License-KayKit.txt"
+      ]
     }
   ]
 }
