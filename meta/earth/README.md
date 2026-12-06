@@ -25,3 +25,5 @@ meta 저장소 `node scripts/earth.mjs <signboard|flagpole|boat>` → 3d-maker `
 `flags/namibia.webp`, `flags/turkmenistan.webp` (768×512) and `flags/tuvalu.webp` (768×384) (added 2026-12-04): converted from the same set's na.svg, tm.svg and tv.svg in headless Chromium. Their signposts were added without them, which broke /earth.
 
 `flags/peru.webp`, `flags/czechia.webp` (768×512), `flags/iceland.webp` (700×504, 18:25) and `flags/jordan.webp` (768×384) (added 2026-12-05): the 페루·체코·아이슬란드·요르단 signposts' flags, drawn in PIL from the flags' official geometry by meta `scripts/earth-flags.py peru czechia iceland jordan`. Peru's is the plain national flag (bandera nacional), without the state ensign's arms.
+
+`pirate-caravel.glb` (1.2 MB), `pirate-galley.glb` (1.2 MB), `pirate-galleon.glb` (1.5 MB) (added 2026-12-06): 해상 전투 해적선. 뱃머리 +z, 수면 y 0, 전장 9 / 12 / 15 m, 돛대 끝 7.3 / 8.0 / 11.7 m. 갤리선 양옆 노는 Blender 보강. 원본·검증은 handmade-assets `assets/models/vehicles/meta-ships/v002/`. WebP 텍스처 + gltfpack `-cc -kn`(Meshopt).
