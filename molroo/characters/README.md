@@ -80,3 +80,4 @@ External playback matched the recombined library across 544 sampled poses. Walki
 
 - Santa brightness revision: use nonmetallic shading with roughness 0.8, matching Boy, Father and Bob coat. Lift skin midtones in the base color, keeping the catchlights and normal map.
 - Santa shadow revision: reuse the base color as a 0.24 emissive contribution for visibility in scene shadows. The shadow-casting mesh and rig are unchanged.
+- Santa cloth revision: unify the red palette across each hat and coat and between avatars. Preserve the skin tone and catchlights.
