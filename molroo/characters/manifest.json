@@ -628,10 +628,10 @@
       "file": "santa-woman.glb",
       "preview": "santa-woman.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/santa-woman/v007/model.glb",
-      "source_version": "v007",
-      "bytes": 7084120,
-      "sha256": "1d80d7cc1d611a36a093179a38c962659836f56405a2397c7af35b893283f83e",
+      "source_path": "assets/models/characters/full/santa-woman/v008/model.glb",
+      "source_version": "v008",
+      "bytes": 7203724,
+      "sha256": "ce2f2fcd4b9ae7553ba89bbdcf853ac5532ea8e0ba48364249c4589b528b89b3",
       "triangles": 99990,
       "vertices": 64390,
       "meshes": [
@@ -672,7 +672,7 @@
           "max_bone_matrix_error": 0,
           "max_vertex_distance_m": 0
         },
-        "material": "Nonmetallic, roughness 0.8, with a selective skin midtone lift compared against Bob coat and Father; catchlights, normal map, geometry, skin weights and rig retained. A base-color emissive contribution (0.24) improves legibility in scene shadows. Both hats and coats now share a red-cloth base-color palette with subtle local shading variation."
+        "material": "Nonmetallic, roughness 0.8, with a selective skin midtone lift compared against Bob coat and Father; catchlights, normal map, geometry, skin weights and rig retained. A base-color emissive contribution (0.24) improves legibility in scene shadows. Both hats and coats now share a red-cloth base-color palette with subtle local shading variation. The Santa woman's closed smile is painted directly into the base-color atlas."
       },
       "notices": [
         "licenses/License-KayKit.txt"
