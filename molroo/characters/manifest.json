@@ -570,10 +570,10 @@
       "file": "santa-man.glb",
       "preview": "santa-man.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/santa-man/v002/model.glb",
-      "source_version": "v002",
-      "bytes": 8223684,
-      "sha256": "a47c339f4bacc7a467ec06eee2fc78661313417926448512ac5b6326bed6b32e",
+      "source_path": "assets/models/characters/full/santa-man/v003/model.glb",
+      "source_version": "v003",
+      "bytes": 8223656,
+      "sha256": "8e7a98b4b1587986f4d424fb25d101eec7a1cf9909970ed7232369fb5f7b73e5",
       "triangles": 99958,
       "vertices": 65641,
       "meshes": [
@@ -613,7 +613,8 @@
           "poses": 544,
           "max_bone_matrix_error": 0,
           "max_vertex_distance_m": 0
-        }
+        },
+        "material": "Nonmetallic, roughness 0.8 matching the original Molroo roster; generated packed occlusion and metallic-roughness maps no longer drive shading. Geometry, rig, skin weights, normal and base-color data preserved."
       },
       "notices": [
         "licenses/License-KayKit.txt"
@@ -627,10 +628,10 @@
       "file": "santa-woman.glb",
       "preview": "santa-woman.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/santa-woman/v003/model.glb",
-      "source_version": "v003",
-      "bytes": 7279144,
-      "sha256": "3f78d78c484bafe6ac1ee626c1a6e69c46f945c051e0dcb61ba1ec654e82cd2a",
+      "source_path": "assets/models/characters/full/santa-woman/v004/model.glb",
+      "source_version": "v004",
+      "bytes": 7279116,
+      "sha256": "299f74a03851734a9aa9519fbeae837a04d370fe5420573a3eb5596ab0fcae97",
       "triangles": 99990,
       "vertices": 64390,
       "meshes": [
@@ -670,7 +671,8 @@
           "poses": 544,
           "max_bone_matrix_error": 0,
           "max_vertex_distance_m": 0
-        }
+        },
+        "material": "Nonmetallic, roughness 0.8 matching the original Molroo roster; generated packed occlusion and metallic-roughness maps no longer drive shading. Geometry, rig, skin weights, normal and base-color data preserved."
       },
       "notices": [
         "licenses/License-KayKit.txt"
