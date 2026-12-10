@@ -570,10 +570,10 @@
       "file": "santa-man.glb",
       "preview": "santa-man.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/santa-man/v004/model.glb",
-      "source_version": "v004",
-      "bytes": 8048464,
-      "sha256": "c280fb8a0ed48ec28b5f3a717f9d2983f3329972822aec7d7dd796e6ce75b235",
+      "source_path": "assets/models/characters/full/santa-man/v005/model.glb",
+      "source_version": "v005",
+      "bytes": 8048528,
+      "sha256": "5e5110732278b2ac9513eefb88c676b50ff7ff4cb9a8c6da89e338ce01af458f",
       "triangles": 99958,
       "vertices": 65641,
       "meshes": [
@@ -614,7 +614,7 @@
           "max_bone_matrix_error": 0,
           "max_vertex_distance_m": 0
         },
-        "material": "Nonmetallic, roughness 0.8, with a selective skin midtone lift compared against Bob coat and Father; catchlights, normal map, geometry, skin weights and rig retained."
+        "material": "Nonmetallic, roughness 0.8, with a selective skin midtone lift compared against Bob coat and Father; catchlights, normal map, geometry, skin weights and rig retained. A base-color emissive contribution (0.24) improves legibility in scene shadows."
       },
       "notices": [
         "licenses/License-KayKit.txt"
@@ -628,10 +628,10 @@
       "file": "santa-woman.glb",
       "preview": "santa-woman.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/santa-woman/v005/model.glb",
-      "source_version": "v005",
-      "bytes": 7135020,
-      "sha256": "612fd7bdb3ea88330ea57bd7abc26b505d74850f465928adc75ee74325937d9e",
+      "source_path": "assets/models/characters/full/santa-woman/v006/model.glb",
+      "source_version": "v006",
+      "bytes": 7135084,
+      "sha256": "0dcae4fd0df1ab47530fedc032143e4fd93d4fbe8c7e9222f4e692129edc5a70",
       "triangles": 99990,
       "vertices": 64390,
       "meshes": [
@@ -672,7 +672,7 @@
           "max_bone_matrix_error": 0,
           "max_vertex_distance_m": 0
         },
-        "material": "Nonmetallic, roughness 0.8, with a selective skin midtone lift compared against Bob coat and Father; catchlights, normal map, geometry, skin weights and rig retained."
+        "material": "Nonmetallic, roughness 0.8, with a selective skin midtone lift compared against Bob coat and Father; catchlights, normal map, geometry, skin weights and rig retained. A base-color emissive contribution (0.24) improves legibility in scene shadows."
       },
       "notices": [
         "licenses/License-KayKit.txt"
