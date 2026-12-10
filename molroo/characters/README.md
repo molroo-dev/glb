@@ -2,15 +2,16 @@
 
 Character meshes, embedded textures and rigs. **Animations are loaded separately** from [molroo/animations](../animations/README.md). Paths/checksums are in [manifest.json](manifest.json).
 
-**2026-12-05 reduction:** every character's head and body were decimated to about 20,000 triangles each (about 40,000 a character, from 180,000–210,000), keeping the rig, weights, UVs, maps and shared-clip binding. Current byte counts, triangles and hashes are in the manifest; per-character notes below describe the sources before this pass. Checks and renders: handmade-assets `validation/molroo-characters-distribution/v022`.
+**2026-12-05 reduction:** each character available at the time's head and body were decimated to about 20,000 triangles each (about 40,000 a character, from 180,000–210,000), keeping the rig, weights, UVs, maps and shared-clip binding. Current byte counts, triangles and hashes are in the manifest; per-character notes below describe the sources before this pass. Checks and renders: handmade-assets `validation/molroo-characters-distribution/v022`.
 
 | Character | Model | Preview | Shared motions |
 | --- | --- | --- | --- |
 | Bob coat | [bob-coat.glb](bob-coat.glb) | [bob-coat.png](bob-coat.png) | [kaykit-medium.glb](../animations/kaykit-medium.glb), 17 clips |
 | Boy | [boy.glb](boy.glb) | [boy.png](boy.png) | [kaykit-medium.glb](../animations/kaykit-medium.glb), 17 clips |
 | Flower hat girl | [flower-hat-girl.glb](flower-hat-girl.glb) | [flower-hat-girl.png](flower-hat-girl.png) | [kaykit-medium.glb](../animations/kaykit-medium.glb),16 name-compatible clips; motion limits below |
-
 | Astronaut | [astronaut.glb](astronaut.glb) | [astronaut.png](astronaut.png) | [kaykit-medium.glb](../animations/kaykit-medium.glb), 17 clips |
+| Santa man | [santa-man.glb](santa-man.glb) | [santa-man.png](santa-man.png) | [kaykit-medium.glb](../animations/kaykit-medium.glb), 17 clips |
+| Santa woman | [santa-woman.glb](santa-woman.glb) | [santa-woman.png](santa-woman.png) | [kaykit-medium.glb](../animations/kaykit-medium.glb), 17 clips |
 
 ![Bob coat with shared Idle_A](bob-coat.png)
 
@@ -71,3 +72,8 @@ External playback matched the recombined library across 544 sampled poses. Walki
 - Source: `handmade-assets/assets/models/characters/full/long-hair-cardigan/v003/model.glb`. The [distribution GLB](long-hair-cardigan.glb) removes the eight embedded clips and preserves the source meshes, skin, hand sockets and five embedded base-color textures. The [512px preview](long-hair-cardigan.png) is the source v005 three-quarter bind-pose render.
 - Three.js loaded the model and bound all tracks of the 29 clips used by Meta's shared character and battle playback. The sampled skinned vertices moved and stayed finite in each clip. The source's eight embedded clips also passed those checks before stripping.
 - Across 21 samples per shared clip, edges at least 1 mm long stretched up to 2.97× in Walking_A, 3.26× in sit_floor and 3.31× in Lie_StandUp. This sampled check leaves continuous clipping and in-scene contact unverified.
+
+## Santa man and Santa woman
+
+- TRELLIS.2 models with hand-painted catchlights baked into the embedded 1024px base color. The verified mesh and skin weights are carried over at approximately 100,000 triangles per character.
+- The 21-joint Rig_Medium models use the shared 17 clips. External library binding matched the embedded review models across 544 sampled poses per character.

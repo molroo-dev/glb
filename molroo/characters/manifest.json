@@ -1,7 +1,7 @@
 {
   "namespace": "molroo/characters",
   "format": "GLB",
-  "count": 6,
+  "count": 8,
   "assets": [
     {
       "id": "bob-coat",
@@ -563,6 +563,120 @@
       "shared_animations": "../animations/kaykit-medium.glb",
       "notices": [
         "licenses/License-KayKit.txt"
+      ]
+    },
+    {
+      "id": "santa-man",
+      "file": "santa-man.glb",
+      "preview": "santa-man.png",
+      "source_project": "handmade-assets",
+      "source_path": "assets/models/characters/full/santa-man/v002/model.glb",
+      "source_version": "v002",
+      "bytes": 8223684,
+      "sha256": "a47c339f4bacc7a467ec06eee2fc78661313417926448512ac5b6326bed6b32e",
+      "triangles": 99958,
+      "vertices": 65641,
+      "meshes": [
+        "Mesh_0"
+      ],
+      "units": "metres",
+      "up_axis": "+Y",
+      "forward_axis": "+Z",
+      "bind_height_m": 2.318,
+      "rig": {
+        "family": "KayKit Rig_Medium",
+        "skin_joints": 21,
+        "sockets": [
+          "handslot.l",
+          "handslot.r"
+        ]
+      },
+      "animations": [],
+      "embedded_animation_count": 0,
+      "preview_clip": "Idle_A",
+      "preview_time_seconds": 0.3,
+      "preview_size_px": [
+        512,
+        512
+      ],
+      "textures": {
+        "embedded_base_color_maps": 1,
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "required_extensions": [],
+      "verification": {
+        "shared_animation_binding": {
+          "clips": 17,
+          "poses": 544,
+          "max_bone_matrix_error": 0,
+          "max_vertex_distance_m": 0
+        }
+      },
+      "notices": [
+        "licenses/License-KayKit.txt"
+      ],
+      "known_limitations": [
+        "No game-engine performance or continuous collision verification"
+      ]
+    },
+    {
+      "id": "santa-woman",
+      "file": "santa-woman.glb",
+      "preview": "santa-woman.png",
+      "source_project": "handmade-assets",
+      "source_path": "assets/models/characters/full/santa-woman/v003/model.glb",
+      "source_version": "v003",
+      "bytes": 7279144,
+      "sha256": "3f78d78c484bafe6ac1ee626c1a6e69c46f945c051e0dcb61ba1ec654e82cd2a",
+      "triangles": 99990,
+      "vertices": 64390,
+      "meshes": [
+        "Mesh_0"
+      ],
+      "units": "metres",
+      "up_axis": "+Y",
+      "forward_axis": "+Z",
+      "bind_height_m": 2.318,
+      "rig": {
+        "family": "KayKit Rig_Medium",
+        "skin_joints": 21,
+        "sockets": [
+          "handslot.l",
+          "handslot.r"
+        ]
+      },
+      "animations": [],
+      "embedded_animation_count": 0,
+      "preview_clip": "Idle_A",
+      "preview_time_seconds": 0.3,
+      "preview_size_px": [
+        512,
+        512
+      ],
+      "textures": {
+        "embedded_base_color_maps": 1,
+        "size_px": [
+          1024,
+          1024
+        ]
+      },
+      "required_extensions": [],
+      "verification": {
+        "shared_animation_binding": {
+          "clips": 17,
+          "poses": 544,
+          "max_bone_matrix_error": 0,
+          "max_vertex_distance_m": 0
+        }
+      },
+      "notices": [
+        "licenses/License-KayKit.txt"
+      ],
+      "known_limitations": [
+        "No game-engine performance or continuous collision verification"
       ]
     }
   ]
