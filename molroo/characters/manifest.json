@@ -570,10 +570,10 @@
       "file": "santa-man.glb",
       "preview": "santa-man.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/santa-man/v003/model.glb",
-      "source_version": "v003",
-      "bytes": 8223656,
-      "sha256": "8e7a98b4b1587986f4d424fb25d101eec7a1cf9909970ed7232369fb5f7b73e5",
+      "source_path": "assets/models/characters/full/santa-man/v004/model.glb",
+      "source_version": "v004",
+      "bytes": 8048464,
+      "sha256": "c280fb8a0ed48ec28b5f3a717f9d2983f3329972822aec7d7dd796e6ce75b235",
       "triangles": 99958,
       "vertices": 65641,
       "meshes": [
@@ -614,7 +614,7 @@
           "max_bone_matrix_error": 0,
           "max_vertex_distance_m": 0
         },
-        "material": "Nonmetallic, roughness 0.8 matching the original Molroo roster; generated packed occlusion and metallic-roughness maps no longer drive shading. Geometry, rig, skin weights, normal and base-color data preserved."
+        "material": "Nonmetallic, roughness 0.8, with a selective skin midtone lift compared against Bob coat and Father; catchlights, normal map, geometry, skin weights and rig retained."
       },
       "notices": [
         "licenses/License-KayKit.txt"
@@ -628,10 +628,10 @@
       "file": "santa-woman.glb",
       "preview": "santa-woman.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/santa-woman/v004/model.glb",
-      "source_version": "v004",
-      "bytes": 7279116,
-      "sha256": "299f74a03851734a9aa9519fbeae837a04d370fe5420573a3eb5596ab0fcae97",
+      "source_path": "assets/models/characters/full/santa-woman/v005/model.glb",
+      "source_version": "v005",
+      "bytes": 7135020,
+      "sha256": "612fd7bdb3ea88330ea57bd7abc26b505d74850f465928adc75ee74325937d9e",
       "triangles": 99990,
       "vertices": 64390,
       "meshes": [
@@ -672,7 +672,7 @@
           "max_bone_matrix_error": 0,
           "max_vertex_distance_m": 0
         },
-        "material": "Nonmetallic, roughness 0.8 matching the original Molroo roster; generated packed occlusion and metallic-roughness maps no longer drive shading. Geometry, rig, skin weights, normal and base-color data preserved."
+        "material": "Nonmetallic, roughness 0.8, with a selective skin midtone lift compared against Bob coat and Father; catchlights, normal map, geometry, skin weights and rig retained."
       },
       "notices": [
         "licenses/License-KayKit.txt"
