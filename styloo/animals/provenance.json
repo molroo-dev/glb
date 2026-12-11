@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "files": {
+    "LICENSE.txt": {
+      "sha256": "56f2fef39ccc606a7429f986bc1885d0a4de4f901822db0fea930eeda69989a7",
+      "bytes": 381,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://styloo.itch.io/animals",
+        "author": "styloo",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "README.md": {
+      "sha256": "6dd2fe22f7fabedfd40d02435899f05e1f65bcfcd4dde89b56935277ca973b08",
+      "bytes": 1091,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://styloo.itch.io/animals",
+        "author": "styloo",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "glb/butterfly.glb": {
+      "sha256": "1394c0a5c04893cf698fdd8419d50626f00dadb0be241672bfddae93da1117b8",
+      "bytes": 154256,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://styloo.itch.io/animals",
+        "author": "styloo",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "glb/cat.glb": {
+      "sha256": "1333c35bd2713ee6227c2c80fce52734b1c9788e9c53cb20f6d6bf938a073433",
+      "bytes": 348696,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://styloo.itch.io/animals",
+        "author": "styloo",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "glb/chicken.glb": {
+      "sha256": "0a27c3ce29e0cfbf99408ee7636abcb923afaca288a94e56d3bafd1301cf8846",
+      "bytes": 1020464,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://styloo.itch.io/animals",
+        "author": "styloo",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "glb/cow.glb": {
+      "sha256": "9108439239f94ab1a57df162e61067928ce207ccb84d96034175810014d83b43",
+      "bytes": 1629852,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://styloo.itch.io/animals",
+        "author": "styloo",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "glb/dog.glb": {
+      "sha256": "8f54c61237dbef43df022beb250be740ffeb9da931abaa4e0b9ffa2bd860ed1c",
+      "bytes": 1566808,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://styloo.itch.io/animals",
+        "author": "styloo",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "glb/giraffe.glb": {
+      "sha256": "e6158804e0820cb5ec17ebd1b06dea8216c541133f16c6bd5962ba50d5aef00d",
+      "bytes": 300084,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://styloo.itch.io/animals",
+        "author": "styloo",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "glb/ladybug.glb": {
+      "sha256": "dc350d103f8176b49b58ae0e56c1665fa2da2af70f2b3276600852f8c854108c",
+      "bytes": 101076,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://styloo.itch.io/animals",
+        "author": "styloo",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "manifest.json": {
+      "sha256": "b4b45c0c4db257dec10a9fe0ef47f499ef912497fb272ec28ea4288e8f6f4ab8",
+      "bytes": 819,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://styloo.itch.io/animals",
+        "author": "styloo",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "source/AnimalsAssetPack-original.zip": {
+      "sha256": "1c2f019254b84c47fe3154cea6d8c8233669d73d1504334410a0d331c5e8c773",
+      "bytes": 9088676,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://styloo.itch.io/animals",
+        "author": "styloo",
+        "record": "./LICENSE.txt"
+      }
+    }
+  }
+}

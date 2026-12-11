@@ -1,0 +1,1889 @@
+{
+  "version": 1,
+  "files": {
+    "Models/GLB format/gate-finish.glb": {
+      "sha256": "735544560f5e9b4b49fc6d1e59ae62a5e0a2d351a50a7a145f587a0dbb96df9e",
+      "bytes": 9144,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/gate.glb": {
+      "sha256": "fd0363a4ce327443510b8ffea87327c58b981df80bb49058a230e961259ad183",
+      "bytes": 9892,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/item-banana.glb": {
+      "sha256": "7343a68ff41e052587a4db894077038a37e81f3b24c63689cdbece21647fce62",
+      "bytes": 15788,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/item-box.glb": {
+      "sha256": "314b75f3e8c3e99ef189d8c5c5ab911fe9d6bed274bb4658881129b2161d1925",
+      "bytes": 18768,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/item-coin-bronze.glb": {
+      "sha256": "53d64ed0b2f004c9713c2dff1f4b27ccb86679efd04c32ee7461651d94d87b96",
+      "bytes": 8852,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/item-coin-gold.glb": {
+      "sha256": "80d4c5699bbdcb88c6efe51769ea8f5c4b641bb7fb2b3a384c5fedd68db2f69a",
+      "bytes": 8844,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/item-coin-silver.glb": {
+      "sha256": "2ed8cda7f406266e3fae9f9289a59fdfce2b761061ba30d8800477fa524c131c",
+      "bytes": 8852,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/item-cone.glb": {
+      "sha256": "9fb546dc8d86e15d9e0d6008f721b3bcd83645d107c0ab68634c25e243a7f6f6",
+      "bytes": 7060,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/smoke.glb": {
+      "sha256": "66ce46e67c85982ca117d3c30bff0dd2c478cb19928ed768f9ce09b1243314c2",
+      "bytes": 34392,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/supports-clamp.glb": {
+      "sha256": "3e396d18184e8178b26e830845a3179d02896dc58ece14afcf1cf474679d2f98",
+      "bytes": 7688,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/supports-diagonal.glb": {
+      "sha256": "d657e3bb476b70736805f332332ee09781de4f5cdefd9df1e461238e974880bf",
+      "bytes": 9696,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/supports-wide-clamp.glb": {
+      "sha256": "7dee947f32deaf5c90c2fa96e61700cf9c36b2c189ee6df3b68d57e2b27f4efc",
+      "bytes": 7704,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/supports-wide-diagonal.glb": {
+      "sha256": "a617bf29ac458949fb74b3a52072da21eabe0d28f627994d9e94a0c30b48c140",
+      "bytes": 9712,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/supports-wide.glb": {
+      "sha256": "0f3bf8d24a2a540fa3bfecc2bb011337fb4723f4424e1a46ab13423f7b01c533",
+      "bytes": 8096,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/supports.glb": {
+      "sha256": "6b492a7dec7f52e98565056b3e3293a7740ac413bb381cb87a81db59f195d9e7",
+      "bytes": 8100,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-cap-back.glb": {
+      "sha256": "a0762f78826c0ae0e9dbc09e06a0d6090f11b13ce5bed2f438dce183d20a5930",
+      "bytes": 5352,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-cap-front.glb": {
+      "sha256": "50eac0929ff55260cce730cd46fbd740a4ed8bceda90916ddb1b488a17f00118",
+      "bytes": 5336,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-corner-large-ramp.glb": {
+      "sha256": "3203f5f33f185d8ff349038b5baa93769d1b2e148f37116cf4ec50cfeee4ba38",
+      "bytes": 26800,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-corner-large.glb": {
+      "sha256": "caad6a9d5d7095c0084ca91f10992a17b9d37626a7f0d6a2d3ec4653751d21aa",
+      "bytes": 26772,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-corner-small-ramp.glb": {
+      "sha256": "ced7905650b8719b01f352c7c9e552849cc659c16f6694a0bfbfadb44a4285bd",
+      "bytes": 19312,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-corner-small.glb": {
+      "sha256": "fec1ddbcfd93385aae7897a54b9cb0b2aab621a460eacd64900286502e001eaf",
+      "bytes": 19284,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-curve.glb": {
+      "sha256": "c676bbc3473e511c2b1a2d908ea73932828ebc0a1cd114dd4db8219738d56b20",
+      "bytes": 21756,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-looping.glb": {
+      "sha256": "e5b608d7a08eac153bb16bd6257370050358c02d09176019f69a48967d6b88af",
+      "bytes": 41716,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight-bend-large.glb": {
+      "sha256": "85c9022c77c16af51b3cba8e929adcfb4ff024e2e37200472feaae42fe000d98",
+      "bytes": 26776,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight-bend.glb": {
+      "sha256": "00c8ceb7b8955d9ccaece6286e8712b7eb5e05e2bc46fb0154a6c863b7dfa5f6",
+      "bytes": 19268,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight-bump-down.glb": {
+      "sha256": "e26aa6b6a126bbb1f0d8dc3bfd25fc966d107c0c01f7629f4174ea03248927cd",
+      "bytes": 21776,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight-bump-up.glb": {
+      "sha256": "dcc2a81f544c6d9042da5963e666314c8ae860f420321fe258646c2ac42ba891",
+      "bytes": 21792,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight-hill-beginning.glb": {
+      "sha256": "c73eca1866b22694c1a38ec9e4c8cf825830ffa9493081175df5515e62e17b92",
+      "bytes": 21808,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight-hill-complete-half.glb": {
+      "sha256": "a88f5948e6fbde39fcb17eaaf7c8fedfa5b01772fff61e5da1bb979f53584430",
+      "bytes": 21800,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight-hill-complete.glb": {
+      "sha256": "7ecc1f194fa2f99421cab2e2600e62c9835fe20af2fd8d0b2e44d48ec9953705",
+      "bytes": 21788,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight-hill-end.glb": {
+      "sha256": "9ee56151e3a593f461d44a4ce2d306211fa6baf9507f60ae1e19d8ca27b9ba09",
+      "bytes": 21788,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight-skew-left-side.glb": {
+      "sha256": "0dea63e8d861da15dba43c13b56fdd88516e0cd1836f27dd2709e6648740f14f",
+      "bytes": 19388,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight-skew-left.glb": {
+      "sha256": "7a953d010db34a44163edc5a3357a23494e97ddc71180f1b319498ae334933d9",
+      "bytes": 19340,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight-skew-right-side.glb": {
+      "sha256": "580b1c2a057b7bba347bc7ae9788e71a9d3d3fc62191c09d5c6d1118a8b22e65",
+      "bytes": 19388,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight-skew-right.glb": {
+      "sha256": "62aadebea40d37fe0265a6174afe5dc08ae4d32461dbbb555989c01c71f2ae31",
+      "bytes": 19312,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow-straight.glb": {
+      "sha256": "aec8f49aa4ebe9b27d3890db8ddb9004609cb3e6a6cb9be6a7e091f08c057791",
+      "bytes": 19272,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-narrow.glb": {
+      "sha256": "03e16e1b14ebb111c997952945401eb6509deea66f3879386d877607205bb9fe",
+      "bytes": 4100,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-cap-back.glb": {
+      "sha256": "4915e032594d14d30f13bcf571b96f700e8ea39dee02d6858564652acf7c8fd3",
+      "bytes": 6432,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-cap-front.glb": {
+      "sha256": "c257f35df1b649e8c89785209258ed312f89f44fb6604e2fadd21d6a3219a281",
+      "bytes": 6436,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-corner-large-ramp.glb": {
+      "sha256": "a3c7f7b769328318bd1a46d628b63b97f75d40470689030aecde1f44a6d0217a",
+      "bytes": 39804,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-corner-large.glb": {
+      "sha256": "8b0d42a278e2e13c277ab72e92fe142e5cf2613a6ce9d48cf5ba4c380bdf3936",
+      "bytes": 39756,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-corner-small-ramp.glb": {
+      "sha256": "729414dfac143c66cb726cdc6b83720d19192fac46a70173b0b2d2c13be2ddd4",
+      "bytes": 27704,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-corner-small.glb": {
+      "sha256": "cfe61bf0f08916381afa0668f5c2ead886761d30fafec2aef11ad4d2057eb21e",
+      "bytes": 27656,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-curve.glb": {
+      "sha256": "9da3b38d28f462756b969dec24705cd289626ad5f3f5ee943d32cecdf3a4e888",
+      "bytes": 31668,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-looping.glb": {
+      "sha256": "4ab6342ea9e4431ff3063b1b5aa82d676daa5eb9948294ba0d774f386223907e",
+      "bytes": 63944,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight-bend-large.glb": {
+      "sha256": "95e6a2aacc74dfcd1c1f881f83e8b10f678d6139a030ab51213dac9970b40b56",
+      "bytes": 39776,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight-bend.glb": {
+      "sha256": "8fd0ae48f8a4be7ce1dac70505d8d290d51c5ebe4ddb245904413d35ee0dd1d6",
+      "bytes": 27660,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight-bump-down.glb": {
+      "sha256": "0138819d9206724cc3f75b56e1b688bcfcb91ffc878006769ad838a5e3f6c03a",
+      "bytes": 31708,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight-bump-up.glb": {
+      "sha256": "b61c3eef30316d1f62bde32b97e8b5354990c1e374e81689514fae16fcfe9e4c",
+      "bytes": 31700,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight-hill-beginning.glb": {
+      "sha256": "205d27b48ff4d13ac13483b5c292b064a5c41585848a88b6c0d9d4458b7d7595",
+      "bytes": 31736,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight-hill-complete-half.glb": {
+      "sha256": "a6272c668216b673ad8819cdd705fe02f791236337bc87863192fc1a37e31603",
+      "bytes": 31732,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight-hill-complete.glb": {
+      "sha256": "acf54806b8c617955b4803a18d4ccd68ed79f4a11d1820e2cb409298dbd02560",
+      "bytes": 31720,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight-hill-end.glb": {
+      "sha256": "0862656d5379a5a9246530bef9192f4a8cdff22f86b2ef0473d78c78f5da0015",
+      "bytes": 31720,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight-skew-left-side.glb": {
+      "sha256": "53ab20222f8c6d56dd2b117effb3293fc3fbd482b9730f1d592af9e2564e06ea",
+      "bytes": 27780,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight-skew-left.glb": {
+      "sha256": "2764f942e58a2a5cdf5af4e9c1fa97e237ffdfd7732a81c78195d79d530d44a2",
+      "bytes": 27736,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight-skew-right-side.glb": {
+      "sha256": "686611aefd60d020bede1adc2595acde5cfca4d596aaf244433b74a8cdd62aee",
+      "bytes": 27780,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight-skew-right.glb": {
+      "sha256": "da057684427a555ca4f9791384ee5b9c4928aca8267100781ece7b1a50a885b5",
+      "bytes": 27708,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow-straight.glb": {
+      "sha256": "b1e64ce8a2ccddc524f9c98299b4f0470e6064bb46e5b902d4465a0c1433f014",
+      "bytes": 27644,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-narrow.glb": {
+      "sha256": "4ba06694bf2aa0e70010fdb644e22d63310c0b87d932444058ec248288f3b451",
+      "bytes": 5608,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-cap-back.glb": {
+      "sha256": "a9fd8eadc058a5446f41230616a5b439bbe47eb0830e09f4bf1197318d692879",
+      "bytes": 6444,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-cap-front.glb": {
+      "sha256": "4e8b5c2c128990af6e586596a00bd6e76862c17d17dcc6b49e31b8a11369c216",
+      "bytes": 6448,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-corner-large-ramp.glb": {
+      "sha256": "4b8a9cb2cad62f3e64bd5ded13548b42627624bd7e4c64b112555ec75d9b0510",
+      "bytes": 39796,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-corner-large.glb": {
+      "sha256": "cdfdef7c6c709e2cf9dd4d820ec0740751ee6969bb9ffb929f0fefb19d4d6553",
+      "bytes": 39768,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-corner-small-ramp.glb": {
+      "sha256": "1ce2f4c9dc53710601a8532cac1c90134e0ba0e96b3bd9212ab546f10f2a25da",
+      "bytes": 27700,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-corner-small.glb": {
+      "sha256": "21df7428fec4e15bd9cd3b7ab3f4491f97200ee97d6e2a230ebbf275087ae7fc",
+      "bytes": 27668,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-curve.glb": {
+      "sha256": "52bf8111576ecb077a95ecdefa9b9e601d4e2fee3d119b48c978d322dcc7c1ad",
+      "bytes": 31680,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight-bend-large.glb": {
+      "sha256": "d3a95bf9bbd98f59cd72bcb910a124c3d054ef365f984bd63e24d009d7563ad9",
+      "bytes": 39788,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight-bend.glb": {
+      "sha256": "584a9c66483099ac8adfb48a418ef54edfbbd44cf23b2542b2750b3ffd295213",
+      "bytes": 27672,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight-bump-down.glb": {
+      "sha256": "9ebd86a4c5fa00c530209e934dc475df0fdbf94218b3bc45c8a641e5009b9027",
+      "bytes": 31704,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight-bump-up.glb": {
+      "sha256": "6b5c67ed198e44730a508d161111ecc6f0d4dc52763427b79d31b72835354f9b",
+      "bytes": 31716,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight-hill-beginning.glb": {
+      "sha256": "3d3a9c364c71b9678b5bb500a902a355a3f4c932139b79a56761dcd26835ad37",
+      "bytes": 31748,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight-hill-complete-half.glb": {
+      "sha256": "e927afed2777d53fb0fd46d36d337e0103c7e99815255b724f842304e49202a4",
+      "bytes": 31744,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight-hill-complete.glb": {
+      "sha256": "98bc071e3ae93f268add6073f905a1a29b41d294c8009f0b83785bf4571fa0df",
+      "bytes": 31732,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight-hill-end.glb": {
+      "sha256": "19bcc90bc0915d6253113c88d3be8b4b4e9ed0a6aa454fe2f504e804a07ada04",
+      "bytes": 31712,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight-skew-left-side.glb": {
+      "sha256": "41a3654b45d45e373e77b59dfdcc19663fca7b4850d3a6169747a0004c453616",
+      "bytes": 27772,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight-skew-left.glb": {
+      "sha256": "e73a1a07ce64c851dc63b220f1b3dee0312abf06fbcc1ca5679dc089852a2580",
+      "bytes": 27728,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight-skew-right-side.glb": {
+      "sha256": "1c9e61346390af09e201f70f50d75c63fab3fa6517236cd70b02c18433dd1746",
+      "bytes": 27776,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight-skew-right.glb": {
+      "sha256": "5dac6d04c8b72090360e40926b977d3a5d36a55fb86cde6b3c6d094df2197af6",
+      "bytes": 27700,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide-straight.glb": {
+      "sha256": "9998c8d2863b23a655f279b27cf965d0a10155f67633fbf2b331ecde088c75f0",
+      "bytes": 27656,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-road-wide.glb": {
+      "sha256": "3ebefe30cd8d8fe2d53e0af8e88ea6173b8571baf5ba12bd1d3cc396e6247882",
+      "bytes": 5600,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-cap-back.glb": {
+      "sha256": "958bbf5a149b5a99b7223f07d1e416e70a4de3766ce7111d972d6e619f70f2ff",
+      "bytes": 5336,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-cap-front.glb": {
+      "sha256": "fae7aba81290185c19aad97828911cd1e172c89899809aeeba87c9d9b1e3c54b",
+      "bytes": 5360,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-corner-large-ramp.glb": {
+      "sha256": "b12feff6fa4892a631d2c72bbd0f2e3ed41864a583be4270fa9e65a5aad41292",
+      "bytes": 29516,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-corner-large.glb": {
+      "sha256": "f75424b94ea81858f1cbc1111f4e38c125becade4df2b353ae277fbbbf3177ad",
+      "bytes": 29464,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-corner-small-ramp.glb": {
+      "sha256": "5f0bc982f128780f3b06109576aa3392c97d9f6b2257dae2aa7fbb68e03bd07c",
+      "bytes": 20872,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-corner-small.glb": {
+      "sha256": "20f2d8bd232d2925f90a6783b86615c65e3ffe3289a22ae44348089b7107fd92",
+      "bytes": 20824,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-curve.glb": {
+      "sha256": "3d9319d72e4ad9f2d826e0d0787f3922723b093c841a767022fe32dccd320862",
+      "bytes": 23684,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-looping.glb": {
+      "sha256": "1e73c1e7a37662415205f10ba92bc5c62092e2d7f02170029b96cd430560ab51",
+      "bytes": 46740,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight-bend-large.glb": {
+      "sha256": "0695ea42dfb9f08fd7aa1a86b70f7cf31de0d4bd58d3b49392f98d5e0397a764",
+      "bytes": 29488,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight-bend.glb": {
+      "sha256": "21cd5a54028da50bad4ae636f7d47e76fc2c00f0055bf308d468260e88bc1a6a",
+      "bytes": 20828,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight-bump-down.glb": {
+      "sha256": "4df62f226992458d49da5b3fdf4f99287049f3137eea44abf89cd6991b8b4018",
+      "bytes": 23724,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight-bump-up.glb": {
+      "sha256": "533581e3ad23d6d179d32e05c073fedc423ebafc8b3e000006904202d1b1e59d",
+      "bytes": 23716,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight-hill-beginning.glb": {
+      "sha256": "b06ff05d47474344a1a0d9aaa8bba3cac90a8ea9365230ff916fa1300b3ad4cf",
+      "bytes": 23752,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight-hill-complete-half.glb": {
+      "sha256": "96773e8dcc0cae86d7c3b5843d2f3e973edc584f4e1a829982907a85e3657053",
+      "bytes": 23748,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight-hill-complete.glb": {
+      "sha256": "0c566c6cba89d9f2224cb347bdcf8c3e63fb3586387556628fa7124613554974",
+      "bytes": 23736,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight-hill-end.glb": {
+      "sha256": "e3511402babea126578783d69c135a94f6e3a8e85d4d023a9b38d2e782e7eebb",
+      "bytes": 23736,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight-skew-left-side.glb": {
+      "sha256": "46408fc234efac14237baeb9fe3a1c9de19c7784452cb95f6fd9047061d899aa",
+      "bytes": 20948,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight-skew-left.glb": {
+      "sha256": "17586ab1ae31def321247eede06e7d004360bba3495edf59a6a2f4598e190556",
+      "bytes": 20904,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight-skew-right-side.glb": {
+      "sha256": "2fd2663c623283db8c46ad089a14b3c5cb385345ee3d9e4e98db41685aa34056",
+      "bytes": 20948,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight-skew-right.glb": {
+      "sha256": "50792aa944095df4ccd33a023169081b05a69d67133b3d8dfa3fa973f6a6d526",
+      "bytes": 20876,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow-straight.glb": {
+      "sha256": "3b97d0a3762f91ba5663920e8c6ce4d0e9f45abf4aac9a986e90acb0d95a7497",
+      "bytes": 20812,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-narrow.glb": {
+      "sha256": "f8af1cdfc6b50a5f7249ac8429feda3f203f3ffae3da9706ad65d27f357e458c",
+      "bytes": 4508,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-cap-back.glb": {
+      "sha256": "386387d065a7b287f1dee585a55dd21733cc0c503dee8aee452403229896a55b",
+      "bytes": 5348,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-cap-front.glb": {
+      "sha256": "1a458907b589e7ab9c94113c31f7b8c90dcba2e32da7baed5c19d3ea09e1d8eb",
+      "bytes": 5352,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-corner-large-ramp.glb": {
+      "sha256": "192f0bbb343dca91c8d16ab87916e185a3d7ff2fc685e197b4b342ee2daab971",
+      "bytes": 29508,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-corner-large.glb": {
+      "sha256": "bb6d7c530d02ceaa7d0c8f1779a7245a7bafdfbb0815c0c0695c83a4491ad33c",
+      "bytes": 29460,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-corner-small-ramp.glb": {
+      "sha256": "7ca6562585b2e0aa542c103ff22872b8adc858860697da3bceccb41d970824d4",
+      "bytes": 20868,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-corner-small.glb": {
+      "sha256": "01f8ddc2183955138162565c5341d64bcac2b4b9cfceb74cbe926ab9636d7c8b",
+      "bytes": 20820,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-curve.glb": {
+      "sha256": "ed0c48db08abd11f76d81ab69c0ce46e2d302c35944d9e3c2cca6f91ba4e6f79",
+      "bytes": 23680,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight-bend-large.glb": {
+      "sha256": "65a76756be82a6fdf9c09e2a526a429af38df65c3f7faaf43550572ef5147639",
+      "bytes": 29480,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight-bend.glb": {
+      "sha256": "a1a72290a988e028f82f76e33ba2130d253de73bfd3414d0cc864323d2aa3044",
+      "bytes": 20824,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight-bump-down.glb": {
+      "sha256": "190e8fcaecf54b4606ae00648fde14ae24cda64ae548e72bd53bec87104bb647",
+      "bytes": 23720,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight-bump-up.glb": {
+      "sha256": "f1e014a60b56530abe84db10ead8bf4f68ee8f4141c4eba51b723fa68049ba11",
+      "bytes": 23712,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight-hill-beginning.glb": {
+      "sha256": "7032803c8e76f83d2b2491ea71a5cf26acc531e5513274ac167b3b417d4983ef",
+      "bytes": 23748,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight-hill-complete-half.glb": {
+      "sha256": "082c5d29670669a0d8425de9e0735e378389b946267ef7eb27f086ce9200f38b",
+      "bytes": 23744,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight-hill-complete.glb": {
+      "sha256": "58d8f136143e43698fe0076c923ac8f546856d99f2487366ee6f4cf62ec0ac8a",
+      "bytes": 23728,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight-hill-end.glb": {
+      "sha256": "53a78d81e78e5d4197f77cab4473edf67b52ca76b3c5f400a654ed6db4bc886b",
+      "bytes": 23728,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight-skew-left-side.glb": {
+      "sha256": "d1a1271ffd224c07f0040aebd301bcc76c108d27f5445568891ab235bcb68dd4",
+      "bytes": 20940,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight-skew-left.glb": {
+      "sha256": "376bf83a785a2328bdfb381ce0d88380a9c8ee2ea92c6dcb8e30472ecd5c0106",
+      "bytes": 20896,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight-skew-right-side.glb": {
+      "sha256": "70de48f7f4604a8a2a2b2447fe9c124b9a91cb84c21b9cfbbb89dafd0dc21d2e",
+      "bytes": 20944,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight-skew-right.glb": {
+      "sha256": "f039bb1294fa295c16a9fc1e8c07dfdbaca622b55542a2f12cbf00641b8bb825",
+      "bytes": 20868,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide-straight.glb": {
+      "sha256": "53ad46394703bde10261dacd6111f97ba8be62e048f7dfcacb9e0fc1edb6a44e",
+      "bytes": 20808,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-striped-wide.glb": {
+      "sha256": "adfb961f9bde63842c9b46fd87e038f5d336902a0cad8a5fd4eb147050dd35ee",
+      "bytes": 4504,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-cap-back.glb": {
+      "sha256": "d636f7c8b81906b5271d09de100e50edaada0e9d6757d9b709af1ae1fcbf714b",
+      "bytes": 5344,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-cap-front.glb": {
+      "sha256": "3c76fada90e076f9d227141bfc900704898a4cea967e2ee541ec6e2832328932",
+      "bytes": 5328,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-corner-large-ramp.glb": {
+      "sha256": "e4a3561510748de00c306b103019fa945fb493329e3ed02fdf5381d6b629bf2a",
+      "bytes": 26796,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-corner-large.glb": {
+      "sha256": "ce78a78750ebec6f143d7cb82b6e7d6d1ddce84559c470480d0e01a66e24d734",
+      "bytes": 26764,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-corner-small-ramp.glb": {
+      "sha256": "c1b5916607868969df2aa772d29e84b71b588b67db5ebccf18ff95e68d8aeb88",
+      "bytes": 19304,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-corner-small.glb": {
+      "sha256": "e2f987366968e5004600fff06bee2527bc4c522c334a7921dc7b7b3f66830da8",
+      "bytes": 19276,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-curve.glb": {
+      "sha256": "d51bd4d7669cc5b71654589523323e6d74b68d2f316074e3d55d0e5c6316a20b",
+      "bytes": 21752,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight-bend-large.glb": {
+      "sha256": "22d8919f223481ca3bd9c3e34fcac930d2c96c83249a4dc965f787653662c8aa",
+      "bytes": 26768,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight-bend.glb": {
+      "sha256": "f53fd6843c1d8f1b19e6181dd015777387a40a5bd404d1c3a53d3932532e8262",
+      "bytes": 19264,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight-bump-down.glb": {
+      "sha256": "09072e3818497c0b70a8ba8a237c6d83709c9ce0dea8d37032457530abb653ff",
+      "bytes": 21772,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight-bump-up.glb": {
+      "sha256": "5bb556d8139681793531eb82a2272bebea9c75e567a8888ccdd87b44a37efd32",
+      "bytes": 21784,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight-hill-beginning.glb": {
+      "sha256": "23fee766d59f8d3efadb43ee1ab369499da7c71c269712ae8500a40813d85169",
+      "bytes": 21800,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight-hill-complete-half.glb": {
+      "sha256": "641224014d1c6803022c7b8768b3790ff5d5471c7201cadbf8c1fa5a53226cce",
+      "bytes": 21796,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight-hill-complete.glb": {
+      "sha256": "b9a0e054f0c5e13cdd0a40a590e538de2fd2ad8d70eeab7d2f5ba145f3c35ca8",
+      "bytes": 21780,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight-hill-end.glb": {
+      "sha256": "83aa069ca1ae64fe301fe3ae7c5afc50351c44e2fb43dc0be05555abf91cbc87",
+      "bytes": 21780,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight-skew-left-side.glb": {
+      "sha256": "5e114bfb60c6ad79ca9ca540fd7e552d286c8c9b35a976d4e0590e73b4e97ed4",
+      "bytes": 19380,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight-skew-left.glb": {
+      "sha256": "59e29beb17aff77bcb28c88efc8ff482a60d09c7183e425a61b7c78caadd5d28",
+      "bytes": 19336,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight-skew-right-side.glb": {
+      "sha256": "dffbfb889c99b3e8db79eae4c08a1fe92b06b3817a2c7c142f2f96788e0579ba",
+      "bytes": 19384,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight-skew-right.glb": {
+      "sha256": "9f82b9a50b23372a12cccaab892c0f4faaa7f9978294529201e131cd34c18295",
+      "bytes": 19308,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide-straight.glb": {
+      "sha256": "339527094603d68e86cde469b2511bb85889586482df894a813a221c5f255356",
+      "bytes": 19264,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/track-wide.glb": {
+      "sha256": "7c4e2299c009698aac192b30609874a42ea342ef5f28ffa111911c43da281477",
+      "bytes": 4092,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/tree-pine.glb": {
+      "sha256": "997258cfe56e0fde6f383579e78116750de459837f3597dda93f7861263fd43d",
+      "bytes": 12640,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/tree.glb": {
+      "sha256": "f8074b5281d2bcd991a28747c26eca29ef081afe7777903598f2767d0399c816",
+      "bytes": 11032,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/vehicle-drag-racer.glb": {
+      "sha256": "e55cec7720744af6bdee05f0716c032dabede9d173a3629fd8af7ec58447ce1d",
+      "bytes": 104636,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/vehicle-monster-truck.glb": {
+      "sha256": "5cab772a63005db81504a3403b54c5de73f23bfb731c93405811d73025d6db3e",
+      "bytes": 121628,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/vehicle-racer-low.glb": {
+      "sha256": "d585746ad006094cf745630b2866af65c6c244589dab346179fd41007f9fac6e",
+      "bytes": 103808,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/vehicle-racer.glb": {
+      "sha256": "2cdf369f231bf3e38bdf3a376144971f1b4d1a1e558000047ac927c5ac81a42c",
+      "bytes": 104328,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/vehicle-speedster.glb": {
+      "sha256": "64e7e343e5039105949a827234de550630d75183cf5836d76b113ab65e355175",
+      "bytes": 103636,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/vehicle-suv.glb": {
+      "sha256": "31abd2c49ec052f193c6afacf801a0c997b79afc07cde1d1edea13dc33e1d501",
+      "bytes": 106724,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/vehicle-truck.glb": {
+      "sha256": "7de382da801189fcbf8672ae18ac97af6aa3e248234d9e50cd7debe16475e69b",
+      "bytes": 103488,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/vehicle-vintage-racer.glb": {
+      "sha256": "8528456ca062685ddabb713509eb60b82146e26343b283344c26811dd5d8faf8",
+      "bytes": 102156,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/wheel-large.glb": {
+      "sha256": "abf7c3395ddf3bec08f8bc06e56cc7479a002870aca96f743ddec26c6445df8b",
+      "bytes": 21552,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/wheel-medium.glb": {
+      "sha256": "bd1998461c9ef439a043ecd23633d9caa831dd303e4ab32658b4af048bb45ef8",
+      "bytes": 21564,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/wheel-small.glb": {
+      "sha256": "13887181606678bf29271cd838125e1784dc9a5322575d6e6cc5afbb036832ce",
+      "bytes": 21548,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    }
+  }
+}

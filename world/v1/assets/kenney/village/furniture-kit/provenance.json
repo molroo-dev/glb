@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "files": {
+    "LICENSE.txt": {
+      "sha256": "a32053f95f98e49689346bc1abe73a37edd6934930cfacf59d4dafb7fa231295",
+      "bytes": 589,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "SOURCE.md": {
+      "sha256": "1342cc2a1260c654534dbd8cbd97347eb02c0cc77dbdc29a11e708001ffb90be",
+      "bytes": 331,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "computer-screen.glb": {
+      "sha256": "ea36b95cc75c17a015dd434e9ed5bf9a1f434952174e8f33140686d3e36e1689",
+      "bytes": 6404,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "./LICENSE.txt"
+      }
+    }
+  }
+}

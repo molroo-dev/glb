@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "files": {
+    "LICENSE.txt": {
+      "sha256": "9a55f634e7b062f3ac9dcf8d9e104ebf2f21663aadd6dced9d1be4c4edf25a89",
+      "bytes": 314,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://poly.pizza/m/YYsK3gRCBZ",
+        "author": "Quaternius",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "shark.glb": {
+      "sha256": "385b9eba21f56832c36f3088dcc4440145ecc7225371e7d08539561e27f5d7d5",
+      "bytes": 527836,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://poly.pizza/m/YYsK3gRCBZ",
+        "author": "Quaternius",
+        "record": "./LICENSE.txt"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "files": {
+    "LICENSE.txt": {
+      "sha256": "93d7a7594d4329ee79840c9c04ae9a75f506a793d55563c0abcafc1ec80ab340",
+      "bytes": 673,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/mini-forest",
+        "author": "Kenney",
+        "record": "./LICENSE.txt"
+      }
+    }
+  }
+}

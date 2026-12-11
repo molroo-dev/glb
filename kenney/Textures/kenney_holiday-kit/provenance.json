@@ -1,0 +1,1301 @@
+{
+  "version": 1,
+  "files": {
+    "Models/FBX format/Textures/colormap.png": {
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "bytes": 12777,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/Textures/colormap.png": {
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "bytes": 12777,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/OBJ format/Textures/colormap.png": {
+      "sha256": "015fcc1664be7576f468a98bc4f5f329ef8b3c9caef0d85b2a4dc0ca69516863",
+      "bytes": 12777,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Preview (Large).png": {
+      "sha256": "f048c861dd64a41e76e1f32285ff04d7614e2ddde74b3ee46f118139de2440dc",
+      "bytes": 429073,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Preview (Transparent).png": {
+      "sha256": "f828ffcc0d839244789a5703c2d9964a25d5d71b92837f0feb1383946bf89129",
+      "bytes": 214296,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Preview.png": {
+      "sha256": "16a4369df81a0750696c5a087df3c521515486e51f945c83b20e2b76340e8aec",
+      "bytes": 135291,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/bench-short.png": {
+      "sha256": "56044a55862eb13e0abcf3b2a5fa2124db807ef1d8b1d82d2451b9fd16410cbf",
+      "bytes": 1550,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/bench.png": {
+      "sha256": "325a47983305c7cb77f35ea5ebbc6bd0d677b822c7939e750085cd1529300980",
+      "bytes": 1662,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-corner-bottom.png": {
+      "sha256": "c226ea93ce836d35178b8e27b157555e13a92325ffb2c2a7ec16cc364fd98c4c",
+      "bytes": 1026,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-corner-logs.png": {
+      "sha256": "fc8396ef6264005340352e4e756b7647637fa31bc22ed2eb7bc92c5bc45a611a",
+      "bytes": 1393,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-corner.png": {
+      "sha256": "ad306d7eae4c5c49ecbcb2859e517dc806bd9c5ea060ee1cfc5682f3a002d8c2",
+      "bytes": 317,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-door-rotate.png": {
+      "sha256": "549afcc20123ad29654aef7c770abbbfc485effb530cc7ea7946ffb29262cf0b",
+      "bytes": 1943,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-doorway-center.png": {
+      "sha256": "7a32c8b27140e1dd275a6466f99f47da1409d8c1d4209b185ad5443598eac336",
+      "bytes": 1147,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-doorway-left.png": {
+      "sha256": "7af3d0620dc0d28726f87b96f378148c697ce4fa616dbbf2fe0484fbcff0b5cb",
+      "bytes": 1783,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-doorway-right.png": {
+      "sha256": "9731b8ea202e8433a1d2a0fa42f455528baf84feb6129e5434f6f8ea57e87756",
+      "bytes": 1583,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-doorway.png": {
+      "sha256": "7f72b126e4622eea58440c0ff1409619a0115763278fe14c154444e567321a11",
+      "bytes": 1792,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-fence.png": {
+      "sha256": "cc84a18641566b0b3699c0ef5cbf21bda7aade49ca2e2217a75b9abb0fbb48e7",
+      "bytes": 1345,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-overhang-door-rotate.png": {
+      "sha256": "68ab39319df7c12f3153e9069f506b454cae8080e4ef3032a6fb70b2e926d850",
+      "bytes": 1993,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-overhang-doorway.png": {
+      "sha256": "65a62e226bc8564a246b7015892ec86e281c257a1ecb61aec53008db6e584036",
+      "bytes": 1859,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-roof-chimney.png": {
+      "sha256": "3e8a19e3815d9a66214a00c033febab3c6561cbb00c20b1b60407670970e817c",
+      "bytes": 1601,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-roof-corner.png": {
+      "sha256": "17164efb1d1b7d3cc60d04746545b0167d16596701cddb446cf15fd98526250f",
+      "bytes": 1578,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-roof-dormer.png": {
+      "sha256": "2fec1c9de865f12116fc88b111dcb38a3a2ad591ab22e578578c0987fbcd312f",
+      "bytes": 1800,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-roof-point.png": {
+      "sha256": "eaf6203fd4b106227df9a5da2bad8a8d4a24a50522b231f32dbe1f9cbbd0eb14",
+      "bytes": 1633,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-roof-snow-chimney.png": {
+      "sha256": "981c9ccf3f875badd166ec09da884a84325b27d46d8a67acbced3ffb02298ef2",
+      "bytes": 1619,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-roof-snow-corner.png": {
+      "sha256": "77bd036cc4b3afaebb185b7efea9b1db299151ca1ad005a2d8838ffa5af1450b",
+      "bytes": 1605,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-roof-snow-dormer.png": {
+      "sha256": "0fae6c313c92ca0bfb82b98b19c36b7a3825af2c33e107d6386c0cc7aef30096",
+      "bytes": 1816,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-roof-snow-point.png": {
+      "sha256": "b2880adda582a341fcebdba0652cd82c43e2db4b613847ed8758d347ae51c91b",
+      "bytes": 1689,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-roof-snow.png": {
+      "sha256": "a4873d0e02933e5761c2bcf5f05e50bb0fe3580d9bccb2068ecb497ac726f097",
+      "bytes": 1561,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-roof-top.png": {
+      "sha256": "e2a124e0d3ddb20247176b156b1625f47ce158e695557ca4e968dd240cb7f866",
+      "bytes": 1036,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-roof.png": {
+      "sha256": "8db873667c8f8ce9e98cd757da555dca10514fbe317a5a3bd2322d4993010eb4",
+      "bytes": 1557,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-wall-low.png": {
+      "sha256": "33a386bb9536e9920f8fda9cb733dd173f68bcb6e0e002f9dcd3d59a6387a6cc",
+      "bytes": 1447,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-wall-roof-center.png": {
+      "sha256": "ada1306b2da68f03f46b6101ae099f08cec874c39b2f9be2a259c9686fdaf2e5",
+      "bytes": 1553,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-wall-roof.png": {
+      "sha256": "dda61cbb560a327a81a47c69513f718b9cc59925f217ccdee5ee4194be3a4e94",
+      "bytes": 1677,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-wall-wreath.png": {
+      "sha256": "7996022614e02712c14bc8ca406804f5aa8d64ef52709cf9afca317bdf8b6630",
+      "bytes": 1977,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-wall.png": {
+      "sha256": "e11147885392bebcfe4452a118bd664e99c9b9b0809f6715046ccd2925f8b92e",
+      "bytes": 1651,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-window-a.png": {
+      "sha256": "821464091ce93022142cfda395b1c2c40daa0898ef3121dfcf08fdda5f7e29ca",
+      "bytes": 2001,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-window-b.png": {
+      "sha256": "58184f13f3089320492f28480444ae3d82c4215f81ec0f1fed1bc6631382fa81",
+      "bytes": 2008,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-window-c.png": {
+      "sha256": "1e398cbd389a938e02f8dc3338b74cbda638cc244887acf589c20f45d96779f3",
+      "bytes": 2019,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/cabin-window-large.png": {
+      "sha256": "b06c43b7ccec8eb11022b02aa4f22100cd6fcd0ee762254f26a37fd63f046c0a",
+      "bytes": 2223,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/candy-cane-green.png": {
+      "sha256": "63295b2224ad8635796b9cbcc49a39ddd3183933e3f84866bbd6ac744c8d1897",
+      "bytes": 1409,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/candy-cane-red.png": {
+      "sha256": "8a9abec0ea785b200291cc301866eb288ba18842f9e0c7e83f895131826f469a",
+      "bytes": 1410,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/festivus-pole.png": {
+      "sha256": "74d29fd2a0689cb52936667f3bb0fbb906abeb2cc95717e5523db3fa22c91b0a",
+      "bytes": 1030,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/floor-stone.png": {
+      "sha256": "725250a590a38789a21eece941ee20dcfaabc34e77ac386c99de7e29d7b8f585",
+      "bytes": 1449,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/floor-wood-snow.png": {
+      "sha256": "1897339b5ef5763ece230d98439e9b78b6c748e7d6aeb31bfc7f54a4cb98b5b5",
+      "bytes": 1196,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/floor-wood.png": {
+      "sha256": "a7be215a5af33434aeb289d2f06d0a8ed53ced28e6a44d233f7d3b5cb20e6973",
+      "bytes": 1289,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/gingerbread-man.png": {
+      "sha256": "1a13a3295309f42c8da004a57c2908f4cbb8d6e053cefe613f0b0af93734d489",
+      "bytes": 1755,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/gingerbread-woman.png": {
+      "sha256": "558286f4b03b916ca2e4c9cee90d3c45d1e80dc47506b76589cf11560b997aec",
+      "bytes": 1850,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/hanukkah-dreidel.png": {
+      "sha256": "d598bfa7b53b97a9be907e057283d38a1c7524c07e8f2644104e73c8703e770a",
+      "bytes": 1534,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/hanukkah-menorah-candles.png": {
+      "sha256": "438fc5a80237633980a0edb41efbf18e54eb8a5815e3280a1eb7c72c69c84d27",
+      "bytes": 1751,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/hanukkah-menorah.png": {
+      "sha256": "87908047708e7123f7d3a70e09200d3cfc8a4c35dfd8d858c1c82ec89cf9d27a",
+      "bytes": 1770,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/kwanzaa-kikombe.png": {
+      "sha256": "9041d40a838c6299b286735a2053f335274ce8b2ba0634a7bfc412189efe6349",
+      "bytes": 1739,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/kwanzaa-kinara-alternative.png": {
+      "sha256": "2a45d191c1eb8e1850cf4bc12f5bfad0739be2af2595e860874458fe2c9eeba1",
+      "bytes": 1926,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/kwanzaa-kinara.png": {
+      "sha256": "c10ca450daca8bd8ae8660d5629258744810604e645aea40aa0e420f671423cd",
+      "bytes": 1840,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/lantern-hanging.png": {
+      "sha256": "ffb8c267d2a55f6a44335f23cdd05b707cc0d279ce5211432353c0123bf174f2",
+      "bytes": 1618,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/lantern.png": {
+      "sha256": "e72722079a39d600b5d93fc66c1c3bdc740abf2e2525684d40b3d8bd974ab352",
+      "bytes": 1242,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/lights-colored.png": {
+      "sha256": "185cc40b45254309a538135f43cb672cf6bf48183f1130eea6eb804fa389b3f3",
+      "bytes": 1059,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/lights-green.png": {
+      "sha256": "8aba5730455193bf840cac0e01f398604dc56bf0e7c93884864b1144c8da4286",
+      "bytes": 1052,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/lights-red.png": {
+      "sha256": "5a3460b6528f00180495c4c9033ff1c88fb9f07645cfbda1fd0a161a2563bce5",
+      "bytes": 1049,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/nutcracker.png": {
+      "sha256": "0a1b9a06f9d96fb1486f3a4e78d130059dccbb9076f69bb6d37e7ee521c34619",
+      "bytes": 1599,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/present-a-cube.png": {
+      "sha256": "205aa4b4492f944ac01bf5b2477a5526405e845d0d2c382bc49841058705004a",
+      "bytes": 1702,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/present-a-rectangle.png": {
+      "sha256": "7ca00292bca48b66871d6f7873969f5d73dbe5ad0573195df365a81100e98f96",
+      "bytes": 1781,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/present-a-round.png": {
+      "sha256": "1f6ec606b74a61b1b0e65e9feab690705d2e724cf796405f150e675885a8f059",
+      "bytes": 1737,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/present-b-cube.png": {
+      "sha256": "28774711906549ad30ecf4488f9a59c637bc5c92f212983027a16457da327c5b",
+      "bytes": 1733,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/present-b-rectangle.png": {
+      "sha256": "7eee83a32aea6c702624208366bdd242af73397df143c8ad3bcbaf013269fe2f",
+      "bytes": 1788,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/present-b-round.png": {
+      "sha256": "76d1d30ef592f9e57eb4d23b23d59dd3d01c590d9eddcd2ec9bcded2d6cfbaed",
+      "bytes": 1768,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/reindeer.png": {
+      "sha256": "c0028880962ec19bee64d8b83c22023f657b880f9158b6c2aec742086f711ba3",
+      "bytes": 1669,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/rocks-large.png": {
+      "sha256": "47333f2a05f98ff0ffc500c36352f5a5f71dc2eee7a915c83cfe759703f2b1ae",
+      "bytes": 1852,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/rocks-medium.png": {
+      "sha256": "64b082ebdc7f6b74c7baaa590c666cf0c97a637913d2826dce998648b1d906bc",
+      "bytes": 1771,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/rocks-small.png": {
+      "sha256": "4d20f99249a72d4971900e0730b9c5955e2a7e54be1542ca79cbc092a893e189",
+      "bytes": 1942,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/sled-long.png": {
+      "sha256": "5459a7dce83f3da56a0868f079e30dd5928ff328d5851f3ee265051b1097dbe0",
+      "bytes": 1804,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/sled.png": {
+      "sha256": "4a823a79a1724054be4ed9bb0e3a88948adb4073adef9051c59682122ca3545d",
+      "bytes": 1892,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/snow-bunker.png": {
+      "sha256": "ef60dd7e3b3d723fc63a2b7a97f3e51df873cd0e6b9ace57c71b274e15d1f923",
+      "bytes": 1563,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/snow-flat-large.png": {
+      "sha256": "757b75da1c642ce847f9cd598ab0263c1f7d0759c471f1c6e9d13f191346533f",
+      "bytes": 1061,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/snow-flat.png": {
+      "sha256": "364ccc45e98e0e2d39a84315886c7d2c737856767132184857d5811935eddbbb",
+      "bytes": 1271,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/snow-pile.png": {
+      "sha256": "79c9c5c20403e6e5b64d6c0ae1ab0b8594baccf07e5129b85071229e1da686c4",
+      "bytes": 1717,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/snowflake-a.png": {
+      "sha256": "47f67e3065698ebc4db00c62524de7c11cec58e6ff2000c25ebc08529a7aad9a",
+      "bytes": 1949,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/snowflake-b.png": {
+      "sha256": "cf750f3e5ef8a72fd7523550362584af72af2fc1e28d82b87ffd7110f37be5f6",
+      "bytes": 1899,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/snowflake-c.png": {
+      "sha256": "7db4ff2d06ef37f8b7ab2e34536e4666142381d67d82a14338f9ca35fbe0eb2b",
+      "bytes": 1826,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/snowman-hat.png": {
+      "sha256": "b9e04af203cbac2090877fcbfec49dfbdbe22d4ba61dbd593bc5a376842e1a41",
+      "bytes": 1692,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/snowman.png": {
+      "sha256": "7cf8e2cb56dad0efc34e6b11e5b3208f736cd5ba9c4888357f1c9336cd41b7fd",
+      "bytes": 1846,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/sock-green-cane.png": {
+      "sha256": "e9d20aec543829307b7e2874cd79648d6d7ca0c83c2d374efe41455af0b2f715",
+      "bytes": 1562,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/sock-green.png": {
+      "sha256": "7af639a5816cda3c3cf6fd26f0d5b5a3dc83c43c55e84557782e87c18dde4bce",
+      "bytes": 1497,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/sock-red-cane.png": {
+      "sha256": "e2f261ed0683c479b23b52847229b8d5566731ec1c0c0171f32f936447b62b88",
+      "bytes": 1559,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/sock-red.png": {
+      "sha256": "42088a73323bd8c93becbbe90024c25ec0d17dbc34530aa19bf4c45462b79635",
+      "bytes": 1506,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-locomotive.png": {
+      "sha256": "9ed2f9a17cdd7e2d47095df8b78e8006d3d096531ecbe8909802d6755b635a3f",
+      "bytes": 1874,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-tender.png": {
+      "sha256": "0a3db566d21f104dc9eba521457d17f04321c749434fe7df8a523488f05865f3",
+      "bytes": 1785,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-wagon-flat-short.png": {
+      "sha256": "7eb4c01469ae3fdf5b0e528b80e0095c5fc2f851d3e77f9be9c108ee6c383d7a",
+      "bytes": 1643,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-wagon-flat.png": {
+      "sha256": "7dade46abd4b1f5c3257c808866a656ee8c4ec9ce00170e98bc5b7198373197c",
+      "bytes": 1490,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-wagon-logs.png": {
+      "sha256": "da65aa5ad4b0f2b9c19ca12ed9aa16bc2ab124aba85dfc1e7226f818213916be",
+      "bytes": 1671,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-wagon-short.png": {
+      "sha256": "a2a19b672c8fadae59017db78a19ea73c2c1a9bc32c9a93e95587766aba94a1b",
+      "bytes": 1942,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-wagon.png": {
+      "sha256": "a69afeb6edfe42093b4600d62f210aa74a5450e1796e6a86a6aef812889452ca",
+      "bytes": 1723,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/trainset-rail-bend.png": {
+      "sha256": "d6a3e23f2331bb51579f46532f64213f4a6e6b2cdf4a3af289715e7077025c58",
+      "bytes": 1182,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/trainset-rail-corner.png": {
+      "sha256": "e9557423647c445036fc430a71e470ff4091c4ac673825ecca80c2a462b04e41",
+      "bytes": 1371,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/trainset-rail-detailed-bend.png": {
+      "sha256": "819175c05ebaa8c02428eda2fd97775a698ea4a9b7f2eb540aa0327ba8ede8fe",
+      "bytes": 1318,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/trainset-rail-detailed-corner.png": {
+      "sha256": "6056405c4a6d914e2aa77b6dfd8bf0c4f1080c718158d7ba8689bd03b7e23989",
+      "bytes": 1419,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/trainset-rail-detailed-straight.png": {
+      "sha256": "0035619f38aafb53c3c2015b92b226dfda5197705afed7f0a4fb78836015c851",
+      "bytes": 1469,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/trainset-rail-straight.png": {
+      "sha256": "20d5fafd4238197d9ba396fd2289bc4debf48f8774982697f8a120ac1ea63536",
+      "bytes": 827,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/tree-decorated-snow.png": {
+      "sha256": "bd196a5319176f1f756435916329ff9841ff5bcab6e3cea245c2acfea423ccfa",
+      "bytes": 1555,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/tree-decorated.png": {
+      "sha256": "8f5882bf168548fd17662d2c142bf4e09b3deb69f0fd8e27007cd7e4cbed3011",
+      "bytes": 1539,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/tree-snow-a.png": {
+      "sha256": "641897fde7b82876527e02f0a8859245aac18cf855d6b4164229619683da165e",
+      "bytes": 1608,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/tree-snow-b.png": {
+      "sha256": "343ba4298cc7a1db6cbc56f7cbf72d714ea57983033841af21b0168e9e47c0ef",
+      "bytes": 1638,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/tree-snow-c.png": {
+      "sha256": "defbbe27a9956c2188b2e68c2bed6d8975ebe88d2b8abaa4cd4043d725f45609",
+      "bytes": 1613,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/tree.png": {
+      "sha256": "8050825ccb7e7f64d10d94b507d4538a9ca1ec5307e2a684527889489acfdc11",
+      "bytes": 1634,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/wreath-decorated.png": {
+      "sha256": "d27ca424c804186808cac902292d9ad8a189952577f5c151c7a1676b0fa42cc8",
+      "bytes": 1906,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/wreath.png": {
+      "sha256": "086f33618ff65d46d72126f30e3e821fb1c35e8bd6fcdff74343eb201b357160",
+      "bytes": 1947,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Sample (Large Transparent).png": {
+      "sha256": "a71a4be4a985a4f480693aca92f1bfad0f52e99c3e42d0d5c29950dcb602fef8",
+      "bytes": 241830,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Sample (Large).png": {
+      "sha256": "7768ff2a52849281a2542f70d593a31af14186cef79934387f1e5848ae21edfc",
+      "bytes": 364598,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Sample.png": {
+      "sha256": "a1f85ff0f64694f0fceaf4d5240bead43c30f8c61f1c3e4bb0c67b2cef740095",
+      "bytes": 115294,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    }
+  }
+}

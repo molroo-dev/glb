@@ -1,0 +1,2201 @@
+{
+  "version": 1,
+  "files": {
+    "Models/GLB format/bench.glb": {
+      "sha256": "186158dfd2cb41896a71e3bc73263be58458e0291456041861ecb3cb189a8461",
+      "bytes": 11276,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-cap-back.glb": {
+      "sha256": "1bcdcd9df7dd36ae62f4108c6779b2a4405306ca226d98289e44118da6f22925",
+      "bytes": 2368,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-cap-front.glb": {
+      "sha256": "016a5ffb7865fce2a281ca1aff9f6058d96a1714e05cc75f9e19c0b7d9df6cce",
+      "bytes": 2396,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-corner-large-ramp.glb": {
+      "sha256": "40269d23fae00bedd3b64fa01f0e739b8a5c33ba6c658e528c252a33ae3a81c1",
+      "bytes": 40248,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-corner-large.glb": {
+      "sha256": "f9156c0c2b9026f78fdb0efb1deac9eeca3bee7591d69c5ef56ebdc3de850550",
+      "bytes": 40236,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-corner-small-ramp.glb": {
+      "sha256": "748701d0e47174ffcf8eea2c7b90d27255dda88e9e0160280fa52a8a2cfd8901",
+      "bytes": 23632,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-corner-small.glb": {
+      "sha256": "bb634c142d0260f115753117ef3f42085988d5aef309c1543ddef39b5017a9d5",
+      "bytes": 23616,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-curve.glb": {
+      "sha256": "88145475d59cc27bcde94893c4387e4535c13ca843a9aa9fc05af872db376bb1",
+      "bytes": 29992,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-looping.glb": {
+      "sha256": "9166e1e7b5dba8f65a61bc57bb0cffb9cdea3e519c454e5e465aef97f056ac8f",
+      "bytes": 81576,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-segment.glb": {
+      "sha256": "de9922b2a0217119a5928bc27976c7c9b3ea88ac4c4399bae083a8f408a3357a",
+      "bytes": 4476,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight-bend-large.glb": {
+      "sha256": "7d1f57c8aae7b69f5b02c6a98910425fa4f7017543a7d14b6642fe7cef493341",
+      "bytes": 40228,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight-bend.glb": {
+      "sha256": "cb3081850a26bd19a1a2bd64cb97f2baf00c611b9626e815f962c103e30dbb39",
+      "bytes": 23592,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight-bump-down.glb": {
+      "sha256": "819ca186a47bc71b723f6f347b791280d21f8c4beea4cc5400ca228ac09ff40d",
+      "bytes": 27332,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight-bump-up.glb": {
+      "sha256": "c28c39415118ff1efa6fa1fc140e2b7972eb89954619c0bd12242a69a2e7c09e",
+      "bytes": 27332,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight-hill-beginning.glb": {
+      "sha256": "88fbbb1308fd549862aec17878b9ff8af24e9e62a0e13c58d64a9fd977892a1c",
+      "bytes": 27364,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight-hill-complete-half.glb": {
+      "sha256": "0c3402a4b99742a9eaae68766468243ac09e6bc8a220e36281b6a52dc5b8383e",
+      "bytes": 27356,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight-hill-complete.glb": {
+      "sha256": "2f17e42b3a37151cd738f194da06f00bc30566e42e1c8c2353a6e5425f3927d5",
+      "bytes": 27344,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight-hill-end.glb": {
+      "sha256": "3630d956a0dd8f11020a4ddc8a8c995a34e6d6193a464882bc00ce902839518e",
+      "bytes": 27344,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight-skew-left-side.glb": {
+      "sha256": "8fdaacfcee2a5cc63302b0bcb1e90ff56bcc56235448032026c858e9ab1d31c9",
+      "bytes": 23608,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight-skew-left.glb": {
+      "sha256": "12d0ce451e9b986dd1e17beaf1a8249699733adbc39b33d7a73bb28357a7e587",
+      "bytes": 23604,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight-skew-right-side.glb": {
+      "sha256": "7f63e0b593874d6c0989ab59d0a9f9e78bd4e4c98c777d14584cb016c6d344ae",
+      "bytes": 23612,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight-skew-right.glb": {
+      "sha256": "c7e591f1d5ca930bce36d53407c8d57ca75c0559a792b7e4808629613445d42c",
+      "bytes": 23608,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-straight.glb": {
+      "sha256": "d5c6ff4c36176e33e2d84398d48c31de5ff896617d981d8b45f702dbfe96c747",
+      "bytes": 23556,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-flume-track.glb": {
+      "sha256": "93ec8f7307f2bbe3b322d8ac68caaa8a4d0866e550e3813350302c97e1b6ef7f",
+      "bytes": 5452,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-cap-back.glb": {
+      "sha256": "ba71b904584fd1ab2d6ce6d2919f8e25cb4d87995cf19507db51db897058e37c",
+      "bytes": 2772,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-cap-front.glb": {
+      "sha256": "297dc6a15d08461642d4052fcd6e36be37900b58c8c8552c3a96264d10868424",
+      "bytes": 2780,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-corner-large-ramp.glb": {
+      "sha256": "2e8156fe625c497afdbfad7ee6def58de653ab34c5366321c7b273cc1d14879f",
+      "bytes": 57468,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-corner-large.glb": {
+      "sha256": "47114947a91143549446824ac89ebb9135dc5c4f1dc8abecba557e171a13b65f",
+      "bytes": 57432,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-corner-small-ramp.glb": {
+      "sha256": "c978a56adaf84a091680538b594208cd923143abfaf6be7736a0a45c60c8087b",
+      "bytes": 33840,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-corner-small.glb": {
+      "sha256": "8ab6abbc998be8aff074153e20ef5ab3011a4787f98020bfe0d94d1a99be6786",
+      "bytes": 33824,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-curve.glb": {
+      "sha256": "43d55d1980e4554324241c8da73d61b1e562969823d982275de9976171a022cf",
+      "bytes": 42460,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-looping.glb": {
+      "sha256": "e1ccc2561218bc04fd3c60517e2c2b37f46ce2a928fe0111b139499a178004e9",
+      "bytes": 112012,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-segment.glb": {
+      "sha256": "d6ee67382c85174d81a8f4db78761d68f26eb280ce25845793671c8c615d64f5",
+      "bytes": 4224,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight-bend-large.glb": {
+      "sha256": "8494d4c6a1029cf6a4a52424d2455bdbd7d9ac222a9d5e3a800864d732ca8763",
+      "bytes": 57440,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight-bend.glb": {
+      "sha256": "451380a76870044949180416361e574dc6b9a79e5f95eff02c52da8d623b514f",
+      "bytes": 33812,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight-bump-down.glb": {
+      "sha256": "d81acf856b9e2a72b99fbcc2ba0bc6b33da77ca92ae19054571154a1b9473bf8",
+      "bytes": 40068,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight-bump-up.glb": {
+      "sha256": "d7155664109931d21fabe681811acb41aa995677e6e08ef287ec6275f0635c77",
+      "bytes": 40048,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight-hill-beginning.glb": {
+      "sha256": "b48873927b127bc9c9dd72a01b97b2bca19ab0f806ea273c6fe9feb388ddb935",
+      "bytes": 40084,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight-hill-complete-half.glb": {
+      "sha256": "efd175dccf583b5bb7f2dddd451b805a262e72f268f68994ba642925d21a751b",
+      "bytes": 40080,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight-hill-complete.glb": {
+      "sha256": "0e579e2eb23ac04c582c1fb6de01291eda069a506495d866ede40f7d68b9f7af",
+      "bytes": 40064,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight-hill-end.glb": {
+      "sha256": "55b668673c4f49028a78d957a0a084e62b58f131b77471182dcb829433691bf0",
+      "bytes": 40080,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight-skew-left-side.glb": {
+      "sha256": "c4f8865165d7f8268664da0c202da99e8b18b695a4f6961e26dbf9f44e5ce8bf",
+      "bytes": 33844,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight-skew-left.glb": {
+      "sha256": "e4f4184e771d62db01bfc2a3ef608e12b3379f364655a312c6e79c7e70c2779b",
+      "bytes": 33824,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight-skew-right-side.glb": {
+      "sha256": "ae6bafd43b0f47e15639369ebbe649fbead48c026ee8f515c16890eff791d2f2",
+      "bytes": 33844,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight-skew-right.glb": {
+      "sha256": "b74515d12f74980c087375b3b663ba4847221502e2b6768815f9cac53a129d51",
+      "bytes": 33828,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-straight.glb": {
+      "sha256": "1f215f0fbec5bf4045cfbfeee50dddd4348c56cf10ed8116e390f53bb5befdc3",
+      "bytes": 33780,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-hanging-track.glb": {
+      "sha256": "472cc9b169b9ce128491904bd15be243d18a1a784848e82c1bfc9cc8d21ff932",
+      "bytes": 7772,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-cap-back.glb": {
+      "sha256": "824294fae12af3fa831e25818cdffc519b1f2bff2b49963c4e8ba7f9b316d89a",
+      "bytes": 2380,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-cap-front.glb": {
+      "sha256": "72ab7d25c72328c7a9cd3a454a8400d426c6ab63bd72b6220397c8c3b6ced933",
+      "bytes": 2384,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-corner-large-ramp.glb": {
+      "sha256": "3c0b20f5335404aa79ee193b803a3adb412048b73b1a6a539a14e0df1710f487",
+      "bytes": 39264,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-corner-large.glb": {
+      "sha256": "20c36e7dc0fc9ed3fe076ed54b4fda6e42f58dc288291295f175811650fd6841",
+      "bytes": 39248,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-corner-small-ramp.glb": {
+      "sha256": "f7acca3a8c8689ef621670d85f3dbc0b6af0360483d7500ea5a24cd42630b761",
+      "bytes": 23068,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-corner-small.glb": {
+      "sha256": "46a6dfe1c0265b7f90320bd262a31a261ffaa0abb0d48a85dd6c9327a82685ee",
+      "bytes": 23068,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-curve.glb": {
+      "sha256": "4e5c1e2452a9475611e239578644f756f2cb29338b23273e5894ecdaf48606c2",
+      "bytes": 29248,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-looping.glb": {
+      "sha256": "db1405863263741be6fb273f795542af68c1e435752f49df192c6b4b616e82c1",
+      "bytes": 79012,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-segment.glb": {
+      "sha256": "61050c4c7c8f0fe1165667457ce8405c73a84f06257812cac22b2d84214bd6f4",
+      "bytes": 4232,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight-bend-large.glb": {
+      "sha256": "e05d7d29a23321e1845bbe195ab6779b0b0c633b772fb08d763f77ba6b301026",
+      "bytes": 39228,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight-bend.glb": {
+      "sha256": "88c6d5cc375218b93e38f7f393b870ccc31ab0eb7fcd8d2f86101649df868d04",
+      "bytes": 23028,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight-bump-down.glb": {
+      "sha256": "fc891623aadbb6b953368c7c1ff8d6faede0ee76723dd091502497c0d4dc38ba",
+      "bytes": 26788,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight-bump-up.glb": {
+      "sha256": "761c6dd99a893716d2b18a60cc6e7d7412012aeaff5f5f609b6be2c251d5b15b",
+      "bytes": 26764,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight-hill-beginning.glb": {
+      "sha256": "8c5f18f0bccf6fcb76be9efc3cf4cc55e2e6d5211d329e7b9ee2078886112302",
+      "bytes": 26816,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight-hill-complete-half.glb": {
+      "sha256": "844c10fc0ee7544ee9225546d7572f1ec57646bf318adc711538350f03b29299",
+      "bytes": 26796,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight-hill-complete.glb": {
+      "sha256": "eaec6cfc4c3b5b120d7572b9401ccb0c779050b4df775225fd922e575bedac16",
+      "bytes": 26780,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight-hill-end.glb": {
+      "sha256": "f40da174e2fbb2da8157773ddf8141f17de0709046269a542b0bedf1e182f05b",
+      "bytes": 26800,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight-skew-left-side.glb": {
+      "sha256": "bdd1034f50c707fbdfef7b4910523d59d72fd5b3c5da9c48e5c953cb41d69fbe",
+      "bytes": 23088,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight-skew-left.glb": {
+      "sha256": "d99bbecb8dcf60c2822435a013a55d1a1a31f46681e79916b3319b5416a52383",
+      "bytes": 23136,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight-skew-right-side.glb": {
+      "sha256": "688c3a3967a43253dbd6ad6a6b6dcb0e28dcaef13e4cddd7be9f77433caa8e44",
+      "bytes": 23092,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight-skew-right.glb": {
+      "sha256": "d3deba27a40bc730c0abf541d336cda2a87850b648fa7c18798e9c6006bba4e8",
+      "bytes": 23080,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-straight.glb": {
+      "sha256": "d35f70da0b878bbfb59e6582d484c0944135a951ad71dd7482d9fd61b619dde1",
+      "bytes": 22992,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-monorail-track.glb": {
+      "sha256": "149af7e1b2c753789077ab73be2722672f36f884f8eeacde383335c61dcf7fea",
+      "bytes": 5360,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-cap-back.glb": {
+      "sha256": "1f70a7b786d9b024f77c3c1514deb450a679c3003401f2ba48ae81e363cad042",
+      "bytes": 2552,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-cap-front.glb": {
+      "sha256": "3019e580bca39e8457abb6935e6d20b11228733e84940c7dff1c879895963661",
+      "bytes": 2560,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-corner-large-ramp.glb": {
+      "sha256": "14c8235dfc7d8e9f249d587166edb504fa842849d3b879778fed4bd5fbb4ba99",
+      "bytes": 45092,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-corner-large.glb": {
+      "sha256": "6b5c1f8c31098ee71404a4d5aac55e195f006bed89456d6cfa916fd3740a99ec",
+      "bytes": 45080,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-corner-small-ramp.glb": {
+      "sha256": "3953265ad409164a78a418add8b1347c7764c10d76ab602d595a9a230b500c41",
+      "bytes": 28480,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-corner-small.glb": {
+      "sha256": "89ade2681d1cb3db3f50ba70280b753b62ea931a3f38598809421e37ff4d260d",
+      "bytes": 28468,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-curve.glb": {
+      "sha256": "8f7645eab5c022b7b809384875c0f248000e2ec5dabf567d4807446f7eb04779",
+      "bytes": 34224,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-looping.glb": {
+      "sha256": "0e1e1c5ea61235a1d44adc386d44a08e78c43c8cb215a161f83657c9ee0c3a64",
+      "bytes": 80716,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-segment.glb": {
+      "sha256": "d7d01e2fa6512e62fa2e49bdf45ab96fc965a08e6ea74a567ac4177d445639bd",
+      "bytes": 2628,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight-bend-large.glb": {
+      "sha256": "e9f7450def7afd9651b1fff51b145954bc9acb5a5b66307a949eda79688881a4",
+      "bytes": 45080,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight-bend.glb": {
+      "sha256": "ff8372d23cafd9e4fb6a68119c434aec190fe4371b8d83c66b679aef7917bc6c",
+      "bytes": 28456,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight-bump-down.glb": {
+      "sha256": "a9c48b6ca37c7fd580493fdc5a51dcd7935ff59709ec2b0cf05bd907457418e6",
+      "bytes": 33444,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight-bump-up.glb": {
+      "sha256": "4eaa1e6a8332e12430edd5ed6504cdba11143c064ce16dd977d099c533bdb447",
+      "bytes": 33440,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight-hill-beginning.glb": {
+      "sha256": "afcb41731083f0a852f6736b890790c369a7e840daf0c761b0e320013ca75b63",
+      "bytes": 33492,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight-hill-complete-half.glb": {
+      "sha256": "ec499ea35ff39f6eb22cd54f44c3c1f74fd664dc2dea970dafd34502eebcfacf",
+      "bytes": 33476,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight-hill-complete.glb": {
+      "sha256": "65def32ab667f5175c6b4c2d5f953e0dfb808256454a3062e00d0e65101db32e",
+      "bytes": 33460,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight-hill-end.glb": {
+      "sha256": "4c8dc0cc61d6a224dfe5f9dbe611083edd4d45c5ea9c8bad81f30f75eca64012",
+      "bytes": 33460,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight-skew-left-side.glb": {
+      "sha256": "16a3850382b8df4f4dd010d9f5d82ca4519db97c5cac3f6a297ab8b1a0b8d978",
+      "bytes": 28496,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight-skew-left.glb": {
+      "sha256": "170774e4155144e5dc1659dbd260a8a7be4e8c9de5be4128cfdd9571fdd34dea",
+      "bytes": 28412,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight-skew-right-side.glb": {
+      "sha256": "64a2d662606227bba153cb40feb37dec0fd9ecc04c138bd41bf3d87ce7a6ae59",
+      "bytes": 28500,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight-skew-right.glb": {
+      "sha256": "694c271f468012d91e12993b4999272eb3463c9bad53a6648cdc33dd13984038",
+      "bytes": 28420,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-straight.glb": {
+      "sha256": "10cb102b8b94010e0185dc877836d82b1bb4cb96d27897a6bba538c85bd0a806",
+      "bytes": 28408,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-mouse-track.glb": {
+      "sha256": "a42abe09cf6587358340a6a4f9fa0f34bc990896e427e8e92f3529b149dfbd15",
+      "bytes": 6648,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-cap-back.glb": {
+      "sha256": "87c3811d8456e63a19c44d13bba431cc407f14af08f77ab3fa4a31ac044068b6",
+      "bytes": 2972,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-cap-front.glb": {
+      "sha256": "40e5f0e316ab0aecae182a993705bcf975fc4cfe4fdc9e1d1dfbd0f95c74807b",
+      "bytes": 2980,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-corner-large-ramp.glb": {
+      "sha256": "d270b7df1b8faac1621981e4ef88f564d2a00e6c28a54f0e46857dc382656dff",
+      "bytes": 75712,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-corner-large.glb": {
+      "sha256": "f4a894880482b38f7fe2a9a709f1f4751ae0a18af8131ff57d61fbfd47880fdb",
+      "bytes": 75696,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-corner-small-ramp.glb": {
+      "sha256": "59428f81755fc7be823825244936bba4c3aff65488e147fcdf68c6c3c9553174",
+      "bytes": 48568,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-corner-small.glb": {
+      "sha256": "592fdc39c1f59326a567987df43c978177f8a3d647de48b05f589f507663655e",
+      "bytes": 48540,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-curve.glb": {
+      "sha256": "6fa23a6d0e6e761617637b5621a385c72020a1cdb957af8b55cc3ddc6ca87c33",
+      "bytes": 58320,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-looping.glb": {
+      "sha256": "7ed4f314f52667281882727553e775e57def1281e8c5746c121ff6f88c7daad0",
+      "bytes": 137072,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-segment.glb": {
+      "sha256": "a3fbbfb62dc7579968d24b569127a6e99c6854a9eb8d059f339d50152eb81925",
+      "bytes": 4124,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight-bend-large.glb": {
+      "sha256": "1313f9f0179ee2b7cfdc9a3cb50cc03817a6f09546e25640a3c5ff1c5062911a",
+      "bytes": 75684,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight-bend.glb": {
+      "sha256": "8a98cab8d3bec0ddcb1890fa635811c8ea32ecaea7c904a9cf9d61be37d3bc67",
+      "bytes": 48496,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight-bump-down.glb": {
+      "sha256": "65dd15e0281202a316cb7797476b7b1d27ec314459645fae6ea4b9205508b0c0",
+      "bytes": 56024,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight-bump-up.glb": {
+      "sha256": "88f344b6e055fbdb0f42d4f5d51282e8c7b3e04c8b864dcff830cbe78570d096",
+      "bytes": 56000,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight-hill-beginning.glb": {
+      "sha256": "15b4446e3249bdde1706e92b7d3baf60893923b2ed151790d7b5488bb56c0ab9",
+      "bytes": 56036,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight-hill-complete-half.glb": {
+      "sha256": "e05fdaa09858bc669ba0858b1efd8739cc0faba51a8ea5597bb4ffea475a8d79",
+      "bytes": 56032,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight-hill-complete.glb": {
+      "sha256": "bc46170ccc30af8e49bb1af081856802a9f15d73e18edb62e424c7fe4a449e6d",
+      "bytes": 56016,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight-hill-end.glb": {
+      "sha256": "5a5a76166b1ced091868a88e4b4dd22d832b86471c94f6232f77b0ea25b5519e",
+      "bytes": 56028,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight-skew-left-side.glb": {
+      "sha256": "1ae7edf819772ab3f33bab91481e5d45616bd19d264de6c50e5d1f1248778f22",
+      "bytes": 48560,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight-skew-left.glb": {
+      "sha256": "1fc5bead1e47b853c9fb64716af5a5f6b1203e1fa55704b65ff283a889e9389d",
+      "bytes": 48480,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight-skew-right-side.glb": {
+      "sha256": "f09f2b548854c2d5a48bb475bdbff8bf7067a667d645a7656eef217f35e4ce34",
+      "bytes": 48564,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight-skew-right.glb": {
+      "sha256": "b112211aa20b0cf26110b720ac3ab80ce7c13aab9c75adf3a801a4c013786776",
+      "bytes": 48484,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-straight.glb": {
+      "sha256": "1da423a1a4de2c271cd00352476defc421f2f78c592995ee4394132e44c6c92d",
+      "bytes": 48484,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-steel-track.glb": {
+      "sha256": "289090efbfc39d23456d0949914ba45e14c2ade3e6292ff1d163ffd3fde5ed57",
+      "bytes": 9064,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-train-front.glb": {
+      "sha256": "93ba6d909e281ac8ea9071e1f3b7138a6e806c5f829d520dc42125450ea97b39",
+      "bytes": 61468,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-train-hanging.glb": {
+      "sha256": "0e60c3916b9ae8c48b37fed551b9ff1e5f5116215736fcd7c26d3e7814bfca0b",
+      "bytes": 59900,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-train-safety.glb": {
+      "sha256": "eee12f459980b180d117e2470484497db7e1002b97e61a5adf93d0b1d35792c5",
+      "bytes": 79756,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-train-wooden.glb": {
+      "sha256": "ed5ffc5e5175362b70de3a49e20a1ad6e0e0224ebe31392c75cdadb77c57ca85",
+      "bytes": 69488,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-train.glb": {
+      "sha256": "008264283ddaf6fc89d496da73cd0a6dfc5b3e38db3165a8923052d06fc9eaa4",
+      "bytes": 60428,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-corner-large-ramp.glb": {
+      "sha256": "43d565790f8d62e9ee4ef76ce553ad8f3654666bb8cd06c5af195abc5911d8a2",
+      "bytes": 104664,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-corner-large.glb": {
+      "sha256": "4c3cba0f44d82ba4fecbe45555e3a24eda33dbe6f8752a3aea736008d49663a9",
+      "bytes": 104632,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-corner-small-ramp.glb": {
+      "sha256": "8c73e3b20c73ab083292c4c237f415542799115eedc119a5284a1a65cd322b80",
+      "bytes": 68132,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-corner-small.glb": {
+      "sha256": "d363d9f2ec70e476187edea40cdb14499a94560dcaa145f5afe6bca3f1bd7100",
+      "bytes": 68104,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-curve.glb": {
+      "sha256": "76255416c94483f47f5d4816380b412e35621948112fe63513f675e94be31775",
+      "bytes": 81336,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-looping.glb": {
+      "sha256": "04ef71ce073b5dbc48983893ca3744931cc80b4aa32df065f3df249d656926b5",
+      "bytes": 187524,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-segment.glb": {
+      "sha256": "7d28a51b2cd9b13c9cce7ed7adac7f628ef7e12fe7ef46ba8f4c4a83625f0240",
+      "bytes": 4944,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight-bend-large.glb": {
+      "sha256": "1c28e346ed5191e031f6fd620cadd75d90d7fd4585cd1f92ea0643189b8e7bdb",
+      "bytes": 104688,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight-bend.glb": {
+      "sha256": "4d4f46f3e16af332a2fc742bfb08a9def0baca4eda9fd356139d9d706999ef46",
+      "bytes": 68132,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight-bump-down.glb": {
+      "sha256": "3cea922c6d9b020933de89ba22d5adbf9d468a7279a0749d7440f10b939ac6d2",
+      "bytes": 78120,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight-bump-up.glb": {
+      "sha256": "104e6bf2595f2d8f4abb1a7a67d16ef549b268204287241907d95612e9bd3a4a",
+      "bytes": 78112,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight-hill-beginning.glb": {
+      "sha256": "fe34c1d6e52fa2e8537abfdb8c4f60a93fadbe6a5019bdc3426b1ed87b416c8e",
+      "bytes": 78148,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight-hill-complete-half.glb": {
+      "sha256": "99e4ef48462a9489892d30487f67c382b6f3ce8ba13fa9be4cbc3912949873bf",
+      "bytes": 78148,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight-hill-complete.glb": {
+      "sha256": "92077da1ee2c51042ec0789390cddc811347fab94674b432fae4752ef5ce64c5",
+      "bytes": 78132,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight-hill-end.glb": {
+      "sha256": "1f39b96a01595fe068285898dbef6c2a780d753cf29fadd5ab79069c68cf0ffb",
+      "bytes": 78132,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight-skew-left-side.glb": {
+      "sha256": "f3c96b032fe2119058fa5f8d9b0ac04910c1f377faa2e5441ab921f29551d344",
+      "bytes": 68148,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight-skew-left.glb": {
+      "sha256": "a6e006fa6f31a50b83c88694df7bf81f154ed9fc507fd883d420d5ab7dc6912d",
+      "bytes": 68168,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight-skew-right-side.glb": {
+      "sha256": "cc69fd2712e2453b99196c10d412017944c293ee99a8cdbab4579b9ee34011b6",
+      "bytes": 68148,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight-skew-right.glb": {
+      "sha256": "fa16de800a017e681e888a29645c6461a7e255481aed915b6205ce5301c565ba",
+      "bytes": 68136,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-straight.glb": {
+      "sha256": "ff1a44a8af42e2bfc20b3ea9b05c8828de5bbd6c18f31d8f98f4ead9e0b90873",
+      "bytes": 68072,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/coaster-wood-track.glb": {
+      "sha256": "b2933764d14b967732e1fa7eb4986e8e6134023f5a102744b0da5df6a2fa5d14",
+      "bytes": 11332,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/flowers.glb": {
+      "sha256": "55b401daea0065be2be7ab85b8a80344991107e6681792dca34e685c49496306",
+      "bytes": 25944,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/grass.glb": {
+      "sha256": "488198d9337b4c6ba6a16e686863ef3f7dfaae1ad96ce80f945c1bbdbdf6e672",
+      "bytes": 8984,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/park-entrance.glb": {
+      "sha256": "bddb62f3de0368312809b9351764dc22c963ee4797b15a89a3e16005077eef37",
+      "bytes": 85968,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/path-corner.glb": {
+      "sha256": "1b2622e6889ee8b84fda127b24612fcf252bed077655c50152667d90a2e43ae9",
+      "bytes": 11532,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/path-crossing.glb": {
+      "sha256": "e4f8bd3313cfcc4b024d7877545fc302701a0e470391f29ca2019b7e2994ddb9",
+      "bytes": 19448,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/path-exit.glb": {
+      "sha256": "4205ed06d8b7dd8ae5cb4332ad6e329734bcc8f80b583e921f0375bb891e3e79",
+      "bytes": 13648,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/path-split.glb": {
+      "sha256": "3d1401b1adee561a19dbc47a5aafad382fbb1287afa7f4c31fe2eb689fb73efe",
+      "bytes": 13704,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/path-steps.glb": {
+      "sha256": "13627d287eb59609e3f51a3cc58ce75593e1e557ccc05ce8e9792d2b07a43fa1",
+      "bytes": 13556,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/path-straight.glb": {
+      "sha256": "22c416d5fc46adc99862e93141b9f1315b04d334eb96f640839a235c7c376034",
+      "bytes": 8416,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/queue-corner.glb": {
+      "sha256": "ec0f68e68c6b5a4f81f98ef3b61084cc10e445f9c479d1f626ec79cd71a46076",
+      "bytes": 15716,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/queue-crossing.glb": {
+      "sha256": "94bb376b5b15aa0a366640e3539559c6e1a689878c3dcc891cb3ae1e07e069a0",
+      "bytes": 25164,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/queue-entrance.glb": {
+      "sha256": "497989adc01982c4081f74dea988535b7064ad7e969ac711741de09e209051bc",
+      "bytes": 16116,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/queue-split.glb": {
+      "sha256": "c3dd10821952be5110a4b2ca2e0a022ea1e498e7614f4aa559cf829e2532e334",
+      "bytes": 17968,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/queue-steps.glb": {
+      "sha256": "11027b2c86df69e359b17926581d9ba3df7294d96cf0e671d9d5d080efd4ef0d",
+      "bytes": 24124,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/queue-straight.glb": {
+      "sha256": "600f282f4b4d3c6d54f4f0d55766d7c1eae4ee2d34f10cb7a3afe5cf7a53f7f1",
+      "bytes": 10400,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/ride-entrance.glb": {
+      "sha256": "17b2228e5a3416357710e41857fac1a9f842ac8dba0727d6e4e713e0bf58de6f",
+      "bytes": 26392,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/ride-exit.glb": {
+      "sha256": "322c26ef60d101a7b2f2d398a9ebeb27ce3a40a7b1657d712644a4d0e5576aad",
+      "bytes": 16204,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/stall-drinks.glb": {
+      "sha256": "8027c20449276162a78ae0288130b5cae113009f7fddcd45712b90b6fb3f769c",
+      "bytes": 26052,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/stall-food.glb": {
+      "sha256": "c2598eaec07802394740e77b1248066522caf678e8306cf7ab7c53e7b22e4e43",
+      "bytes": 36308,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/stall-information.glb": {
+      "sha256": "7ca3b85e7f1db524f1469ec261998e58d8a317dd92ad467569c7595ff6b2a486",
+      "bytes": 20796,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/stall-toilets.glb": {
+      "sha256": "7c06bc0d9d4a2823089d093679d2d988930eac92fb07f4255fc922d423b6ba3f",
+      "bytes": 20160,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/station-fence.glb": {
+      "sha256": "07962d6210f85d707285e62172d40939188aac2b76d742563ae5e6fdf1cdac30",
+      "bytes": 21444,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/station-gate.glb": {
+      "sha256": "f657065f0f280bb6feb45d9db0fbacf9e47372a9d903d7cb084e780b5c64bcc4",
+      "bytes": 41064,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/station.glb": {
+      "sha256": "da4664334a6fe7b0c693621debf48412f4caf66ad38d12db8d840db6e6894d26",
+      "bytes": 7660,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/support-large-bottom.glb": {
+      "sha256": "588c21ba17da66cb39b2a4eb49b099fc5491c55cd1b3965ab3fb931a165db8eb",
+      "bytes": 12092,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/support-large-horizontal-ring.glb": {
+      "sha256": "bb481789806e08cb29865ae9f6bf4bd07689bc11e59689f01612de9fdebdc562",
+      "bytes": 6548,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/support-large-horizontal.glb": {
+      "sha256": "f3e8b911ed063db4efefcfbdc06c216c50db0e1d3b4472a98a568c931ba8d7a5",
+      "bytes": 4100,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/support-large-skew-bottom.glb": {
+      "sha256": "3e0be0f039ccff68fe0c2fb74f37fa8446edaab69f7d4bb97085a3f53d166577",
+      "bytes": 12140,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/support-large-skew.glb": {
+      "sha256": "2b41ed249a5a1e1c4b53442aaedf3834486a0aa6e4390c943d6bbcef07c6436e",
+      "bytes": 5796,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/support-large.glb": {
+      "sha256": "41288a2ca007ac6f9f7a45b77463b3d3256acac151c42aca5a777feeff0da4ff",
+      "bytes": 5692,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/support-small-bottom.glb": {
+      "sha256": "cd1026f043d58fc6b4356cc15b456b621fd00153e4a4b330352f32f4d058db9b",
+      "bytes": 12092,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/support-small-horizontal-ring.glb": {
+      "sha256": "f14edef6c53a44132c4cf5909adfb9098fcadb8ae11889389cc1ca9e5e7e83e7",
+      "bytes": 6548,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/support-small-horizontal.glb": {
+      "sha256": "11ef1d6bf41130400021955575a2d1d92be5d968fe02fe850eb9adca56d615b3",
+      "bytes": 4100,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/support-small-skew-bottom.glb": {
+      "sha256": "ce54c3868afbfbc39d91fb1e26a1e0628a7bad0dcaadd06e0417a75c55b1d39c",
+      "bytes": 12140,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/support-small-skew.glb": {
+      "sha256": "20a7f41c21ce14f17d5fe80da3bc726d7784818d37947e97568cdd826fdefdd7",
+      "bytes": 5816,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/support-small.glb": {
+      "sha256": "14ae62e358b61b4977290e7467046da232b6179e96563498fc97efbcddfccda0",
+      "bytes": 5712,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/train-log-flume.glb": {
+      "sha256": "6f20d5f4f9775178a79a02bedfa8a6d33dc050ec9a038a2a22e210ece1f83bc2",
+      "bytes": 19540,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/train-monorail.glb": {
+      "sha256": "68cf31c38b660c5a92cd48aae226b6aed26038b3c0641dbb59c492d882a6d070",
+      "bytes": 31052,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/trash.glb": {
+      "sha256": "8c21aa5218d0ff4eda68d2e7bf3920e6e6a6f38694679481153081ab3fbd4427",
+      "bytes": 8120,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/tree-large.glb": {
+      "sha256": "e6572eb6e14b404da88909b854734d991878ef278cead6ffd0afa852a4a6d59e",
+      "bytes": 28824,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/tree.glb": {
+      "sha256": "72a75b4a86c99bb39605fc1e658e91f24c8e14d8238cf60e84cf066f3b642792",
+      "bytes": 28796,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    }
+  }
+}

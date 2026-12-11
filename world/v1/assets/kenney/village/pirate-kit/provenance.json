@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "files": {
+    "LICENSE.txt": {
+      "sha256": "4d8c22b1ef221678c8c798cb67e20f8a94afa3f702756dc820c1069cdae016ec",
+      "bytes": 672,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/pirate-kit",
+        "author": "Kenney",
+        "record": "./LICENSE.txt"
+      }
+    }
+  }
+}

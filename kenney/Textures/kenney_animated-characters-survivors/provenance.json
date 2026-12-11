@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "files": {
+    "Preview.png": {
+      "sha256": "942380297f2a6e894959d014b9f9e013cf03152e7a086de189132f66550cc97a",
+      "bytes": 44036,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Sample.png": {
+      "sha256": "6bae582d3d788129794c8396f5fc1baca1ca74da3ed3754884395a58d9930a3f",
+      "bytes": 53712,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Skins/survivorFemaleA.png": {
+      "sha256": "bb7123c98f0d85029447fed30794108657ec30c788e4a6039a14766a435a88d0",
+      "bytes": 54833,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Skins/survivorMaleB.png": {
+      "sha256": "fe64a677e96dee1e63a6df554fb5ebad4abddf3348cb2f40f32e2ba09660a762",
+      "bytes": 52310,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Skins/zombieA.png": {
+      "sha256": "99d7c2a0e96327c8a1aa68b2990100208dab6ff84a439ff694f8fb65ad195ad1",
+      "bytes": 72088,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Skins/zombieC.png": {
+      "sha256": "afb69107879e65e7b688aa88c4eddcafe613275f21bc31437880b8a03bbf9bd7",
+      "bytes": 54043,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    }
+  }
+}

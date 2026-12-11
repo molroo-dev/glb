@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "files": {
+    "Preview.png": {
+      "sha256": "78466c744249ce3a589f6dd7d649de4f0797fd4b77364ade3088df6e2f67d40f",
+      "bytes": 213490,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Skins/humanFemaleA.png": {
+      "sha256": "8c8387dcc3daced4e0e90c5d22288830ae971fb9b46c32177cc825bfd7a7b2ba",
+      "bytes": 33627,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Skins/humanMaleA.png": {
+      "sha256": "1590e08cea37f5aecbacabb40a57c176e389e9a95d5b2a4de00086604ef23e1c",
+      "bytes": 35497,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Skins/zombieFemaleA.png": {
+      "sha256": "0a13d975c1d97eda94823f7b1d57b08452153b028f8b2abbb6e31ebd7c94df73",
+      "bytes": 34589,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Skins/zombieMaleA.png": {
+      "sha256": "e0dab7c762bfc63e0fa29e4cad769bead9d990fb0c15a5d7aea2ba0b08d82c92",
+      "bytes": 40176,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    }
+  }
+}

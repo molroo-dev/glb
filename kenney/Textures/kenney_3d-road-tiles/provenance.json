@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "files": {
+    "Preview.png": {
+      "sha256": "22cef677d15d63d51dd7ccd97ecc4f609be9314074ba5c13afff34f0aa8b8b53",
+      "bytes": 74646,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Sample.png": {
+      "sha256": "4371bf857bd51c611f2bfd22d38de61894ff978c340f88f7b01d9beb4369b989",
+      "bytes": 125347,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    }
+  }
+}

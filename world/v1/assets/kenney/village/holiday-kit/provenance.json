@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "files": {
+    "LICENSE.txt": {
+      "sha256": "4ad322da212c36c1edbf74fb6440d0e095da18daae3c3439ca36c716027adb47",
+      "bytes": 687,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/holiday-kit",
+        "author": "Kenney",
+        "record": "./LICENSE.txt"
+      }
+    },
+    "Textures/colormap.png": {
+      "sha256": "563f2fa5716c8c9c1168eef72f893d201ee112942c479b4daf0978c6f005cac8",
+      "bytes": 35050,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/holiday-kit",
+        "author": "Kenney",
+        "record": "./LICENSE.txt"
+      }
+    }
+  }
+}

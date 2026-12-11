@@ -1,0 +1,1325 @@
+{
+  "version": 1,
+  "files": {
+    "Models/FBX format/Textures/colormap.png": {
+      "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09",
+      "bytes": 12684,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/GLB format/Textures/colormap.png": {
+      "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09",
+      "bytes": 12684,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Models/OBJ format/Textures/colormap.png": {
+      "sha256": "e264660f3fc9ecbd642bdb7fb7b7dc10755a061560a66651baf48274c729af09",
+      "bytes": 12684,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Preview (Railroad Damaged).png": {
+      "sha256": "0a3ba6abc1508126cbce92c1335d248a58d6bedf57a81b22a45b0695e175d4ab",
+      "bytes": 111436,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Preview (Railroad Rail).png": {
+      "sha256": "e801b2bcd45b2f98c370413ee6b691e1a09f69727c09450fe5a6fa39d157f769",
+      "bytes": 92948,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Preview (Railroad).png": {
+      "sha256": "aef7320a424a524697b8d160bedf4712cc64997b66a71173f8c319b49cd3485a",
+      "bytes": 112092,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Preview.png": {
+      "sha256": "19ded823791ea411d7e3a156cc32c7755ab5ac1df35361214ec7536bc9a99960",
+      "bytes": 141740,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-corner-large-ramp.png": {
+      "sha256": "c1901aecf54896ae73028abd3a7d8b8a39c44acc5890e92ddd90b1116a8bc2c2",
+      "bytes": 1068,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-corner-large.png": {
+      "sha256": "fe968d392eef855a97450bb864c332d9f66f8cbe271d85b1114b5aabfd1730f3",
+      "bytes": 1058,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-corner-small-ramp.png": {
+      "sha256": "3195cd84ce66e0ec9dd950b3a4a84400af8a205f6218b77a0b2bbf7a1e2d5017",
+      "bytes": 1329,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-corner-small.png": {
+      "sha256": "79947a8be76a017fefd4c57fec1eaeaea82072b55985b5f46740f919ce2e5624",
+      "bytes": 1340,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-curve.png": {
+      "sha256": "def11cc8b6e0bddfa874da0cdee66f213b8506c4d2d252985f8a1d8527e2ca04",
+      "bytes": 1249,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-corner-large-ramp.png": {
+      "sha256": "5378cc3861a2bf1b8f681ffd4836f6425c37bfbae10ff171cd8c722c86f47cfb",
+      "bytes": 1047,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-corner-large.png": {
+      "sha256": "3fd7858cbd28dd93812585b13eb34d6fe9b60cfdaf9f13891fe4e5f24451923f",
+      "bytes": 1056,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-corner-small-ramp.png": {
+      "sha256": "9ad8bb10e0f49e8464e76907e0d60a4741070d46a5cce874b96bcaeabb757562",
+      "bytes": 1364,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-corner-small.png": {
+      "sha256": "aba3830e2f971783bdaa46ebb04f2076d0a7566fab1cbcc60f74ab7d89107ed9",
+      "bytes": 1364,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-curve.png": {
+      "sha256": "68390e138aeed94cd3e266f98e41fae010833d2a2eaf7d259d5e1f4da586f59d",
+      "bytes": 1255,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight-bend-large.png": {
+      "sha256": "c746ac4fff5c27ad83155ca31c35d7cc9652f97eb8c70e3d860e081ebc1eb03e",
+      "bytes": 1510,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight-bend.png": {
+      "sha256": "b0d50e7f7db423999d8d8ff24ffd33c9068fb7dddef0d1742dc05263b23b0e06",
+      "bytes": 1536,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight-bump-down.png": {
+      "sha256": "71eac045f1fd980d3cab475efa6563ef491ddfdb896bc148326288d83fd15b3b",
+      "bytes": 1502,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight-bump-up.png": {
+      "sha256": "5d548c09d64d3e3cd50f5de38316112426e69b15e9bfff3cfe50534b5817aba9",
+      "bytes": 1498,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight-hill-beginning.png": {
+      "sha256": "97400bfe7585d2b51caf54b0752cbc878e708327fda1a66fee74b59ea71dd539",
+      "bytes": 1363,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight-hill-complete-half.png": {
+      "sha256": "2004e3a049b7ccefcd3dbc5a63960674d4312c9535759d23ca4f7ebd2b552fe2",
+      "bytes": 1426,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight-hill-complete.png": {
+      "sha256": "29ab76e4d198e4f91d726f1982bda99ce07f396d48657b42b313df7825b92732",
+      "bytes": 1366,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight-hill-end.png": {
+      "sha256": "efabd8be2ae81b04fc86ad8f4e66cd5e7da9407f92e211db1552cb74713ed25e",
+      "bytes": 1329,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight-skew-left-side.png": {
+      "sha256": "bec802b32cd6b7d13f8bfca89c98b7333d6cc5aab788157ed243919bcbe795f2",
+      "bytes": 1721,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight-skew-left.png": {
+      "sha256": "8437441d223caaad065291319be90f46f9dba796568c7488e3322386f188d535",
+      "bytes": 1641,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight-skew-right-side.png": {
+      "sha256": "6d9150152b2d9c96e827e15cac9631d674ec8ac772d4f43c28887aa2d75180fb",
+      "bytes": 1404,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight-skew-right.png": {
+      "sha256": "2f3b4b91984f54a3a6bbf3a628af11cda142c8a63e2bf4835cb9dc0c6a4f3344",
+      "bytes": 1274,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-damaged-straight.png": {
+      "sha256": "6ae29fcdcafc11b6c8146400911f0eabc5ea1eaba4a7e306a1d7d43bc37e870f",
+      "bytes": 1512,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-corner-large-ramp.png": {
+      "sha256": "bb0e15d13223c0b67b72a9a45e18df8ad8ffa1c2381463ab3ff7d8f1be0c3d1f",
+      "bytes": 886,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-corner-large.png": {
+      "sha256": "b33b77e3ac9b0f98e89436b0cf4a968fd0196d56ce852edec48ead948e5dff9a",
+      "bytes": 940,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-corner-small-ramp.png": {
+      "sha256": "ead68b192bd0ec772310d2e5ddddbd95d247406b43cf7f22273d00a3c38a2544",
+      "bytes": 1120,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-corner-small.png": {
+      "sha256": "0a9685b24a4e6657247fb0d1e614fb8e7a1149ff5143b494795eb92bd1472ca4",
+      "bytes": 1014,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-curve.png": {
+      "sha256": "2946bc3fd265584aa78cefcc54e2d8dffd20a3ce06048528ea880716f079f7bd",
+      "bytes": 996,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight-bend-large.png": {
+      "sha256": "94fcb86ad0a4d1661e4a21f9431bb85290d5f9bc31f3a3cfc4660919ff5aebf6",
+      "bytes": 1362,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight-bend.png": {
+      "sha256": "895194e41ebafa676188fd4711355253850f0ca3d1d97ca6f05e0d7979278d97",
+      "bytes": 1372,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight-bump-down.png": {
+      "sha256": "97006fde009443143dc0e4325b4706a868f1187bf59a101e0add1456258bcc0c",
+      "bytes": 1231,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight-bump-up.png": {
+      "sha256": "35e341c5f9ac1276cf19c5078f67a7a89bce3c55a4cdda80569c82fcaf222dd7",
+      "bytes": 1235,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight-hill-beginning.png": {
+      "sha256": "438182f2197a5f4c6dded98d272814e9d590f6781151bb2861b88352487aa38b",
+      "bytes": 1000,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight-hill-complete-half.png": {
+      "sha256": "d0f90789cf726e614a30453dcef2ca855863764f06c0de5f724ffcdc0f732acf",
+      "bytes": 941,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight-hill-complete.png": {
+      "sha256": "873d1e836cd84729f4f97288a4fcd21900dc9e2a3dc7893465083cafe8c41c03",
+      "bytes": 957,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight-hill-end.png": {
+      "sha256": "e77dcaee7ed48c01bbfea98d45e3e4b67d5cf05b14e1bf37810dc86c3cf1b431",
+      "bytes": 994,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight-skew-left-side.png": {
+      "sha256": "84c5a0139ec66409d9974f80ac058db1ef211d09ab032e0135adb7408d80848c",
+      "bytes": 1279,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight-skew-left.png": {
+      "sha256": "ecbe855077f9e96dddc681d5352616da3aa9614c2c007fe10f8412be1be39f71",
+      "bytes": 1333,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight-skew-right-side.png": {
+      "sha256": "439c9da8fe24bec805f0dc0665a7942e21a229e52438602690734101c5bf7004",
+      "bytes": 1214,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight-skew-right.png": {
+      "sha256": "38acd5afd04ca850b1483cbaddfd7e012455f02ef31812d765653b5c39a79cc6",
+      "bytes": 1199,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-rail-straight.png": {
+      "sha256": "9f8d51f9d1d08f59cdd47562d45b50e7f7e26d0795b0a26971b5acd7f1255bf7",
+      "bytes": 1124,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight-bend-large.png": {
+      "sha256": "413ec4d01d04bf364b8886950a8cf49824bad5bc48d43ca7389e2c3c1d4bd401",
+      "bytes": 1505,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight-bend.png": {
+      "sha256": "1d38b6075aa26978ae922bf981d98245c3632f2bda7b5af720025f4f9d9db8a9",
+      "bytes": 1557,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight-bump-down.png": {
+      "sha256": "905b985c3a9c0ca68da9e865e79d69530a6fabe9200322158adda510404c0382",
+      "bytes": 1504,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight-bump-up.png": {
+      "sha256": "5bf0a761a8fa843dc7e76c5036032f6bfa53dbf71330bf13766ce761b7a14d2a",
+      "bytes": 1505,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight-hill-beginning.png": {
+      "sha256": "fcd5b8a74d315dbcac5394046aa0c6fa992bc532e8103a465b4808d043fbcf9e",
+      "bytes": 1276,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight-hill-complete-half.png": {
+      "sha256": "8f6c1b5626a440c5a31e62f67b2959cf605fa1a627e1b22c53eb8da7d9ceff6b",
+      "bytes": 1399,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight-hill-complete.png": {
+      "sha256": "20161732ab12716e4c2bd17a2e3d78da709f3c5f162df6570145780a6e9c9b35",
+      "bytes": 1313,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight-hill-end.png": {
+      "sha256": "814243bce61a0fdc39b0b4d267162dc1c0e5af5e881cdba687992c948f63a59c",
+      "bytes": 1295,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight-skew-left-side.png": {
+      "sha256": "e1fe764b896e0b70fae0a0191a7ebe8a56d78ab209d5d2b91ef5d2c1202e25f1",
+      "bytes": 1733,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight-skew-left.png": {
+      "sha256": "3af7c86609ccfbb69e112707cdcaa8c4c3717974e3410d7f56d1f0d186847e02",
+      "bytes": 1641,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight-skew-right-side.png": {
+      "sha256": "0e2e21efc5e4520a88199ba9d030896d96bb490b45ec864503fb66e1248958fd",
+      "bytes": 1404,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight-skew-right.png": {
+      "sha256": "5c911999a7fb5676510cccc4f8f0c0bf661a4a9cd562676c2941c8ca0ea4f6fa",
+      "bytes": 1277,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/railroad-straight.png": {
+      "sha256": "534f108c6285eb1ba475ba53b03512eeafe5bdb87eebbc68229d797efd99b8ce",
+      "bytes": 1499,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/spline-segment.png": {
+      "sha256": "c28e26697c29d90eda7b0b87055f1cac1d23eef290fa78014586540d3142fe31",
+      "bytes": 1010,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/spline-track-damaged.png": {
+      "sha256": "b255b7bc212681499d3b2911f1f1b2727101239179fef4186f739e80b42d2a93",
+      "bytes": 1403,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/spline-track.png": {
+      "sha256": "0270c4f7efcc7a253ca8261a06a90f893604aa5a9744cdc9a9ecf848305bf0fc",
+      "bytes": 868,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/track-detailed.png": {
+      "sha256": "a6b3ddea61e04fc2d8885f3963ca4f85bd138869c3d5aebd87c96d246a0059f5",
+      "bytes": 1550,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/track-single-detailed.png": {
+      "sha256": "198b5ed6c90a7c7380a4c4aedf44f5cdf1070879caf78c8883e969d23ff8e541",
+      "bytes": 1362,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/track-single.png": {
+      "sha256": "b1b0f169f77f588b008666a11e8e51e6ae870e9f60afcf00849e03471db8bb55",
+      "bytes": 1316,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/track.png": {
+      "sha256": "cadb1023a0cb616fc722b7ecb82ca62daf0df3aa5d3ccac0dd3cfc4c4de30e4c",
+      "bytes": 1495,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-carriage-box.png": {
+      "sha256": "00252f94e647211a61bffc26c8cc76c5abd59300d1a6f9ea026acb2059b3234b",
+      "bytes": 1964,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-carriage-coal.png": {
+      "sha256": "b02c640c8622b131a7269c3f709b79dbdf2482a76567c02b3bd95d71959b0dae",
+      "bytes": 1907,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-carriage-container-blue.png": {
+      "sha256": "ae43e5ead1eb78cf52c0b003465b70a5be41c15288ca8abf02d2976a8ff20bae",
+      "bytes": 1980,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-carriage-container-green.png": {
+      "sha256": "4ebda22f456bc64ab2020c2b548ad0a033e6b9b94721ccc4ea5ae6568e707afb",
+      "bytes": 1976,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-carriage-container-red.png": {
+      "sha256": "67e4a48490ebfb8b740736a02a4f2ddb6c1a1a5c280b630ff58b992eb1e0e032",
+      "bytes": 1968,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-carriage-dirt.png": {
+      "sha256": "d0d50217042e015fbc94a3942ecde7b5977aa0f5f9ab9dd344bbae19a0b46401",
+      "bytes": 1890,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-carriage-flatbed-wood.png": {
+      "sha256": "cd33d091bcc032582c2a682acd36b63000896c2d0af36b8c1a1287beec46e20d",
+      "bytes": 1781,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-carriage-flatbed.png": {
+      "sha256": "4501465cdaef0b9e1e077418913789ea0c7b5aaaf890e1c8662136a8f8b44139",
+      "bytes": 1691,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-carriage-lumber.png": {
+      "sha256": "71c85aa70e8b7d735f861531f9a563e9792a423e29b39b2024f1e3494e9fbcc8",
+      "bytes": 1969,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-carriage-tank-large.png": {
+      "sha256": "278dfc2ffad14165cd6c2084a449881053587e5321d833d2cbdc5881824e9f27",
+      "bytes": 1917,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-carriage-tank.png": {
+      "sha256": "9f2ab46511a5e96d9428f64045e8a18aee3fa9db656dc21f7dc57de5d8b7244f",
+      "bytes": 1829,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-carriage-wood.png": {
+      "sha256": "334669b9b205861ac9a08faebc5c0f0dea69a5e9ef6e227bc24cd3b6bd947044",
+      "bytes": 1868,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-connector.png": {
+      "sha256": "9ed2723cfbc0aa3ffd19a4bc0d9f852fbb0f6e40e12f050ef472fd57a5e69b78",
+      "bytes": 1541,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-diesel-a.png": {
+      "sha256": "5e0bb04ae61e4ba9b2bd485bb78f096c385e9f5fc652dd5b3ce5d4acb080d188",
+      "bytes": 1893,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-diesel-b.png": {
+      "sha256": "c354383c69eda85c517f279e1b28aa11cd0c0a34be8fb79bea1dfa02690cb602",
+      "bytes": 1874,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-diesel-box-a.png": {
+      "sha256": "b80a4aa7c771bdfa9059b361be4d150c7c53a411b58c6eb5ebe94c9280cb8e32",
+      "bytes": 1971,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-diesel-box-b.png": {
+      "sha256": "72100be9ba42088569720bfd2409ac4ec8eea29486ffcbc5692830aa035e7c51",
+      "bytes": 1921,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-diesel-box-c.png": {
+      "sha256": "1ab6da2b382e80a9c228e28ea1b6d10b758797fb630b7a0f987b0e855b72f741",
+      "bytes": 1990,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-diesel-c.png": {
+      "sha256": "b560fe73371dc79ae963aa03c85ebdb5c89ad5c23cec1b27d85c949a0a79339f",
+      "bytes": 1934,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-bullet-a.png": {
+      "sha256": "321fa807517bbef8eafbbf32cdfa13a912bbe7c8edc199e77ff1831076f9f961",
+      "bytes": 1951,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-bullet-b.png": {
+      "sha256": "7eac37d989a858ae5dc709f2df4238d175373d6ea533a7018780bace3e2d32b6",
+      "bytes": 2016,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-bullet-c.png": {
+      "sha256": "0a04c2b5f4fdac3de58016346a6b0e33d7722050dac4c773954dab6d697ef289",
+      "bytes": 2000,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-city-a.png": {
+      "sha256": "927fe1b133cb4cc0e8b9200e6986e2ccf3e7726004183da3f116f053ec89c685",
+      "bytes": 1899,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-city-b.png": {
+      "sha256": "da26dcc5b11e38a9e32aa6c26eb93ea31f7569f3ec0b8548cd680b7fc734d46b",
+      "bytes": 1748,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-city-c.png": {
+      "sha256": "4d2895db1f4518465e0388d9c8d77c70236921e7e40b28e2782093055a941bb3",
+      "bytes": 1919,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-double-a.png": {
+      "sha256": "b76daa94304f89dd6dd8884865b2f82244e20f3b1d023507f9dfbfd487fc782f",
+      "bytes": 1842,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-double-b.png": {
+      "sha256": "7c32bfcad5c20f2da518d6746c610f4319bceffc119a8b0ac073bb90d68a1a72",
+      "bytes": 1849,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-double-c.png": {
+      "sha256": "82186d7fc05597387f7e4549ed0aa675549c7712ed665d0b0730f25b0573339d",
+      "bytes": 1822,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-square-a.png": {
+      "sha256": "b08fcca9d76adfb6c6ca381f9b496e68e081d943535616e924d4d6c85b028ffd",
+      "bytes": 1768,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-square-b.png": {
+      "sha256": "839b11491c387dbc9ce7af4a7976121fee3cbe616e3380c89d74857b413079f2",
+      "bytes": 1903,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-square-c.png": {
+      "sha256": "a818b86526535fe977ebd729f018220c192cf0b8a046e2cf08fa765fb67800bc",
+      "bytes": 1895,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-subway-a.png": {
+      "sha256": "34ea6663d7594babbf309cf7f92004a6c47c4491a909d48d67f1cd1b3ece36c7",
+      "bytes": 1980,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-subway-b.png": {
+      "sha256": "d89664cb7b0508507e85f8aa4dbf91fe7acb74dd00b4a15433f4f6c48cdb095a",
+      "bytes": 1955,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-electric-subway-c.png": {
+      "sha256": "357d403cf570df3bd8a06542905212540283ef75e7c0b1416f2780405754d6e4",
+      "bytes": 1974,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-locomotive-a.png": {
+      "sha256": "04366420c06f6459515be33962f324ecd5e8c799abf3d239520f29893a0e5da4",
+      "bytes": 1932,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-locomotive-b.png": {
+      "sha256": "330096b58ff938e2ba52ee2b09049aa735668006d79bee74805a7c692409e868",
+      "bytes": 1923,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-locomotive-c.png": {
+      "sha256": "225c1dd744078532e46552ec7b925d59e25d33c37fe7b2a060190b1c898ae312",
+      "bytes": 1988,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-locomotive-passenger-a.png": {
+      "sha256": "9e8efe53533901f4cb0ba49bf1e4506a428b7a820a21eb27f5ca4e0d6b056802",
+      "bytes": 2006,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-locomotive-passenger-b.png": {
+      "sha256": "75aad74084fa60dc2c3d456c839756e532c7be0f56cf79de60be7384da21d38f",
+      "bytes": 2003,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-tram-classic.png": {
+      "sha256": "e6434e6b45ad9d995c4022fcf4eec2220eacda29777ed1717936c8183c528756",
+      "bytes": 1762,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-tram-modern.png": {
+      "sha256": "de86a40429863bf56fd593eb04c917dcf6327b4b22ba644a5fb00d9897a3ed52",
+      "bytes": 1761,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    },
+    "Previews/train-tram-round.png": {
+      "sha256": "8da7c4e28d97a31abb8fa19535ec1f9ecfac7a1de069869afb8763e58c1648f3",
+      "bytes": 1688,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets",
+        "author": "Kenney",
+        "record": "docs/licenses/kenney/game-packs.txt",
+        "commit": "00e5f59ab817f27b53d5522751fcfd04e765689e"
+      }
+    }
+  }
+}

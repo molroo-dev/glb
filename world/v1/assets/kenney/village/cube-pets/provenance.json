@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "files": {
+    "LICENSE.txt": {
+      "sha256": "ccc318a9a97ecd1d54c48ef8ed53541b0705761a02553b67f0d899abb286e31d",
+      "bytes": 671,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/cube-pets",
+        "author": "Kenney",
+        "record": "./LICENSE.txt"
+      }
+    }
+  }
+}

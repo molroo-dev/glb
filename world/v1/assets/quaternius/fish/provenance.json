@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "files": {
+    "LICENSE.txt": {
+      "sha256": "7d304cb9ab0c211397689d43b1eb3075e8261c0199892f4f8266f134d616aac2",
+      "bytes": 352,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://opengameart.org/content/animated-fish",
+        "author": "Quaternius",
+        "record": "./SOURCE.md"
+      }
+    },
+    "SOURCE.md": {
+      "sha256": "6c41e4f7667426ce0621b24461efae3a5077437cffd952066c6a22b60ccb3cbb",
+      "bytes": 522,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://opengameart.org/content/animated-fish",
+        "author": "Quaternius",
+        "record": "./SOURCE.md"
+      }
+    },
+    "pond-fish-orange.glb": {
+      "sha256": "406ab833a2d66630b922268c242ca2cf6a182536075464c3bb2cbf841f2fbe74",
+      "bytes": 59940,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://opengameart.org/content/animated-fish",
+        "author": "Quaternius",
+        "record": "./SOURCE.md"
+      }
+    },
+    "pond-fish-red.glb": {
+      "sha256": "d3088602f0143f7a6caabb3208b819b15df4ff693f96a29628342e416a4f3418",
+      "bytes": 75340,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://opengameart.org/content/animated-fish",
+        "author": "Quaternius",
+        "record": "./SOURCE.md"
+      }
+    }
+  }
+}

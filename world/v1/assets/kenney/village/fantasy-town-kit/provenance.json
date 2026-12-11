@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "files": {
+    "LICENSE.txt": {
+      "sha256": "9f176e58d8bd1ae8dd1f1f4000750a1bbbf410c9a354ed3718a6f2560dd7c2d9",
+      "bytes": 678,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://kenney.nl/assets/fantasy-town-kit",
+        "author": "Kenney",
+        "record": "./LICENSE.txt"
+      }
+    }
+  }
+}

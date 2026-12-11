@@ -1,0 +1,1138 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "125af67a25894808d754e55348edd3d79af12a5a02ab490731115a033b212f60",
+      "bytes": 2169,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/BaseCharacter.gltf": {
+      "sha256": "8c8018dd52654a301f20add4ed51d0951257d5a2ec6d865cde98c06d0613e208",
+      "bytes": 1607960,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/BlueSoldier_Female.gltf": {
+      "sha256": "8d34cffce30c2f917004ba771821afcd5049f71db819514919b4c632fa81ff46",
+      "bytes": 2106807,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/BlueSoldier_Male.gltf": {
+      "sha256": "d47a3a9c2c3c6f78ccd423658386db2138c689c801d39dc00b8c77cda85ddd06",
+      "bytes": 1829453,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Casual2_Female.gltf": {
+      "sha256": "b614bfe01ae69e0d9dfdfb6ff74fb53abfcc32be59858a9b89fb05ffd3062324",
+      "bytes": 2067565,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Casual2_Male.gltf": {
+      "sha256": "9e8f23af968979cc6945d11015d9fd3cb1e94d53c3b91c39cac39a80e7490a79",
+      "bytes": 1822291,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Casual3_Female.gltf": {
+      "sha256": "75cb6d7fa20674cb6b1dc3ad4e3c6d0d1de03f0128817ba60dcc4fad4ca008a2",
+      "bytes": 2179187,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Casual3_Male.gltf": {
+      "sha256": "f84ec360f53796287cfdb6082ad82fd76464dc34845759ca7f1f2ee9e7604057",
+      "bytes": 1936073,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Casual_Bald.gltf": {
+      "sha256": "a75e2ade5703cd02371d7f38bb6ab307d94a7db2f07d4a219f9248fdecab5e6a",
+      "bytes": 1688080,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Casual_Female.gltf": {
+      "sha256": "87327963ab0f37d004c7340d130808727f3d67b724c3d41aad01fd63c7d6fc8a",
+      "bytes": 2058883,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Casual_Male.gltf": {
+      "sha256": "db66b2424af60d7799760795ca63c8a5be1c8af64e9f134217f0a3ff9e405379",
+      "bytes": 2048792,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Chef_Female.gltf": {
+      "sha256": "3e1959fe0432026b521ff04ff83df4e4487790948cbb182b0a92b08998d9beda",
+      "bytes": 2209767,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Chef_Hat.gltf": {
+      "sha256": "920c21e1d02dcf9a87832a285e08a3a7dcb4b869793cd4c51bb445ca39f1ea25",
+      "bytes": 1837083,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Chef_Male.gltf": {
+      "sha256": "e503dbd75f595863689e7e1d5181624be34ce191e5231e3e9ce82b83d55aa134",
+      "bytes": 1993527,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Cow.gltf": {
+      "sha256": "6e9753857a7bab6b7caa440c433fac8e172fa5319099b3e148d982f49df270b4",
+      "bytes": 1823141,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Cowboy_Female.gltf": {
+      "sha256": "fdf0c238b0ad0047bc3342c9dc0535abb50ed65986044e53b07e3d7576f3ff60",
+      "bytes": 2094188,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Cowboy_Hair.gltf": {
+      "sha256": "6d220031f05f2887562645356560eb451b0a308e8b7b0a0c587f3e463b526079",
+      "bytes": 2062028,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Cowboy_Male.gltf": {
+      "sha256": "91e20fef76c4ac9a3bd73b786727b68b3d4a14848d63987180db88ee88fd2ee0",
+      "bytes": 1841931,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Doctor_Female_Old.gltf": {
+      "sha256": "7574bea268ed05f11bb1e4a16fdf36ab6302051b5514f20e12f4befb4c99b172",
+      "bytes": 2072083,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Doctor_Female_Young.gltf": {
+      "sha256": "2fd5082696aca804d77555eff96f6e07c11549e4f03661ce2467e2b9f881e5ab",
+      "bytes": 2189649,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Doctor_Male_Old.gltf": {
+      "sha256": "882741dd558d5a4e91704c6ef88f2979f9c34d956f2da6ce83aca80e5f43a6ab",
+      "bytes": 1946576,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Doctor_Male_Young.gltf": {
+      "sha256": "4f39182b6ecff6affac27f7c4cb2abf9529d68be4a77cc71343b40a83fe6e0cd",
+      "bytes": 2049445,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Elf.gltf": {
+      "sha256": "f1f480b79f274a20e414eaa0a2c76bd2aa40ac8e29f1178d6208af74cc69eb88",
+      "bytes": 1800904,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Goblin_Female.gltf": {
+      "sha256": "a4985db6a2fd3e04f49d6ec5464d196c70147695a89194aa08a1e146601c6d7e",
+      "bytes": 2092543,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Goblin_Male.gltf": {
+      "sha256": "cab2cbe315e34f1f223fac6754c1e0c3f635060b7ebd516b95e5efbc9ba2c9ea",
+      "bytes": 1754008,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Kimono_Female.gltf": {
+      "sha256": "8d3e909be3b854b1715855aed3c371a102788811a5c2673a0aee39fdb0a32df3",
+      "bytes": 2236089,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Kimono_Male.gltf": {
+      "sha256": "0be982ad6230c46f4277a0bdd77cf6f0af5cbc9319a025a4bdf62ad3ac1dfcf0",
+      "bytes": 1766875,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Knight_Golden_Female.gltf": {
+      "sha256": "dc468d46e898aa02b1ca92f19adfb1b5497721d273efb6405aa80e7155f26cc8",
+      "bytes": 2073087,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Knight_Golden_Male.gltf": {
+      "sha256": "96b5ac2f7b46fd279bc28bb9eda54a9e1d8d6aa2ffded19fbeb33d3e7c09265f",
+      "bytes": 1848993,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Knight_Male.gltf": {
+      "sha256": "7d71328d850869b2afca41cbe5436f8be19cefb6cd996afaff3e8a7b870188af",
+      "bytes": 1852024,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Ninja_Female.gltf": {
+      "sha256": "4aca0a09782739f427092c270cdd114fe01af0e17b6f600157ac90ad9c8ec32e",
+      "bytes": 2120878,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Ninja_Male.gltf": {
+      "sha256": "66b3ae718531ed8f4aeab2939069adb04a2f608c22497c998fab81ca04bc61d4",
+      "bytes": 1808187,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Ninja_Male_Hair.gltf": {
+      "sha256": "f7c55a17f858bfbecd0006d531840d7c2447ec37b4b40845a7561f75f5b69cd7",
+      "bytes": 2182785,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Ninja_Sand.gltf": {
+      "sha256": "34b70012a7b2955d256f340703271330416d5e4b5abee53d62558cfad27f3129",
+      "bytes": 1808181,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Ninja_Sand_Female.gltf": {
+      "sha256": "e99369ce13d5850d5cdcf4a4aa5d93ad3e79c09ed00f1ba2444afc5f4933c648",
+      "bytes": 2120875,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/OldClassy_Female.gltf": {
+      "sha256": "0c116d90c588f357e6537f12bdab5f377f6cb30590f29826092824dc55f7c5eb",
+      "bytes": 2103966,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/OldClassy_Male.gltf": {
+      "sha256": "9ac226f58ee2f80acb2cd4c66f15cfb210937ee1744b9465425f796aa900d9b8",
+      "bytes": 1992147,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Pirate_Female.gltf": {
+      "sha256": "766ca84f2b277879ddc724e2d1bd626f4d02c724243c3a1cfda3021245a48578",
+      "bytes": 2284873,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Pirate_Male.gltf": {
+      "sha256": "b372461f1ca937385729c015fc7062671095b7b49b9e4f38f8a054d72c2a80e6",
+      "bytes": 1801347,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Pug.gltf": {
+      "sha256": "5840f1367fd3ed2f28b662a969a4496aff774a33ce0bee0e80ed92032c6ef392",
+      "bytes": 1794411,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Soldier_Female.gltf": {
+      "sha256": "5289293709f02a7cc42ec8b388ba2488f95446f7840398b9d1d3c9544033839d",
+      "bytes": 2106935,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Soldier_Male.gltf": {
+      "sha256": "d1482e21910ed8b68541558efe9b79cc12666cfe26607d19ed2ebe64e27bc9d0",
+      "bytes": 1829457,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Suit_Female.gltf": {
+      "sha256": "37cbe38d428f57aff788be0f585fb9892b6115cc014c494cb19ec65c621e1f07",
+      "bytes": 2076878,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Suit_Male.gltf": {
+      "sha256": "d89d245d10c81ee637116b3400657dad2873ec1bbfb7f90579b2f77a8779fa5b",
+      "bytes": 1987422,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/VikingHelmet.gltf": {
+      "sha256": "1d458ba5ea81fcf63c1443fd8c127b6491cc1e19019652e50de13e705a161328",
+      "bytes": 2114337,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Viking_Female.gltf": {
+      "sha256": "08926d623cdaea514b7ec558def1e958111603fe9097ceca0df0ff1f74669197",
+      "bytes": 2141514,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Viking_Male.gltf": {
+      "sha256": "2b04e1f077813a8a6b4df951eb5c866ad17b20aec7db62f73e753d99e2d16d8e",
+      "bytes": 2075413,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Witch.gltf": {
+      "sha256": "32d5c49fa0a3d4215116fd9eb7d672cd34367a19b6abb88f1a63aba7de882511",
+      "bytes": 2114096,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Wizard.gltf": {
+      "sha256": "baa9cd2d9f1ab3452d6e47d6efc5d4c6c8381fe16a44fc710df46bf16bc7fce8",
+      "bytes": 2079352,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Worker_Female.gltf": {
+      "sha256": "a1cb51a7bde7758884e8e83f7e8569cb6fede8f95bf4cfaf55102f468921c0d9",
+      "bytes": 2020830,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Worker_Male.gltf": {
+      "sha256": "324e2c95c31d11b9b48171d78fe3a0715cb9e58cea77ebc7a5b0de4936bc7b9e",
+      "bytes": 1771584,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Zombie_Female.gltf": {
+      "sha256": "ec5e14a401c41e1c7babe3cbf83562f5ff9d00926cbd35b460a8d62b5a35a044",
+      "bytes": 2357807,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "animated-character/Zombie_Male.gltf": {
+      "sha256": "b29faf715aa2ee8180d0df3a314404ba1d3a7c3c7fe6e2a4c53733ad39912099",
+      "bytes": 1965645,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Alien.glb": {
+      "sha256": "e032f24296ab40779f00367362b62b665ee1e228b17abf36e9dd4144aef96412",
+      "bytes": 673408,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Birb.glb": {
+      "sha256": "4bf69f7f5e44cb0161fe8dc2a4e1514fe39041a926b2fb80077f3b98a511f2a1",
+      "bytes": 618720,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_BlueDemon.glb": {
+      "sha256": "eb19af07094c60c852c1869342c2a8c2a0956b10c70bfb39249b04c07bd6e74c",
+      "bytes": 604656,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Bunny.glb": {
+      "sha256": "bfa243767286704ee57c16e81c04de4d949ab0df74418e9450ffaab5997e9b15",
+      "bytes": 760020,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Cactoro.glb": {
+      "sha256": "b6fda6db3c277b96ecb5e0262ffdff00c127ad7497e0aa530629f593719b0761",
+      "bytes": 647468,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Demon.glb": {
+      "sha256": "167fcdf01ccc28a6c937a53ee27765d141b2048db386df572c575e9ae5c4aa29",
+      "bytes": 659968,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Dino.glb": {
+      "sha256": "0d76dfea740c082ee092c5b350f22474ff6301cc9786bbf10f7fc5b65e78aded",
+      "bytes": 610012,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Fish.glb": {
+      "sha256": "2c9de55cefa0a5233a183dd38d73ead89d06dcdb6f427312470ea51425fdea60",
+      "bytes": 647504,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Frog.glb": {
+      "sha256": "c2d7e7803795d3580b1c9d583ea169ad2f73fce9f42855614ce389e39fa8e90c",
+      "bytes": 581748,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Monkroose.glb": {
+      "sha256": "a0f02b217909264472d8a3a07975c1967ec3600398121d2b178783bbf65a5498",
+      "bytes": 624624,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_MushroomKing.glb": {
+      "sha256": "d13be9e9b50e8e7507911dda26fc3146c6b75997def98a4bf1fa6cce57c8c913",
+      "bytes": 620816,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Ninja.glb": {
+      "sha256": "dddc17e8d55e2992468668392d2cf8ec5be7d45ae37f0a6bc9f268fb5f0db392",
+      "bytes": 631984,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Orc.glb": {
+      "sha256": "b04239cc7727e975e3dc0c3c783a757ff7a1aa4f57bd87ba0b5c15be74c6d552",
+      "bytes": 671584,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Orc_Skull.glb": {
+      "sha256": "f1a0fa6105b4b9f7d8aac3751aca73ee9f34b74cf90249b0121b9781cfd0316f",
+      "bytes": 676400,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Tribal.glb": {
+      "sha256": "ab4bb649de319da558276b0ee417834fa7b0102b07357e8431e63109737dbbd8",
+      "bytes": 696832,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Big_Yeti.glb": {
+      "sha256": "3c74bf52db00d314a5827963b515d52f9da3a9a9ee272d9cb3b79050cab07512",
+      "bytes": 622220,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Alien.glb": {
+      "sha256": "1d96eb9499e418efa8a4c9e19bf4af802bd8a9eb70637827a90ba8460389e38d",
+      "bytes": 126060,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Birb.glb": {
+      "sha256": "c12f3e3ecae871537cfa9685a3541ca1e802d7a1c78b65aad7efd4f35bd4747b",
+      "bytes": 165368,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Cactoro.glb": {
+      "sha256": "a3fcde076b2f679d097ae72435b23af42cda4947577ad5c0a2f9ceaa9abf3d98",
+      "bytes": 134136,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Cat.glb": {
+      "sha256": "2de9e4b3dedde1dad3e239c820c2f9fd19ec34e45e2cf1c4793eecaafe645d08",
+      "bytes": 109448,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Chicken.glb": {
+      "sha256": "ecba48d6eaa3c0a1112a3b12ee0648b1b5fe0235cf7ae6603a999a70f6e5f70c",
+      "bytes": 137600,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Dog.glb": {
+      "sha256": "dcadd28b91bac728bf8515c0e7b5fe9bbfb4501d09720c49b61a305a585af31d",
+      "bytes": 84280,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Fish.glb": {
+      "sha256": "f61c30404b90821de8357db1f06316a89d6bed961da3f219d86f54e54a185c7a",
+      "bytes": 156012,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_GreenBlob.glb": {
+      "sha256": "fc68353469e3fe36586b7051a39bfdd0a466e48187f57fb39abf3932ca72447d",
+      "bytes": 87892,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_GreenSpikyBlob.glb": {
+      "sha256": "a2d780883e855ce4cf24625ed270cbd296f1d2ece8a80090f6b36222ea55e5b4",
+      "bytes": 211160,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Mushnub.glb": {
+      "sha256": "7f612359b05dff556cb9d45f47e74c3c0094b8d1ebec323017dcb6209e8de6ad",
+      "bytes": 77020,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Mushnub_Evolved.glb": {
+      "sha256": "4226e9ed55404bf68d85f4c425a0748aab8791f72abedaf4af666e34eaa7906f",
+      "bytes": 160760,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Ninja.glb": {
+      "sha256": "c0d6289f88305873bcbc58360b129a8c8e2dbd1b3446c6cf23969772c64415dc",
+      "bytes": 114328,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Orc.glb": {
+      "sha256": "dd35b8f6e0e695d14c15955104ec388c4e2d5f7532e898082f7e7d14180e1465",
+      "bytes": 138060,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Pigeon.glb": {
+      "sha256": "bf4f45740b7658ca806107c994f7bdee28938d90d9c2ad8f8581c0a6f95aefd7",
+      "bytes": 111616,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_PinkBlob.glb": {
+      "sha256": "83391d565345f92bddf2e3805bb0b92ace830dc726a0b5670ab55ce398621e3b",
+      "bytes": 69812,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Wizard.glb": {
+      "sha256": "0be2e27ad82bf7e11bf9ebf02dd49f6b19e25c1199ec62f681d1eb520433934f",
+      "bytes": 98752,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Blob_Yeti.glb": {
+      "sha256": "68b26d4793cd1567139a72a009845be1c1f3b09e871653fd254d891bcef69ad9",
+      "bytes": 121520,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Alpaking.glb": {
+      "sha256": "2bf5e4b6fccf1e6d4f4975786cdea0c4e4e712b50c6956cd1b9e4b4d24150c25",
+      "bytes": 175976,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Alpaking_Evolved.glb": {
+      "sha256": "21f2099c2ab5f6b12938307325d2e4b5555c7771a8ae4c3435d2ebc28e2c5cb2",
+      "bytes": 282072,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Armabee.glb": {
+      "sha256": "18273d067d72f6db28c5421ad264872337dd6c39faa3ae01b342255e31ce63e3",
+      "bytes": 170652,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Armabee_Evolved.glb": {
+      "sha256": "c4d923d6f7f9f4e166e7583c05a7ae83434c97da9ca70ce23b42acb13560bcf3",
+      "bytes": 215876,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Demon.glb": {
+      "sha256": "fba1c35d92e8f2d44f6377c7f09c6373aae8e1e47b7ed7f55838a0d77f314ba5",
+      "bytes": 225108,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Dragon.glb": {
+      "sha256": "40e18479a5db5bfa0951893158ad4ce7f5c57361d3d88cde3ba7280e0628d321",
+      "bytes": 268016,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Dragon_Evolved.glb": {
+      "sha256": "347f5570219a9f180b575a85bd1fd383dd9f219d16a1bbfe9f46b35488713ea1",
+      "bytes": 555856,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Ghost.glb": {
+      "sha256": "98f4cb7aa8c22ef681865df115f926dfe02b58c91e8eb15f19aa910a98e67d4c",
+      "bytes": 327732,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Ghost_Skull.glb": {
+      "sha256": "068298bf8c6e7e458f653cfb03147c9f4c1a5462e3533d980d4b6dcfe6219294",
+      "bytes": 357132,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Glub.glb": {
+      "sha256": "65372d6ee765198c75da608d80d92a581eec351401e2ec005351acca8e9e7bb9",
+      "bytes": 179152,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Glub_Evolved.glb": {
+      "sha256": "3873e18322fa385288829ac61de61228e9ddd73dd96993024506d1186fa8f5e4",
+      "bytes": 244312,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Goleling.glb": {
+      "sha256": "d0d20d6e8833679cef136e16098226ef3992bbcc63f3ec417bf6b7ca176acdbd",
+      "bytes": 236504,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Goleling_Evolved.glb": {
+      "sha256": "b1e0551e7cb4b22ba10cc14450265d661b583af7734029d127e40917df413eea",
+      "bytes": 318472,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Hywirl.glb": {
+      "sha256": "f58dd31393355662abe87f42865c8f52f0ec516ca1c335cb97fe7e175fc10229",
+      "bytes": 324304,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Pigeon.glb": {
+      "sha256": "baa547f66f3e69f0cbe5f8c7d557ad0e88e4f65ed29b20a61f059c5e4ffb1bf2",
+      "bytes": 223816,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Squidle.glb": {
+      "sha256": "b4cb62348039476c63c99cf022567618b040940fbe92cfc07ed3cd8ccc0952e8",
+      "bytes": 429164,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    },
+    "ultimate-monsters/Flying_Tribal.glb": {
+      "sha256": "dc3404c2ca000f6ee85fd1ed60c56d8f41cacc11745721d83f03dca0588b99c1",
+      "bytes": 428236,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://quaternius.com",
+        "author": "Quaternius",
+        "record": "./README.md"
+      }
+    }
+  }
+}
