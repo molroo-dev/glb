@@ -1,0 +1,435 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "b18e5b9b4bb4fb784b255d8ab85df1be68928d4baa5a6999c6130d041943ec5f",
+      "bytes": 2789,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "anemone.glb": {
+      "sha256": "f6c81ca34be80ace840cb0145684a1b01bd32bd8f76c6f17ff85e02f813f032a",
+      "bytes": 2136724,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/9c11289c0ae898dda68371b151a795f7bc6a5f83/assets/coral-anemone.prop.json",
+        "commit": "9c11289c0ae898dda68371b151a795f7bc6a5f83"
+      }
+    },
+    "anthias.glb": {
+      "sha256": "3214840313fb52e2b0133d4c98497a5fe9e08d87a1d14f71773c91bf278b4bbe",
+      "bytes": 56392,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bommie.glb": {
+      "sha256": "52ef094559559a08fba03134f220b7994eb1e571a21e4dd62cbef0869992e4f1",
+      "bytes": 217780,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "brain.glb": {
+      "sha256": "d60fb4bcdbc02177e10aae8f5a087f92debe705df5e049f9cbed78f83d874697",
+      "bytes": 220080,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "butterfly.glb": {
+      "sha256": "274dbf48a1f1550b6d747001e126beea4acc1401a5920da77f4cbda00bda5d42",
+      "bytes": 107236,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "chromis.glb": {
+      "sha256": "07c3e28b210523efcbb676df8fa742c08fb0f96019f6cdeef14673213702b632",
+      "bytes": 56488,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "clam.glb": {
+      "sha256": "641d70485ee393c4583ac434caa7216c968422c090e1f807a32f4c51a6abffd6",
+      "bytes": 115588,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "clownfish.glb": {
+      "sha256": "40f98f1567e36b7343638d3f5e77e036d4c03b602477992ea7f5007de4a6f959",
+      "bytes": 217980,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "fan.glb": {
+      "sha256": "ab44abf26256a59265b81dc395f40bd110de0553da72f4217b1bf978832a0e22",
+      "bytes": 543848,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/9c11289c0ae898dda68371b151a795f7bc6a5f83/assets/coral-fan.prop.json",
+        "commit": "9c11289c0ae898dda68371b151a795f7bc6a5f83"
+      }
+    },
+    "palm.glb": {
+      "sha256": "2bbd2943c7e46deee6fe94b4a457da8dbc6d8127c972f6f16e7962d8d7cb7499",
+      "bytes": 623492,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "real/README.md": {
+      "sha256": "6415856972818f769f4edb7a5f071111aedf8759521fc0f0edb82b4a780a9e4d",
+      "bytes": 652,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./real/README.md"
+      }
+    },
+    "real/acropora_digitifera.glb": {
+      "sha256": "87ec033c973862321a6e0faf162098bd35297adae7f68fadf21dd3a4dde4b0ad",
+      "bytes": 1786276,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/fef1f4773b2b401dbe7c2566cd038a19",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/acropora_formosa.glb": {
+      "sha256": "74b7c1e804e6c9133c6ccbfca1572b69868c3d388b78be96f748c05049f6dd6c",
+      "bytes": 2170140,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/a45268ba13fd4397b40a1c36f1554c7c",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/acropora_valenciennesi.glb": {
+      "sha256": "f8bfe35ff84a2aaece82e27f162a6c959199bc1fa84a3cde08e45a7a4eb88f57",
+      "bytes": 1679712,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/ad2212f48b0047809101354d096a8302",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/blacktip_grouper.glb": {
+      "sha256": "486d0bfa1827cc5fae813ec1a44474c08954cba6472cffd5e5df61cf2e46600a",
+      "bytes": 6694944,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/afefbdad11ae4f5da06c6943f7bbf573",
+        "author": "ffish.asia / floraZia.com",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/credits.csv": {
+      "sha256": "b9ee462aed7cc7e283de3b908cb19afc5590b5ccfabb4572f0a859786930d273",
+      "bytes": 4228,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./real/README.md"
+      }
+    },
+    "real/crystal_bay_mushroom_bommie.glb": {
+      "sha256": "d1cd1549c563516603c3c3617f661b1bcec6d84d14fc76b5284411f8bbfb492d",
+      "bytes": 9245120,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/a18718caaaf0419d9c09e05bc7dca05d",
+        "author": "CheeseAndJamSandwich",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/echinopora_lamellosa_colony.glb": {
+      "sha256": "5e09d99cbfbba654635ec090600c94ca87cae87734ea641cbadf73a4b0448d41",
+      "bytes": 2463576,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/017cd4a911154518b693666bb485a2fa",
+        "author": "TheRLab",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/flatback_sea_turtle.glb": {
+      "sha256": "94fa84819bd6c071fa0dc441a650f3092b342b9b1dbab728c9dcc56c75a6f4e0",
+      "bytes": 1207644,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/442372b7f02b4730882d41d959726156",
+        "author": "DigitalLife3D",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/goniastrea_favulus.glb": {
+      "sha256": "5b2d77098d1e8efb010540af86c1b4465db5b66a0dbd0ca47c2b1dee7d6aee16",
+      "bytes": 2243456,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/526ede8a83f943ee868d6991a6d5a533",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/goniopora_columna.glb": {
+      "sha256": "2e8c384da10ff0a33ed29e5d9204d140e6e7566a721c488c7d33e48e0a984fb8",
+      "bytes": 1410640,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/6b652ae52c4d4232b26cfb5b900f7d8a",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/knobsnout_parrotfish.glb": {
+      "sha256": "c0e39ef423391395b020b4ce2e64c2b3dd3deb9e842a077685b4372ab7cd071a",
+      "bytes": 6613916,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/dac672386dd741af8485fcab811b9db4",
+        "author": "ffish.asia / floraZia.com",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/millepora_alcicornis.glb": {
+      "sha256": "28ffc1c2652f1a75ce540523b66a5661d9ee8db7fdb009155a330c0a92c5cf09",
+      "bytes": 2346400,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/c423e8f191954fb08fd0ace0bf6ba5ef",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/montipora_danae.glb": {
+      "sha256": "b2120bec5147bf123daf00d4f743a1fe5922d2143f8e98d7d607d319ffa7676a",
+      "bytes": 1552568,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/44a81e840cd94bbfb002d61fecb71083",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/okinawa_acropora_patch.glb": {
+      "sha256": "564c6c602f1795cb8bcf6ead6ddc4c74f7aae429b3800f4c2708f304ea9e6cd7",
+      "bytes": 1111892,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/e170488423964924b6bf344c00332cf0",
+        "author": "yuma.jp",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/pennant_coralfish.glb": {
+      "sha256": "f090d49953d3aafb4fc6a055e3b4771b471b231f6fc65b051c44f8dffe7dd75d",
+      "bytes": 3760892,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/27f435f82a0443ef8980b42e4bd9105e",
+        "author": "ffish.asia / floraZia.com",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/platygyra_daedalea.glb": {
+      "sha256": "6d57ce50790a02343e617dbe46935910ca2b9a9669f1c379c23473ed215d50a2",
+      "bytes": 1609816,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/0e9aa3ac05034dba8ebd3d0b8f24357a",
+        "author": "jordanmakesmaps",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/pocillopora_damicornis.glb": {
+      "sha256": "b37d725030ed0a39b05d701ab39df7c9ffb690478c4f29e4953275f3b22930f2",
+      "bytes": 2058664,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/925b1db06f1d407f8bbca23d91031049",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/pocillopora_grandis.glb": {
+      "sha256": "348ddc7de4894977b42cad9cfd90aad046f5c7d16e3a8c24445b98dea2ada0bf",
+      "bytes": 1793024,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/ec6c9d4d94ba4d4ea68e34bc99ce5131",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/pocillopora_verrucosa_colony.glb": {
+      "sha256": "ade0ca8cf9361025d7f1049a3f51d57683a97e1738f0f58b5e47e969993bcc2a",
+      "bytes": 3663316,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/3361084479224e1e9c98516c80f657f3",
+        "author": "TheRLab",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/porites_lobata.glb": {
+      "sha256": "eea5fc8214fd1f449e26ad3eb120eff603693c95f01899dae68012535b5391a1",
+      "bytes": 1526292,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/4937f33d2ee04d8a97f6fa081bc02ccb",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/seriatopora_hystrix.glb": {
+      "sha256": "f7ba5c6ee705d2be074b7eb5dc239289bb9f86117f2a65cded5a90897883ab83",
+      "bytes": 2128400,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/b6be88ce19e14e5bb038918d111430d5",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/stylaster_sanguineus.glb": {
+      "sha256": "3c9049a0cf5d8af6768fed06ad92a69c8d5c369e2e8eddccca9e678896fbc1e8",
+      "bytes": 2169532,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/4f1ddd8352944d16bf3b821b3e71b473",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/tridacna_crocea_ffish.glb": {
+      "sha256": "ebb803600af7234730d967a4eeae605904074242a4f4792969d07b35b8cf5357",
+      "bytes": 6337048,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/af688a0ed6044ab99d0ec20c57fd3b18",
+        "author": "ffish.asia / floraZia.com",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/tridacna_squamosa.glb": {
+      "sha256": "358f1a603de52fb7b2f2619a26c319c1393ca0a9c847adf4cb068372d17ec84f",
+      "bytes": 1550864,
+      "license": "CC0-1.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/4f08856d40e14a9780a7f7714a4ff5a7",
+        "author": "The Smithsonian Institution",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/whitsundays_coral_community.glb": {
+      "sha256": "dc1a64613234127ede48101a61e7271e9af266b21ddeb2f6ba7c5e26b71382a4",
+      "bytes": 896468,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/7a1ec7e990f54c028b10ef1fe714c0c6",
+        "author": "Marco Ka Ho Cheung",
+        "record": "./real/credits.csv"
+      }
+    },
+    "real/whitsundays_soft_coral.glb": {
+      "sha256": "1a65ad4761633925268a2b1217e0eac299aaefc803bfa6ef6b38cd73829d1a9b",
+      "bytes": 1002468,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/7e31a58d8ac941e7a162d4791f62ef85",
+        "author": "Marco Ka Ho Cheung",
+        "record": "./real/credits.csv"
+      }
+    },
+    "soft.glb": {
+      "sha256": "0e4c510ff1a4e7c58bccc774dae6153acd23457a3461ca39c182f07f7aba7adc",
+      "bytes": 124112,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "staghorn.glb": {
+      "sha256": "b338a3099bf9d68990802410a78d48425559a07abad7bbedb530ee0d4dfa7d1a",
+      "bytes": 384280,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "table.glb": {
+      "sha256": "c639d3968a9e0db8ca4d2de258f151f4a8d1e60e4839338273e0f93d8902e452",
+      "bytes": 228272,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "turtle.glb": {
+      "sha256": "443cfa15e8015f6e30b94c3957aec42fb29bdf3424195d8b9410c3b70ff3c755",
+      "bytes": 365000,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

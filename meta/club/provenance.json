@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "files": {
+    "bar.glb": {
+      "sha256": "ed72ec366a94aba1bd94e9de394b240dd1ec53cc8bff03cab5f4e60ad9d4973b",
+      "bytes": 2849008,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/d850c079dd3e74a114356f67d553baca768e5922/assets/club-bar.prop.json",
+        "commit": "d850c079dd3e74a114356f67d553baca768e5922"
+      }
+    },
+    "booth.glb": {
+      "sha256": "6917410303278130cf236957e2582da4616af114adae056cd6969854bbe63f86",
+      "bytes": 657112,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/d850c079dd3e74a114356f67d553baca768e5922/assets/club-booth.prop.json",
+        "commit": "d850c079dd3e74a114356f67d553baca768e5922"
+      }
+    },
+    "head.glb": {
+      "sha256": "3dbff427b713212fea2c61618a53e8f4c151ad6a3fc7d749bc6325cfbd30c1bb",
+      "bytes": 71300,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/d850c079dd3e74a114356f67d553baca768e5922/assets/club-head.prop.json",
+        "commit": "d850c079dd3e74a114356f67d553baca768e5922"
+      }
+    },
+    "riser.glb": {
+      "sha256": "4769c041198c91c6be39b1b4a93465698ba99b0fb7d94b917b8f2c04101d6f99",
+      "bytes": 1075176,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/d850c079dd3e74a114356f67d553baca768e5922/assets/club-riser.prop.json",
+        "commit": "d850c079dd3e74a114356f67d553baca768e5922"
+      }
+    },
+    "speaker.glb": {
+      "sha256": "5adadc2d36ce25ca386c34c91ab561cd0dfb24b142d4819398d71d45c200c934",
+      "bytes": 333812,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/d850c079dd3e74a114356f67d553baca768e5922/assets/club-speaker.prop.json",
+        "commit": "d850c079dd3e74a114356f67d553baca768e5922"
+      }
+    },
+    "stage.glb": {
+      "sha256": "02063cecd0afcbb4f529a0cb8968581b4c07553e7bcd1ada9fc815b3de2a0233",
+      "bytes": 1119752,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/d850c079dd3e74a114356f67d553baca768e5922/assets/club-stage.prop.json",
+        "commit": "d850c079dd3e74a114356f67d553baca768e5922"
+      }
+    },
+    "table.glb": {
+      "sha256": "69541b873aeca1ca60d7ec9c6eae7f3fd109c82233f75dd250512fe60084f51d",
+      "bytes": 136708,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/d850c079dd3e74a114356f67d553baca768e5922/assets/club-table.prop.json",
+        "commit": "d850c079dd3e74a114356f67d553baca768e5922"
+      }
+    },
+    "vip.glb": {
+      "sha256": "79a4040455aa5fda6497de638ada4917490241986010d8367cc48fdc9a6e722d",
+      "bytes": 702292,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/d850c079dd3e74a114356f67d553baca768e5922/assets/club-vip.prop.json",
+        "commit": "d850c079dd3e74a114356f67d553baca768e5922"
+      }
+    },
+    "yoke.glb": {
+      "sha256": "6ae9fe1705a358572a9b025c5a8db3351a379da1196887788befa1ee8e60bd92",
+      "bytes": 26416,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/d850c079dd3e74a114356f67d553baca768e5922/assets/club-yoke.prop.json",
+        "commit": "d850c079dd3e74a114356f67d553baca768e5922"
+      }
+    }
+  }
+}

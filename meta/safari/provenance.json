@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "e2a48a6b4526a406e3c33cc63cd59b4a4950185625227084f020bfc24de96651",
+      "bytes": 1242,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "acacia.glb": {
+      "sha256": "a47eb4804e1a456dc31fb6a19adc83a6b961cff168502ee811f62098283655f9",
+      "bytes": 3925824,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/8f252fa608e87c88f9b9574de444a234d22471f0/assets/safari-acacia.prop.json",
+        "commit": "8f252fa608e87c88f9b9574de444a234d22471f0"
+      }
+    },
+    "grass.glb": {
+      "sha256": "8849c5e543703eaed7782b78aeb73c739a02bff7bbda99fc8b85560a45569590",
+      "bytes": 6840,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/eb7e349d83a8d79e9fbd1b47d0296024c3b90da9/assets/safari-grass.prop.json",
+        "commit": "eb7e349d83a8d79e9fbd1b47d0296024c3b90da9"
+      }
+    },
+    "jeep.glb": {
+      "sha256": "a27480aca379401720d425cc0259689de5bbf53ff8feb1fd66837b5a53bee096",
+      "bytes": 543616,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/eb7e349d83a8d79e9fbd1b47d0296024c3b90da9/assets/safari-jeep.prop.json",
+        "commit": "eb7e349d83a8d79e9fbd1b47d0296024c3b90da9"
+      }
+    },
+    "rhino.glb": {
+      "sha256": "e8618b1828897700aaa441cbbce2ba5a7eb6d136486855774af46bfe9b50dcfe",
+      "bytes": 4223196,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/32abc12d4fe44bd0b116b294194d9615",
+        "author": "LasquetiSpice",
+        "record": "./README.md"
+      }
+    },
+    "termite-mound.glb": {
+      "sha256": "9ad5b513b9df7676c958fb97c614ce73f3e508aaeed3025048688aefa5948f10",
+      "bytes": 726472,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/eb7e349d83a8d79e9fbd1b47d0296024c3b90da9/assets/safari-termite-mound.prop.json",
+        "commit": "eb7e349d83a8d79e9fbd1b47d0296024c3b90da9"
+      }
+    },
+    "zebra.glb": {
+      "sha256": "eca5ba7e776305574f909533efe3c53c96c236a391599408a2c08695c4e45b37",
+      "bytes": 2755060,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/5d6ff2749afc438b9989f91ecb242574",
+        "author": "NoaSeller",
+        "record": "./README.md"
+      }
+    }
+  }
+}

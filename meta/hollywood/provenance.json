@@ -1,0 +1,376 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "8faeb28e16287d4e233b2eadcdcef87696a58ab2a265ffd48ae486ed3fe36ffa",
+      "bytes": 4414,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "backdrop.glb": {
+      "sha256": "5946c9a86938db0dbf89e57e271dd47ade8b434a8dceda56137739c4bb496904",
+      "bytes": 20444,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-backdrop.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "boulder.glb": {
+      "sha256": "2d7359bbeaecb653e24dfebf2a30bdc1a088ef9aab095c97a619413189707ca8",
+      "bytes": 140540,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "carpet-line.glb": {
+      "sha256": "fc5e3b313dd2f3b25c9c70eb9ce8395630c9fd446fa25888678eef2ea8744cdb",
+      "bytes": 1496716,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-carpet-line.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "chaparral.glb": {
+      "sha256": "49332c809c4c574390ffba9ffeef3e2169c7e407a32ccbfe8dc7ad6734c92651",
+      "bytes": 71356,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "convertible.glb": {
+      "sha256": "25606ca4e997c3f6d84f4af6df728563f2f1a72dd02c07324a4f45be6aee987d",
+      "bytes": 665372,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-convertible.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "director-chair.glb": {
+      "sha256": "b17bb47bd73e8dce1f74ce396aba1130984e2eed921fb96109a8b6efe1061753",
+      "bytes": 41832,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-director-chair.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "fence.glb": {
+      "sha256": "1aaff97d6ebaaa6b27926129ab64f1e4e9c4d5548540902e469ed4572f6d8846",
+      "bytes": 40304,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-fence.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "film-set.glb": {
+      "sha256": "1908035da432bb5b1453c5ce50f588ea71557c5666370d652bec7f87326abb05",
+      "bytes": 292640,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-film-set.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "gas-pump.glb": {
+      "sha256": "958c3be891a522ccd58d34613f48370606336b9696ef63ac85b44c6c474fd636",
+      "bytes": 149116,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-gas-pump.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "joshua.glb": {
+      "sha256": "d2efc8f5ef22ffe2bdc777464e76a8ef92540bc9258ac285015fcd9352bcc81a",
+      "bytes": 798008,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "juniper.glb": {
+      "sha256": "14b0784e96de86afd674c83088b133a07c436d7bc132c4baad584a3596b1e78b",
+      "bytes": 151696,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "overlook-rock.glb": {
+      "sha256": "03c1aa3ae913ca579781a8313214540ed8248662dfa3c7a146d8f7e0c67cfb3f",
+      "bytes": 146236,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "press.glb": {
+      "sha256": "55a2350276dfe0b6156f0623438898014134b65e8e8a27d4ecd98d4366703c5f",
+      "bytes": 40152,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-press.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "real/CREDITS.txt": {
+      "sha256": "892b8771046d07efab46d0383ee7d33c3145a59145c2c56a1d71b8ee5f4ffb8b",
+      "bytes": 1204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "real/car_compact.glb": {
+      "sha256": "ead4123df6be13b7edb35695753980dd8f37e0762d44c568b5f3e97a75da8cd0",
+      "bytes": 840888,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5",
+        "author": "Comrade1280",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "real/car_coupe.glb": {
+      "sha256": "4ba62a5995598858ca0aab913333ddc9262e6475d7b5ad392917fde7873ce66c",
+      "bytes": 755556,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5",
+        "author": "Comrade1280",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "real/car_drive.glb": {
+      "sha256": "991d87621b4bbfcf9e221c896cd057d54bfb594f461b4b85f1ed1de0ac0ab911",
+      "bytes": 3596524,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/generic-sedan-car-58c33766470d46e7b2aed542650494e5",
+        "author": "MMC Works",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "real/car_hatchback.glb": {
+      "sha256": "99aa83590fb1bdeeb3983391a3efc882ecfc6cae224ca45952a4901b5ed57caf",
+      "bytes": 806372,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5",
+        "author": "Comrade1280",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "real/car_minivan.glb": {
+      "sha256": "c1e683bf9acf9d67e312a10303a8c848fe5f593173671ed7ce829ec8cbfd63da",
+      "bytes": 716520,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5",
+        "author": "Comrade1280",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "real/car_offroad.glb": {
+      "sha256": "e56b4cbfec6b6dfaaf8e61f79429a97b97f59465c95fbcd89536fd42373e70cd",
+      "bytes": 654040,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5",
+        "author": "Comrade1280",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "real/car_pickup.glb": {
+      "sha256": "5e2b565c34eae3f82729645775f2ec12925ad25fa69c2e853b7e312058d4b5ee",
+      "bytes": 726088,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5",
+        "author": "Comrade1280",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "real/car_sedan.glb": {
+      "sha256": "78cddc299c268daa15f1187a51d374799a7e5cdf04d967dd609b1eb1ac5de084",
+      "bytes": 712984,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5",
+        "author": "Comrade1280",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "real/car_sport.glb": {
+      "sha256": "11aadbdfb72e4c6da0e60c4142cf3b7153469afb10b07a9b7dc1f477788730c4",
+      "bytes": 806392,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5",
+        "author": "Comrade1280",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "real/car_suv.glb": {
+      "sha256": "6e584763bf84048af614d17eab62358e1d1af0660776e5337be42cae6d55915e",
+      "bytes": 724720,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5",
+        "author": "Comrade1280",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "real/car_wagon.glb": {
+      "sha256": "7586a31eb004da99b2b0099305b5bc7ba66c2ad857535558976e5463c7773dd7",
+      "bytes": 698900,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/generic-passenger-car-pack-20f9af9b8a404d5cb022ac6fe87f21f5",
+        "author": "Comrade1280",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "real/manifest.json": {
+      "sha256": "e4ad8cade6214feef476ae78a94313b2c484cd59774ce4012acd2b6165b81d00",
+      "bytes": 1876,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./real/CREDITS.txt"
+      }
+    },
+    "route66.glb": {
+      "sha256": "d548e53b21a8f2f7bd3bf1a4680ae23e542f1cc62e781b0ff579acced0f24a7a",
+      "bytes": 29800,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-route66.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "sage.glb": {
+      "sha256": "339208f94a7d93a7ea066c345af7ec41d7b2dcbeba550809ab18bdb703cbabea",
+      "bytes": 314648,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "saguaro.glb": {
+      "sha256": "712a4167c19b66a99b358fc73d4386196a0afde062f7e21e32754fcbf9a5cc4d",
+      "bytes": 91200,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "searchlight-base.glb": {
+      "sha256": "f413eddee667481b5b365fe9ef1aa9782d9bf525aed3e699feb1e5ce0466c270",
+      "bytes": 154148,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-searchlight-base.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "searchlight-drum.glb": {
+      "sha256": "f76d28da826760fa39661263397d5180b51a94c738d53ca733282155186dd682",
+      "bytes": 297664,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-searchlight-drum.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "searchlight-yoke.glb": {
+      "sha256": "5c21743f1cc9f95b272251e07918432a9fe786954417656f40988a5110457400",
+      "bytes": 34288,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-searchlight-yoke.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "sign.glb": {
+      "sha256": "6d944a34afff870c87802224be4527298e926fb6b3d164f81767a7c2473b8879",
+      "bytes": 2354204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-sign.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "skywalk.glb": {
+      "sha256": "428de5a84454f1d101c0bf26ca805e10936e4d12b51614b3bb31d36a5dcf1127",
+      "bytes": 157348,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/f3977e056661aab9aa57ebd48ec8f22eddaa07b1/assets/hollywood-skywalk.prop.json",
+        "commit": "f3977e056661aab9aa57ebd48ec8f22eddaa07b1"
+      }
+    },
+    "star.glb": {
+      "sha256": "10f04d9ee6f87c83df307052a3cc80bd7856c0687db6b7673eed2fcfa699b03d",
+      "bytes": 58984,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-star.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    },
+    "viewer.glb": {
+      "sha256": "2cec96562ccbef47a2d89a365df67d20979a5469cb1de44d42f556e87b74524f",
+      "bytes": 87728,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/meta/blob/94f88b9b57af47f9794b014b14d7b1a0c2255c5b/assets/hollywood-viewer.prop.json",
+        "commit": "94f88b9b57af47f9794b014b14d7b1a0c2255c5b"
+      }
+    }
+  }
+}
