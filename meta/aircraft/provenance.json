@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "files": {
+    "v001/biplane.glb": {
+      "sha256": "308f61696966c229cec413e46b62c3ab1cae7ff7e8c5dcd8dff482104900a067",
+      "bytes": 611096,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v001",
+        "commit": "8711210ddc75c70ddaaf03e1c578269e39be170a"
+      }
+    },
+    "v001/cruiser.glb": {
+      "sha256": "9d0800d29d21e7cfb53689e130ea2228a0a97dd752af91543de793ec776612fd",
+      "bytes": 638976,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v001",
+        "commit": "8711210ddc75c70ddaaf03e1c578269e39be170a"
+      }
+    },
+    "v001/delta.glb": {
+      "sha256": "c31dd796730baf4887826d26938fe3c6d16bbcd3e3aae3b9ae07b2420bda18bb",
+      "bytes": 538652,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v001",
+        "commit": "8711210ddc75c70ddaaf03e1c578269e39be170a"
+      }
+    },
+    "v001/hangar.glb": {
+      "sha256": "fecf6ea7e8d109c8e7a5ecd6e1b17c2c056b622db460579dbcc55afd7f37d531",
+      "bytes": 362616,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v001",
+        "commit": "8711210ddc75c70ddaaf03e1c578269e39be170a"
+      }
+    },
+    "v001/monoplane.glb": {
+      "sha256": "4dd9826420b6856da63390336a77e4dce101360cc3f0bf33a47f74887a342fde",
+      "bytes": 532408,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v001",
+        "commit": "8711210ddc75c70ddaaf03e1c578269e39be170a"
+      }
+    },
+    "v001/turboprop.glb": {
+      "sha256": "ddd796e785826a779f1816eed10f200eece09b8e13db9b586964913e70a8077e",
+      "bytes": 775092,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v001",
+        "commit": "8711210ddc75c70ddaaf03e1c578269e39be170a"
+      }
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "files": {
+    "CREDITS.md": {
+      "sha256": "ba5edea848bbcaa358776a3826e91aee0f825cb99853d34d8095f6dc923e9733",
+      "bytes": 2292,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./CREDITS.md"
+      }
+    },
+    "MANIFEST.md": {
+      "sha256": "34df63cdb9b39949a0a3659bae44d05a350eace631ba4f06b596cf8b0f72354d",
+      "bytes": 3152,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./MANIFEST.md"
+      }
+    },
+    "README.md": {
+      "sha256": "6a928ebeb30dbeafef0969bdf5449767087f79e6bf3fca80de38a623b2bad069",
+      "bytes": 1356,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "acai-palm.glb": {
+      "sha256": "7f3474c78d331341febb12d2dfb82076a31f312306fa49b65e0a84d3dd0789b0",
+      "bytes": 533724,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "alocasia.glb": {
+      "sha256": "5372ca0503751a46dcc199e5641b0d822ba2395ff0646692134a24c8f4d2eae9",
+      "bytes": 1701168,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/09127a0699ea4d1c9246227e19ab452b",
+        "author": "DJMiddi",
+        "record": "./CREDITS.md"
+      }
+    },
+    "aroid.glb": {
+      "sha256": "d98db07a42df6ea277badfa1f50c92c6251f53b5ede5d19057a29a63c984c0c0",
+      "bytes": 9676,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bamboo-bush.glb": {
+      "sha256": "fc8f8d39cf121696d73a557207a4dc4b16d47e06c61aa6afb0238b09673e7306",
+      "bytes": 1212936,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/d0d5eb345ff7420bb7f5c5239fcec637",
+        "author": "sujirour",
+        "record": "./CREDITS.md"
+      }
+    },
+    "broadleaf-understory.glb": {
+      "sha256": "688dede65acf8f36c90352b4765600a246798ce1c75761eeeceb5930b08cf29d",
+      "bytes": 2019704,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/3bf353171e7e48b4a50861f908f05be7",
+        "author": "ericdavis",
+        "record": "./CREDITS.md"
+      }
+    },
+    "bromeliad.glb": {
+      "sha256": "633aecc15b76f06aba0215d6a1d87d8b9d43f73cf941df00b25be27c26d3eba3",
+      "bytes": 112816,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/e9deab9ecc2f4e7694d17dee5c055177",
+        "author": "IronEqual (ie-niels)",
+        "record": "./CREDITS.md"
+      }
+    },
+    "bush-clump.glb": {
+      "sha256": "2f61d9c6d4e0739e5bb9f5d0aae8b9e6a692a2b1af72235d65eb44fbec8cdb2c",
+      "bytes": 1596908,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/42cb7fad10ba44ecbc9ae9cf5fdd63b6",
+        "author": "Batuhan13",
+        "record": "./CREDITS.md"
+      }
+    },
+    "elephant-ear.glb": {
+      "sha256": "ac5d0eda6d0b9c6473a31173e0a2f525a8273029367c620082b671a81daedff4",
+      "bytes": 1472020,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/75882b72d1374270aeac76c96db2aa4e",
+        "author": "darkmoral",
+        "record": "./CREDITS.md"
+      }
+    },
+    "fern.glb": {
+      "sha256": "a5452a733393cf6fc157762322ed760d7a68e045910e924a48687383739e3d92",
+      "bytes": 1686396,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/34fffcb1f90d4bb2a3bd362f38abbe80",
+        "author": "adam127",
+        "record": "./CREDITS.md"
+      }
+    },
+    "heliconia-flower.glb": {
+      "sha256": "cc61a81271df033ec4bcd4cb84d22c02c04a53061fa38e04eee80a72f1cc0a40",
+      "bytes": 130904,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/d1146252d1444379a0318e45d2ac3de2",
+        "author": "IronEqual (ie-niels)",
+        "record": "./CREDITS.md"
+      }
+    },
+    "heliconia.glb": {
+      "sha256": "3fb5534c949dbb3ae21e44aea198e69c6e850e75c2fde9b4c49fe1912811a04a",
+      "bytes": 12584,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "kapok.glb": {
+      "sha256": "3f5425ec6eaf2156890d1d7fad2409809605bc7ff66894ffc055003951cee500",
+      "bytes": 1606536,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "mossy-rocks.glb": {
+      "sha256": "937637243326a3bc2933d4765355567df46043d631ad8f636ad0322061ebdf9a",
+      "bytes": 4534116,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/6823a52d39ec40be9a911384f662a466",
+        "author": "shaz13",
+        "record": "./CREDITS.md"
+      }
+    },
+    "snail-vine.glb": {
+      "sha256": "975487c73ae2bd7892699359fea8025865f7f0a3c10ab067d7c49969593d21af",
+      "bytes": 1442564,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/45065439429f4dab97c53a68bd0e62f8",
+        "author": "Laurie Annis (laurieannis)",
+        "record": "./CREDITS.md"
+      }
+    },
+    "understory-palm.glb": {
+      "sha256": "4a9711a4d6436920b3db46299e2ad123855f6cd5d40bca3b18ed153da1274beb",
+      "bytes": 73780,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "water-lily.glb": {
+      "sha256": "070ce29c45661777e7a7f17eb6d365fe4a51bd830296458aba068ff24c00d0ac",
+      "bytes": 17556,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "young-palm.glb": {
+      "sha256": "f919336db4f3ad84a84c2c844e31e67c918bff986369a49a5d31e439be51bef0",
+      "bytes": 1834200,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/2517eb623aea48c4b4cc5e96e1e3f971",
+        "author": "The_Structure_World",
+        "record": "./CREDITS.md"
+      }
+    }
+  }
+}

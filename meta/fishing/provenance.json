@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "rod-common.glb": {
+      "sha256": "89d947fe715d002f10fc9c54ca1fc7cf1c91dc9901bd9b06cc64a7ec52c7b318",
+      "bytes": 316916,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/fishing-rods/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "rod-epic.glb": {
+      "sha256": "e87b1890d5fd404e9f4a589b5090dd7337f2c5d88815628082faffb2ab4d729a",
+      "bytes": 303576,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/fishing-rods/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "rod-legendary.glb": {
+      "sha256": "25b674e485285ecae8f042b6525952fed4f002a8c6c05c29c27da28920da3d78",
+      "bytes": 320200,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/fishing-rods/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "rod-rare.glb": {
+      "sha256": "b094373048a40191f9d1a01ea9b7a3e99a5c4ff497df8b0c8b2cbe15f055998e",
+      "bytes": 283616,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/fishing-rods/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    }
+  }
+}

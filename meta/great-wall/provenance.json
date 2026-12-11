@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "bf82ffb58110f3307b00904ae1ed7c9b566402bf2ab8e1c7a9c2fb3ba3d2429c",
+      "bytes": 2510,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "great-wall-collision.glb": {
+      "sha256": "4e691da7eb859cf47300f652076b10b6b0a97de873a008a1150c8bd498e68429",
+      "bytes": 107868,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/great-wall/v003",
+        "commit": "ae62b8ced412e045d1a4601dc238c0f910bedaff"
+      }
+    },
+    "great-wall-demo-terrain.glb": {
+      "sha256": "489db97028b56b91fb6153c10a0c8704d3227bd32c67a45234d6c02441e77e46",
+      "bytes": 110908,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/great-wall/v003",
+        "commit": "ae62b8ced412e045d1a4601dc238c0f910bedaff"
+      }
+    },
+    "great-wall-kit.glb": {
+      "sha256": "d61cd43c96acab5ceea0c89c145045de498f761c24de5363d10dfd0fd122d926",
+      "bytes": 1375612,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/great-wall/v003",
+        "commit": "ae62b8ced412e045d1a4601dc238c0f910bedaff"
+      }
+    }
+  }
+}

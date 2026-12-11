@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "0b7f3de1e6459b1fa5346840922637938c8782af31c188840f13313c7ddd6d6d",
+      "bytes": 1492,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "house-a.glb": {
+      "sha256": "4a60fed4093e839af0fb06941ec941f423e270b3f636d56d6c288d9faeb9e35c",
+      "bytes": 76688,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/funafuti-village/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "house-b.glb": {
+      "sha256": "16b1f4c2fdf0638583c9d463b944ffdb078b8ca7ee8486bd7cd446b247a3d4a0",
+      "bytes": 79404,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/funafuti-village/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "house-c.glb": {
+      "sha256": "ea5bf37eabf7727bf354e2378efba76ee897564eea44430facf7892e26734b4d",
+      "bytes": 64032,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/funafuti-village/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "house-d.glb": {
+      "sha256": "185cd4f6cd2998f8af4cce8d9e9885eca54f667e6a01cebd71190d5b77312ba5",
+      "bytes": 92160,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/funafuti-village/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "terminal.glb": {
+      "sha256": "24e97fece5a509d18f0e70fc6f06510822769da18290b87dec4358964e155112",
+      "bytes": 203056,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/funafuti-village/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "turboprop.glb": {
+      "sha256": "8f856e21933454c2a676758dd9c79bfe83d24fe72cfd55c7a24521864573a2ca",
+      "bytes": 379128,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/funafuti-turboprop/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    }
+  }
+}

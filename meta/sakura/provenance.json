@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "7a7605c55c1d615434d61c6fcaed40e401dc1f3d40b6a90454dafa0a8733f663",
+      "bytes": 2884,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "boat.glb": {
+      "sha256": "6f42ed0ba0d27c81f0d09af0b0363d1266f9d196d4d00db4c984c8b064d72e56",
+      "bytes": 313200,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bridge.glb": {
+      "sha256": "004e3e467fb9804c8b5a7b7938569a8556995aaca0c7c11659ac2ca80f019c4b",
+      "bytes": 410412,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "cherry-canal-arching.glb": {
+      "sha256": "8f10069b522ee74816aa68394f760573b771a31918b87b7ef0aa554f4c9bc96d",
+      "bytes": 2707392,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/cherry-blossom/v002",
+        "commit": "ba8a27e06b77528b57428a800089fc3e975c95c3"
+      }
+    },
+    "cherry-petal.glb": {
+      "sha256": "dc24ebe52d8773c23535ee2a23daee37095d5ba52bf6dcab2a4e2b80eae0b318",
+      "bytes": 1904,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/cherry-blossom/v002",
+        "commit": "ba8a27e06b77528b57428a800089fc3e975c95c3"
+      }
+    },
+    "cherry-spreading.glb": {
+      "sha256": "ac10b0f35004f5255f23087d89117b564aac963b6a9d802e5584ead6d67b5cc2",
+      "bytes": 3262040,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/cherry-blossom/v002",
+        "commit": "ba8a27e06b77528b57428a800089fc3e975c95c3"
+      }
+    },
+    "cherry-upright.glb": {
+      "sha256": "8f822c31d2e7d1c93d54defada6216f4643c7ecd81c7e147e5eb157ee2b9d08f",
+      "bytes": 2719764,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/cherry-blossom/v002",
+        "commit": "ba8a27e06b77528b57428a800089fc3e975c95c3"
+      }
+    },
+    "lantern.glb": {
+      "sha256": "8f710f2eaca64622c0f11d1ef3a69313cea8d34da14a345a966c3e36963c9208",
+      "bytes": 106144,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "torii.glb": {
+      "sha256": "eb5a2421b99ddb075c7006cd17e1700d3493c229a01cb268dc8daf0719832b0b",
+      "bytes": 119204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

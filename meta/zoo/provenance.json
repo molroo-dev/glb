@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "125163bbbe327007c81ed934b229891f835c27aa07a9d3d4ff66a5d32e504606",
+      "bytes": 3171,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "camel.glb": {
+      "sha256": "2aeae9e757ae12f81927812c58401667515a987c34e0a4aa3d14170e1c3844f1",
+      "bytes": 6233208,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/99af7daa5baf450ea7b809937937e6d5",
+        "author": "E.A.Cornell",
+        "record": "./README.md"
+      }
+    },
+    "chimp.glb": {
+      "sha256": "5f83614a37310620bdff345f09099b5f8529a87adf4cb622b2ffea96f66d6566",
+      "bytes": 9995592,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/c53e8ca04bb54d5e8649d95b437e2ca3",
+        "author": "Animal Animator (animalanimator.com)",
+        "record": "./README.md"
+      }
+    },
+    "color-map-comparison.png": {
+      "sha256": "3f363885ec90b23ca0fa45e48daedc5fe5c5f192d02f831eb1102c7ef56aad9a",
+      "bytes": 644675,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./color-map-comparison.png"
+      }
+    },
+    "elephant.glb": {
+      "sha256": "f65c27a56e76fb82a406abd87167e4921b81d849e63851c6734434f1a5c82001",
+      "bytes": 5771176,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/436483857ce84c77bd0f6c76fb3d4d2d",
+        "author": "Animal Animator (animalanimator.com)",
+        "record": "./README.md"
+      }
+    },
+    "giraffe.glb": {
+      "sha256": "d07093a353a8551b79bcc654d19fa8182a3a333cca24697b7233107d4a03bd0c",
+      "bytes": 6996956,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/b8a7cf34d2614b8c93e76d5300f9aaaa",
+        "author": "Animal Animator (animalanimator.com)",
+        "record": "./README.md"
+      }
+    },
+    "hippo.glb": {
+      "sha256": "66fecc1023329a26ffe6bffd7e3ea3eaa725ba89bddae948d99d20be874b2c4c",
+      "bytes": 5923476,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/f3b84051e0824892ad5d551aa7040cdb",
+        "author": "andrey.",
+        "record": "./README.md"
+      }
+    },
+    "horse.glb": {
+      "sha256": "b2f1bbb21237f7cdbb53fdab09f8f7ed7c93f44001edfc0f5dc4c7edf8b73900",
+      "bytes": 13170476,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/3d6e93ffd4154c308ee2e35cfde3bc42",
+        "author": "Animal Animator (animalanimator.com)",
+        "record": "./README.md"
+      }
+    },
+    "hyena.glb": {
+      "sha256": "a94d3a3772c56ad23d0e10411cc52c079f150dbcf79bd7988cb6cec838caecf0",
+      "bytes": 23497156,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/dc49d898720f4b1297d7ee22452c9452",
+        "author": "Animal Animator (animalanimator.com)",
+        "record": "./README.md"
+      }
+    },
+    "ostrich.glb": {
+      "sha256": "56c58a3c205f283ddc1ebc0110737fcd6b6376857eff6e4e5c0e73bc6ccd6b3e",
+      "bytes": 5911992,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/0999e676453e4562a7777cd006125738",
+        "author": "andrey.",
+        "record": "./README.md"
+      }
+    },
+    "panda.glb": {
+      "sha256": "13b5aaa165f769b599354189ba8035551bc69683b366610e97dda320daff1988",
+      "bytes": 17091844,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/6a13eaa35143434392693c7f56fd9c7f",
+        "author": "Animal Animator (animalanimator.com)",
+        "record": "./README.md"
+      }
+    },
+    "penguin.glb": {
+      "sha256": "422c3d833417b92432acd09759e2c6b5279bd1b7eda7ef1340185daf1522ec1b",
+      "bytes": 3387376,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/9e59070815fe451d93398e2ebdb9bb92",
+        "author": "majorgalah",
+        "record": "./README.md"
+      }
+    },
+    "rhino.glb": {
+      "sha256": "c20e0ac86ae3629d54ce32c0348947351248b6c305de1e0870163f0881a8e76d",
+      "bytes": 4125548,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/32abc12d4fe44bd0b116b294194d9615",
+        "author": "LasquetiSpice",
+        "record": "./README.md"
+      }
+    },
+    "sizes.csv": {
+      "sha256": "93217dfd77359e58057298cb5f5098ed5bcc41a32301e1e87f962089bc112c0e",
+      "bytes": 350,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./sizes.csv"
+      }
+    },
+    "texture-checks.json": {
+      "sha256": "b3770ac9cf7c8a97dc939f212030ff85954cc99009229fcf9abe8cf099352a14",
+      "bytes": 13688,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./texture-checks.json"
+      }
+    },
+    "tiger.glb": {
+      "sha256": "f2f25e11844375f69da899f9ee102e3453521c0ae615c2f7acc40ecd9a081fc1",
+      "bytes": 17539812,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/860f119b7a9f485096136789eedee908",
+        "author": "Animal Animator (animalanimator.com)",
+        "record": "./README.md"
+      }
+    },
+    "zebra.glb": {
+      "sha256": "7ad9e474ce68632d542d440f30e17e000f24f33344a3550750684a2728579e6d",
+      "bytes": 3354500,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/models/5d6ff2749afc438b9989f91ecb242574",
+        "author": "NoaSeller",
+        "record": "./README.md"
+      }
+    }
+  }
+}

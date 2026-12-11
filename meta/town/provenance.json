@@ -1,0 +1,232 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "782e0e1bab561f6c6a720f32bfc6bdeeee3bcd6289551533f68726036d0a63da",
+      "bytes": 2812,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bed.glb": {
+      "sha256": "90387586618de2ff9d3033427f1c9811b7053ea4eaa7564b995ba8524e8e2789",
+      "bytes": 3126520,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bench.glb": {
+      "sha256": "d34bb7c722e44b51eac5efedee670ba50a6bb4199170103682945724470f2b6d",
+      "bytes": 75568,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bistro-set.glb": {
+      "sha256": "ee7344bfb54c4eaff441aaa9caca3ec943e81a57304652f2ded4d98cd2bf58c4",
+      "bytes": 267412,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "coffee-truck.glb": {
+      "sha256": "ae73e3a0845cdf3fa74699cbb1e017f862e637d3dba36165865dc50541790f43",
+      "bytes": 1365292,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/coffee-truck/v003",
+        "commit": "c1e2ff34097151271ccc0572f2f3b918cb33c529"
+      }
+    },
+    "fountain.glb": {
+      "sha256": "2b8d17ec2ab49663f3617754c057e0d641c671bc629fef1f57881c2f82d0bc5c",
+      "bytes": 198432,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "goods-crafts.glb": {
+      "sha256": "6d823af97a7ddcd33109f92701189f8d758c3dea2ad25b69a11992f3ec0f2cea",
+      "bytes": 622056,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "goods-flowers.glb": {
+      "sha256": "7c168b42736af7263a9b734ba47fc4c7ba19bc043b4a67c51b99b1a288a06602",
+      "bytes": 1744828,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "goods-vintage.glb": {
+      "sha256": "61c5c65bc00d6cb017c98a5436006479793b72361b8daf7fcbe73869104e0858",
+      "bytes": 845576,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "gosa/README.md": {
+      "sha256": "a4b30c5f3e39989ff1c6566124f11a6b725b6538e74dc69fb81cce63df8c18f8",
+      "bytes": 2661,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-gosa-table/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "gosa/banner-frame.glb": {
+      "sha256": "eee73ba2fc46218f8fa286be652df6280098bf8aa00c8bc305cb5628af2eefad",
+      "bytes": 52832,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-gosa-table/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "gosa/bugeo.glb": {
+      "sha256": "0c1dbab5f4c14cb460f525e7db1dbc177b60d7304a1ebfd7dc1222b7acb818ba",
+      "bytes": 58716,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-gosa-table/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "gosa/candles-incense.glb": {
+      "sha256": "4a6aaa9de23eec852374991d976030cadf24c16cb3dc7aad439c62a7909a5389",
+      "bytes": 64464,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-gosa-table/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "gosa/makgeolli.glb": {
+      "sha256": "05bc01686db69c1c54e23c0b0481f90284a3dc9fb743fd4c53bbe7db332633d2",
+      "bytes": 21804,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-gosa-table/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "gosa/pears.glb": {
+      "sha256": "90da6a39c11b336ebe62ff1d4490067f91a16e0e87a194580a1fc9404a6fafa2",
+      "bytes": 54620,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-gosa-table/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "gosa/pig-head.glb": {
+      "sha256": "fdf395b7fee069b9699c87f222b8df8dda8b28125a0362718b3281ef674a783a",
+      "bytes": 303212,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-gosa-table/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "gosa/sirutteok.glb": {
+      "sha256": "efbed25745d062e103fcdc1e23d55e1bfc9e4a29fbc753b0921d8a128e5df769",
+      "bytes": 80412,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-gosa-table/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "gosa/table.glb": {
+      "sha256": "d20daad5a0ef6ff22b90cfe62219f840b671f2838291b554d409a9eed648aad0",
+      "bytes": 78456,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-gosa-table/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "gosa/tangerines.glb": {
+      "sha256": "a93a07067c07cf7b76eb39d84051f4eb40b7d2437cb922da609870aba2863238",
+      "bytes": 92636,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-gosa-table/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "kiosk.glb": {
+      "sha256": "91a601bbfe42793dd53628e73c031fb8e51306f177dc893eab2713c817a45827",
+      "bytes": 822240,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "planter.glb": {
+      "sha256": "ba1f629545dbb8bb08d2cdf1ea255c60f165a3c3d98db4cd39b6855c781a89ec",
+      "bytes": 982704,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "postbox.glb": {
+      "sha256": "0d788183b2c2d158b7b41f3ee4e799f344a97037e8f0155d29f0cab1623f97c4",
+      "bytes": 140648,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "stage.glb": {
+      "sha256": "4d7cc526c809f9c4af4f998ce76b7f9fa152d45d2d1825d80eb986939c737377",
+      "bytes": 1103936,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "stall.glb": {
+      "sha256": "8de82e1a59f196b94247ba11ee5cf6f1a021c0150e1e55487b071e15ca5bfdd1",
+      "bytes": 170208,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

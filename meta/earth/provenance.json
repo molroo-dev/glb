@@ -1,0 +1,594 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "5ee07857ef626568b551208b821fe413d2c3d720f7c2901d037397908ab2083a",
+      "bytes": 3476,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "boat.glb": {
+      "sha256": "e9f26c8306d29fb07927d023c219de65a6c450cee5061958b617da42514ac99e",
+      "bytes": 196612,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flagpole.glb": {
+      "sha256": "e7972838124be530de426a919d66c88408b5af77ab0806330cd020765dd3abe0",
+      "bytes": 256904,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flags/antarctica.webp": {
+      "sha256": "37964e3163c523a199df9b0b58cf262fee0529c06228bd3d36fd37ec7d9bf7f0",
+      "bytes": 10238,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/australia.webp": {
+      "sha256": "7f4877843051fe771794b9c89006830fa35858bd9f6640ad709a71a326832433",
+      "bytes": 14908,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/bolivia.webp": {
+      "sha256": "ba665e0a8708a3d7ad0e66602d0a8ba96ae700b3271e1fda1c8c2bf91855c2e9",
+      "bytes": 15532,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/brazil.webp": {
+      "sha256": "165e27404851b86cd3da10906b767e4e67d93c3e54f6a3832b9230430798b9f0",
+      "bytes": 17478,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/canada.webp": {
+      "sha256": "c46bc7ab9a8137176027f1ea1afc2d8180e708fd0d6a20e480187b71a6f2931a",
+      "bytes": 6432,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/china.webp": {
+      "sha256": "729dd83f21c7613a4c844534f11bff74d16146a8237de36c86edde6bf3ad55fe",
+      "bytes": 6352,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/czechia.webp": {
+      "sha256": "bf8fb7fe7c412e28ba94e5f2cd1bcb6261f2a547b74fe1827368f4d876c5bb33",
+      "bytes": 4702,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flags/egypt.webp": {
+      "sha256": "47a7679a645c08c9a9d349f1f74dcb77876b69ca57744edcb6d8d35249359207",
+      "bytes": 9566,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/greece.webp": {
+      "sha256": "e7d09d24319c627e4f707352535a7dcaae7501b5727bc763dd7cd46d6febff9a",
+      "bytes": 2356,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/iceland.webp": {
+      "sha256": "b328db5cfe86850a495e64e43a4d8ddb32c4106e348aec6bbabeb17561b03ce6",
+      "bytes": 1894,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flags/india.webp": {
+      "sha256": "8a5f1dbab46f93acd0d792405d653de1cf27b162ff307d14c1857b4608223df5",
+      "bytes": 9138,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flags/italy.webp": {
+      "sha256": "94b7a325089208ea420790a85599d8471fe1186e5aa27b384538a2d55869e49d",
+      "bytes": 1116,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/japan.webp": {
+      "sha256": "1770ccf085201cc06eac91fd219f01b2242d867c4103cd9f1119e4d8fddd62bf",
+      "bytes": 4748,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/jordan.webp": {
+      "sha256": "ed1bc618b873668aaafa050fa4074730dc6c5b9049921860883380855e64da65",
+      "bytes": 4728,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flags/kenya.webp": {
+      "sha256": "8b57781114c1a173d53fb68d762ba8208ceffc439b4e73ec64a8d8c7d365f6fd",
+      "bytes": 13270,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/korea.webp": {
+      "sha256": "677525a9b529b9cb0223f9bb49fa2281d0d1e508398f87a1c9b501105404eb01",
+      "bytes": 16408,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/maldives.webp": {
+      "sha256": "b6d0533129e5f7a5dd3c5b5d1e7c8fc6435781425d3da2f2651b38c9ddb74d80",
+      "bytes": 420,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/morocco.webp": {
+      "sha256": "34928212371aa9da885ecc2d30ea02d74f7aa80558fe86daaa27a381323cd29d",
+      "bytes": 4730,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flags/namibia.webp": {
+      "sha256": "2f02694bf72ac6dac96d991fca0f948a865f46bf9f3d8d4396f2f8a98fc6070d",
+      "bytes": 22702,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/nepal.webp": {
+      "sha256": "a74ae2f24e6e1fc4994222fca6461f28a69a9c82b291c1d5a7a384a01780585a",
+      "bytes": 12350,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/netherlands.webp": {
+      "sha256": "aa3a793811ea5811e43dc5cbd9fadbe67316eb436d664cd6f1462e53ccaf4f53",
+      "bytes": 1198,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/new-zealand.webp": {
+      "sha256": "fe52ce3be53dac12d4021cddbbe32acf862ff322c009c3cc77aef44d36a344aa",
+      "bytes": 13966,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/peru.webp": {
+      "sha256": "3b5b7bcb6326a8deae1c8f1b92f712669f4e8a3e1662ef60ff7dafb9fe9e5f38",
+      "bytes": 1028,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flags/philippines.webp": {
+      "sha256": "41a4a745fdc6ab7f01fb8570119629f78136a3d22cdaa83a647fcb9fbbdf1432",
+      "bytes": 10430,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/space.webp": {
+      "sha256": "f9c5c13eab1ea82cdaa9ddd01ad70c56af37f11d84d6e47d0983ff5592efebc5",
+      "bytes": 13474,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flags/thailand.webp": {
+      "sha256": "a237abd9cab14c44d06027fb1a726196f287c2ef5a53870eaffaa331a63cc735",
+      "bytes": 1302,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/turkey.webp": {
+      "sha256": "d7671650bf915e538728c7886e05324b22c44826dba005a7e6ebdfa0c07b3044",
+      "bytes": 7872,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/turkmenistan.webp": {
+      "sha256": "6fa958f4bd02204871fa7294a4533f1b94f2fabaf74d903522661ff8bae52c5f",
+      "bytes": 36968,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/tuvalu.webp": {
+      "sha256": "9800b642d8824c61cc7bc9accf6cb5253989cd511621c5d6c1fc81e7b35c8e63",
+      "bytes": 17582,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/uk.webp": {
+      "sha256": "a1aeab352c23a02c51c8c0aaf7966658715b7cc18a45203030e3fdfdcbb5d2de",
+      "bytes": 15388,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/usa.webp": {
+      "sha256": "fa0f4b6c9b24f374a6576941c446cb3974f857318e5fea44afc1bd8d20e174fc",
+      "bytes": 15374,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "flags/vietnam.webp": {
+      "sha256": "579578ed6de2084b0757a3f337927cc93c80693cff433b552f372692204f0e4c",
+      "bytes": 5238,
+      "license": "LicenseRef-public-domain",
+      "source": {
+        "kind": "reuse",
+        "url": "https://github.com/hampusborgos/country-flags",
+        "author": "country-flags contributors",
+        "record": "./README.md"
+      }
+    },
+    "pirate-caravel.glb": {
+      "sha256": "85253382d2c52fd1820f36ddc2123d420b326bbf407ae8c2f52b3b4a39d463ba",
+      "bytes": 1251264,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "tool": "TRELLIS.2 + FLUX + SDXL",
+        "record": "assets/models/vehicles/meta-ships/v002",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "pirate-galleon.glb": {
+      "sha256": "aaa420ad286331935eea69dad9b90f1ef3c2701c253024f30b37160851bf872a",
+      "bytes": 1513732,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "tool": "TRELLIS.2 + FLUX + SDXL",
+        "record": "assets/models/vehicles/meta-ships/v002",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "pirate-galley.glb": {
+      "sha256": "a85d2ddcf7611b5e384ed0a06c74db24f15c31ad715618e20e68ee51b88402e7",
+      "bytes": 1240364,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "tool": "TRELLIS.2 + FLUX + SDXL",
+        "record": "assets/models/vehicles/meta-ships/v002",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "rail-coach.glb": {
+      "sha256": "e23cc7e9ed06905a276410f21129ffab0f236961dc13570a8bb2a38ea641def2",
+      "bytes": 968720,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/earth-coach/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "rail-pier.glb": {
+      "sha256": "acdbf7c5c8fff604d0ce0df5b41ace74d0752d6bfbd7559408fd59fb731207a2",
+      "bytes": 23896,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/earth-rail-pier/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "rail-train.glb": {
+      "sha256": "a216f72dd2a3380fa90904531bbeb1df77c5800e01bd9b3fb22976f9e86eba1d",
+      "bytes": 1818224,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/earth-train/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "rocket.glb": {
+      "sha256": "fd9f2353be96eb7df130fa7a896cc16553ee58f7f84e5b99f98a43fc1edd79c9",
+      "bytes": 249884,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/soyuz-rocket/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "ship-fishing.glb": {
+      "sha256": "6ca27c88f435fd101fc9219263943313961239a82052262abc4bd517aab1718a",
+      "bytes": 935588,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "tool": "TRELLIS.2 + FLUX + SDXL",
+        "record": "assets/models/vehicles/meta-ships/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "ship-liner.glb": {
+      "sha256": "5ac25216d597cbac2bca075598773c175a452e351269368f20d24a2387911174",
+      "bytes": 1494228,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "tool": "TRELLIS.2 + FLUX + SDXL",
+        "record": "assets/models/vehicles/meta-ships/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "ship-sailboat.glb": {
+      "sha256": "8cb6d12e115d791b8718237c9ac6f6a54fb44752e008f69630bdc1640dfe500a",
+      "bytes": 605444,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "tool": "TRELLIS.2 + FLUX + SDXL",
+        "record": "assets/models/vehicles/meta-ships/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "ship-submarine.glb": {
+      "sha256": "33b022ad5a8904429bad698fcd42943bd420a2a04291c09f536b7591194384f8",
+      "bytes": 731896,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "tool": "TRELLIS.2 + FLUX + SDXL",
+        "record": "assets/models/vehicles/meta-ships/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "signboard.glb": {
+      "sha256": "76b076ec891e06fccd5138d175dcb2903c41373242ea01f9b9bb2f5c230c94f5",
+      "bytes": 634360,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "signpost.glb": {
+      "sha256": "5fe57246d8384775a9b59c904e280d68e9e53ae7c5f4cd6c7a60ab33a93a86ac",
+      "bytes": 67852,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "v003/README.md": {
+      "sha256": "ad2cf14d6b587416c29aec817522811911224221fab3b142d57279800a86f68a",
+      "bytes": 424,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./v003/README.md"
+      }
+    },
+    "v003/boat.glb": {
+      "sha256": "e52e89ed5e825d8b298be88ece9f6f545972be9af86235024967658dd2b8efd5",
+      "bytes": 655676,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v003",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "v003/pirate-caravel.glb": {
+      "sha256": "654dd8b87af51a7d14fcc71fd5e1cb331a8847941ecc599c610764e09f5d010b",
+      "bytes": 904928,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v003",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "v003/pirate-galleon.glb": {
+      "sha256": "1e4ad4454d9d0243cb4ecb4ac7eb9358c146592f20e6b0c1d65071971064a1c4",
+      "bytes": 1268404,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v003",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "v003/pirate-galley.glb": {
+      "sha256": "9be8abee876c2b0487bfac2820f7646f7c3a0eab90f436d99af63052daa67be0",
+      "bytes": 1082648,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v003",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "v003/ship-fishing.glb": {
+      "sha256": "e349c5d9c2c96090110baa8d15d6e8b0952e7645e75f8f697d5bd74429e655f9",
+      "bytes": 712284,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v003",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "v003/ship-liner.glb": {
+      "sha256": "bf5f2bb827d6f54767f58736753205ba6adac1dae929f693032d8b82042b0a94",
+      "bytes": 1891492,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v003",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "v003/ship-sailboat.glb": {
+      "sha256": "3ce932bbb7f94ca9e54fc53e244553c982471474f74e34bb789dcef9ec783f0e",
+      "bytes": 828332,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v003",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "v003/ship-submarine.glb": {
+      "sha256": "3d307d35c5c5508b21416a443a47176065ed96f3e52cb4c4de7530314296da00",
+      "bytes": 343888,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v003",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    }
+  }
+}

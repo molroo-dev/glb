@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "files": {
+    "bar.glb": {
+      "sha256": "082a520099555cf89f50db3f15f7abbdd0d53b021aee41bbb0ddcfc126d14334",
+      "bytes": 406844,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-casino/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "cards.glb": {
+      "sha256": "3d6c1f3babf81465919a89fb9d12a02af997b12f405668b1cf0b69d976226fd0",
+      "bytes": 221092,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-casino/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "chandelier.glb": {
+      "sha256": "16ab4a9b6bde066da831e08fa998ff0ede9af0db189e0237907cf284cd721cee",
+      "bytes": 515176,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-casino/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "hall.glb": {
+      "sha256": "67d6ba9abc6266d3297dbb8737bf7c9bd329e1e033a3bd9e5594697c2db07ee6",
+      "bytes": 143112,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-casino/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "roulette-wheel.glb": {
+      "sha256": "5906ba95bd68c8c69c9c72b6b2b0edabd931ba685367e2c6881f3e51bddbfcef",
+      "bytes": 238332,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-casino/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "roulette.glb": {
+      "sha256": "0dfb23cd61ce9b187d1f3bae702b2ca3707b8fdb93409dbcaf9eb16610d7602d",
+      "bytes": 254676,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-casino/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "slot.glb": {
+      "sha256": "b44c4f8905979cf9d07345e038febc87d54dd86710596cd6fc3a99336aeaf29d",
+      "bytes": 148428,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-casino/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "stool.glb": {
+      "sha256": "ddc90803a2d255edf9dea74033df0230584ba95385625cde0e6b9da336efc6ca",
+      "bytes": 102120,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-casino/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    }
+  }
+}

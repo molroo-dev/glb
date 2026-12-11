@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "2c731b0643218bfbb266eab49e001a1506163f6ea2f0c2c46e82aa7fedbd5c37",
+      "bytes": 1537,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bridge.glb": {
+      "sha256": "6af023fc9b00d6a66d5c0ca55681f5f0fa03b64c30ed2a07d6e7cf1197db84b4",
+      "bytes": 276408,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "campanile.glb": {
+      "sha256": "16443e80eb179dc5a8862ac7384c10718303d72b22a2f4230437e1f19f723bef",
+      "bytes": 1124604,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "casa-altana.glb": {
+      "sha256": "a7ad608c9f8381862cbd7856493814b623b1f9dc38c35113e5d110fe551db9e7",
+      "bytes": 394480,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "casa-shutters.glb": {
+      "sha256": "98f82e5a59ab370ef9d661de6269045912561da0591dfe401bc0888683da2dfb",
+      "bytes": 365520,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "gate.glb": {
+      "sha256": "c89c0d7541fdcccb67163c042d421025671afa043e191a32b70031e14c4275ee",
+      "bytes": 83672,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "gondola.glb": {
+      "sha256": "c320ea841c6ae386623d9bfad1be36dc469363903cde929b8b2743b87ba08dd1",
+      "bytes": 275272,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "oar.glb": {
+      "sha256": "202f8493ce192e044799cd883ceb6f846c0adc25e20aec509a1b36f58b3967d8",
+      "bytes": 16164,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "palazzo-gothic.glb": {
+      "sha256": "ec98993c9ac9c9eb341ccaf08bf6338457552935cbb26ed885d6a30d83fb86b6",
+      "bytes": 825856,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "palazzo-grand.glb": {
+      "sha256": "656d6ead49a5fbd57a52e04bab3e791df1dc02124a80a74e4554e6e3555f85e2",
+      "bytes": 1094844,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "palina.glb": {
+      "sha256": "ad702c65da56519400d7304777de5b8ebd4bd923dab39ff8d403f625ea9c5511",
+      "bytes": 59640,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

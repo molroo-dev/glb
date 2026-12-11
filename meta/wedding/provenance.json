@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "ed0eea3640f54899ae10e86a6d4f985e04a602f2effde22731694acd321034a7",
+      "bytes": 2608,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "aisle-flower.glb": {
+      "sha256": "38b14466e2f53e7d9dcca6f0286fa1919dc1e41bf1c5c62951b22f837a03b6f2",
+      "bytes": 205268,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "altar.glb": {
+      "sha256": "6279ff0092c7f7b9ed66106bd45d02deed868cd12c50a898f512f132224195f4",
+      "bytes": 3586968,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "arch.glb": {
+      "sha256": "5737755d6df48cea61d4f475097c01d0aa1008aeab6abe630a8f53c49b3e519d",
+      "bytes": 2026900,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "bouquet.glb": {
+      "sha256": "71bb7bcbd358d661d19015e4f193efea8eb42b890db3f706ccd1109f24615329",
+      "bytes": 140144,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "cake.glb": {
+      "sha256": "e917b0ba3e1dd16433066248eac5c8f53c707e953ab0d27f1b3afeaa8793ea0b",
+      "bytes": 595440,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "chair.glb": {
+      "sha256": "688dbbc11a0d606425bc38c4d29fe678e4a558ae47a1071be60460247d4d7b2e",
+      "bytes": 103348,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "chandelier.glb": {
+      "sha256": "3a397e6ca3372cea4a6692d99ccbcf6624de9e8b79680b46cf481e365b2e8c5b",
+      "bytes": 591720,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "desk.glb": {
+      "sha256": "2d2d004d20f511d1ffaeb28d888ce3b4748fbde82c78def8de9ee0218249bc9e",
+      "bytes": 434628,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "easel.glb": {
+      "sha256": "ee1b62032df816761ac6d9ea6d7a4ed8f0d8febffa3bbf65f12b603f4ab21bf7",
+      "bytes": 95844,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "entrance.glb": {
+      "sha256": "ecb26fb5addb663cf228b87fffc8269b39b643c6b8ba35e14c060c7f6f8c17f8",
+      "bytes": 48712,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "exterior.glb": {
+      "sha256": "70e0217afd0fb8a940907d0097fd65ab650ae981ffc3c046a81ab10576f289ae",
+      "bytes": 2263880,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/town-wedding-hall/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "frame.glb": {
+      "sha256": "3d2e6f5ccf2122645db0ae4cfc67218255cd35e888c47b8bf70c85d862520d2a",
+      "bytes": 80844,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "hall.glb": {
+      "sha256": "2fe59fce09a899d1612088c637dff0c50923cd82d6bb99a3b5ba2b50511fda4a",
+      "bytes": 203616,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "v002/README.md": {
+      "sha256": "4da1d2bbc82f76d1888911f515aef4f3ba962f6d4e64beb739276d0a2102edfe",
+      "bytes": 832,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./v002/README.md"
+      }
+    },
+    "v002/aisle-flower.glb": {
+      "sha256": "78cd195331f01a1e7f2af7970a310bb8d716412a4e0bc2f542e42a5d7349bbb3",
+      "bytes": 254960,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v002",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "v002/altar.glb": {
+      "sha256": "a7ff90c0ceee7cfb1699aa03e3fa4bab1d5721407ab218e5e00fd73488b097b2",
+      "bytes": 4767136,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v002",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "v002/arch.glb": {
+      "sha256": "8eeb703f1d801ba4b1971e401d492527538afb47b94d6a6bb4e16c44aedbead0",
+      "bytes": 2663020,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v002",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "v002/bouquet.glb": {
+      "sha256": "e57d7009fcb758ebe085777da08e747f02b9712a72b5a3c1bf4a6fa0786234ea",
+      "bytes": 180524,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v002",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "v002/cake.glb": {
+      "sha256": "5b2da4f096dc64b5ce0022619a352abc5e91671c36077aacf8707aa052102ea7",
+      "bytes": 691768,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v002",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "v002/desk.glb": {
+      "sha256": "564fac38e450a072c5f5d55ef411efba05a4faf077caab725f22515ae8f1dea0",
+      "bytes": 537204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v002",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "v002/easel.glb": {
+      "sha256": "0d9e5090d84beefef7c6053a57018d746ecdec0ac48228f089f0f79104906b5e",
+      "bytes": 118728,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/wedding-florals/v002",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "v002/exterior.glb": {
+      "sha256": "03d603903926cce3a1d840a93f5205368a07a1d4fb055a514f86aa32e75f0fbc",
+      "bytes": 2829512,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/town-wedding-hall/v002",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    },
+    "veil.glb": {
+      "sha256": "f138b25945f3b49d6bc5d8b8eb3216ac4afaaa612e1620b06c39ea833795ef4a",
+      "bytes": 102300,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "files": {
+    "anvil.glb": {
+      "sha256": "a8b9ee4b5ce98b58fbb2f4dac266b65e6a062b15de379488c2fd40c90f104a7c",
+      "bytes": 13536,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-forge/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "hearth.glb": {
+      "sha256": "c9c18b00a07e9b90a1f7c405b231795a8f2786ca708d4aa3107dfa6bdd26a977",
+      "bytes": 37468,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-forge/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "materials/dragon-ember.glb": {
+      "sha256": "e0303defaae3c3b1eb768da8b6262895cc43e05c9461d1e3d94167bff6aa8c11",
+      "bytes": 3300,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-forge-materials/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "materials/iron-scrap.glb": {
+      "sha256": "87f360566ce83336bf2d6a076c9b765b161bc793a5ed6d548509c85d35022def",
+      "bytes": 4632,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-forge-materials/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "materials/mana-crystal.glb": {
+      "sha256": "70a90f35c83de9dadfd23fb2a53d957d49b7738647e6ddae8043aa99f8280cf2",
+      "bytes": 9372,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-forge-materials/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "materials/mithril-ingot.glb": {
+      "sha256": "440e4ae2ce8db268b812e57053ff72645bde7c540a18944b14604886de1a3023",
+      "bytes": 4204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-forge-materials/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "materials/steel-ingot.glb": {
+      "sha256": "8b0f37cf569f68fd58a342a806813ea92526defb2a85395ecd2bab6d1f43f39f",
+      "bytes": 4108,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-forge-materials/v001",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    }
+  }
+}

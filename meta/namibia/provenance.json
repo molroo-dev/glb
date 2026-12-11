@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "fd5878d7b23190c3a9f957dad0937120e94da66c25ef51770adf9c2ed69eb5b0",
+      "bytes": 961,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "dead-camelthorn.glb": {
+      "sha256": "f459db8d2e451c37b66dde7f03177259868b03003049991b00f05bf29b3089d0",
+      "bytes": 466388,
+      "license": "own",
+      "source": {
+        "kind": "generated",
+        "tool": "TRELLIS.2",
+        "record": "assets/models/vegetation/namib-dead-camelthorn/v001",
+        "commit": "0cc28de33791630b263160221ea844412c727b54"
+      }
+    }
+  }
+}

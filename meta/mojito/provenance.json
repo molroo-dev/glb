@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "76d9d79c4b7f05e9ccbca1383b53b3b4fae11cb31010b42d70418446864be734",
+      "bytes": 1564,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bar.glb": {
+      "sha256": "8437f136ea0be785282562a5059efffac8ef281260478c3b98cc7f355e1af40b",
+      "bytes": 1459188,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "dhoni.glb": {
+      "sha256": "bac8ccc14224c26d43685e7606ab2345c56b97a7d31f051f39cfa6a267a9bec3",
+      "bytes": 301744,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "grand-out.glb": {
+      "sha256": "ab9d5f75fb65121e3af6cec30b02fffa2d34657b2e2a3fae9de319f5589e53e0",
+      "bytes": 546340,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "grand.glb": {
+      "sha256": "f2e383903716abf659a8162dc8d53334c2e64c33b1c37a42cecc191a8c26c6f5",
+      "bytes": 1047024,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "jelly-slime.glb": {
+      "sha256": "2fe49848138238b228a5857561d3ee69af62ac794ce3365b9d3b5d009bd3c002",
+      "bytes": 618940,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/animals/jelly-slime/v003",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "jetty-lamp.glb": {
+      "sha256": "45e66b45c870bb91d8a8156d2ef313e9128a1ae1bb23147a1702c8dfb6e06035",
+      "bytes": 86308,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "jetty.glb": {
+      "sha256": "d3b49c97e3670ca44bda4167e4266b7ce2ad1f6e2cf936afd761ba06409678ac",
+      "bytes": 78228,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "seaplane.glb": {
+      "sha256": "ef2ba57f5b634fa331231d17f966d116e3956a52d7a9113bf7b9b6c7d90e981e",
+      "bytes": 139140,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "slide.glb": {
+      "sha256": "0a620c2f4ea8d9c1ab57bf93a5d86ea57371af138707f816303fdf0bdf2b623b",
+      "bytes": 1442040,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "sunbed.glb": {
+      "sha256": "366798ce34091e8b63dd1a6d23a7429eadc0e84e8fddcfad8c1e3f1b2c746f7c",
+      "bytes": 197992,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "villa.glb": {
+      "sha256": "46a343492a3d406693c12daeecd4e8b750436cd9f08a2e118b952e35a1f8b76e",
+      "bytes": 1273916,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

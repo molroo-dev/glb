@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "f123306e7db23a398e13e8167c3045b82831f0e1114c9892750f363fcf101136",
+      "bytes": 1648,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flags.glb": {
+      "sha256": "ab5c20573ce4d7f1c1434bb806f960497bf7d9f879b6ca502f729465c03e746a",
+      "bytes": 442440,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "jeep.glb": {
+      "sha256": "affe65eb334ddf6a82584d4b857e18747c04aa81c320bf27d38af21d0fdc43a3",
+      "bytes": 573292,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "salt-mound.glb": {
+      "sha256": "d68b1a3e6165bfa5cc22bfd8b3c94720dbbb26341fed66c221f3369228054927",
+      "bytes": 904388,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

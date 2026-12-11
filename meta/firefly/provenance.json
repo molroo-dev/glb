@@ -1,0 +1,221 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "d8e975c9425c3d99a99bcb10ac04d27fe7ece4aaa74a4fd3abfcba0d4875b275",
+      "bytes": 1209,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "boat.glb": {
+      "sha256": "523eb0f4ef2cab1449c9d489a3317150b9dd24a886b517afde79d34489ac669c",
+      "bytes": 418844,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "column.glb": {
+      "sha256": "e6a2f74644fce9bddca2d64f08bcde91645d176ee6416e613635ec5c3017c46c",
+      "bytes": 166760,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "curtain.glb": {
+      "sha256": "92e7b35c2f41f52f75a9a8f78adf5a485cd220ca369eaed72124c2bebfe7a0d1",
+      "bytes": 165872,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "deck.glb": {
+      "sha256": "6ae2b965ed4e0cee345c8760b13f5acceb478f76b980c2a78066b60d3d83c7c5",
+      "bytes": 43868,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "fern.glb": {
+      "sha256": "e4421fd5de88f80d5e73afaf77c11013fc203b6be33a9d75e6c8b700478e7390",
+      "bytes": 246404,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flowstone.glb": {
+      "sha256": "42fa37ad28f0657641c0f783bec42e0af370f20cdfc246fce01a9d51a32129ed",
+      "bytes": 142784,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "gate.glb": {
+      "sha256": "4a866ded64af40a57f93b6224ef4f282b2a9dc4625b86c698f38cce3d96d8d74",
+      "bytes": 313460,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "jetty.glb": {
+      "sha256": "ba8f14c2ab1fbe3bf023295d6f0ec8725365103dca7dcb1d35acbd406453093f",
+      "bytes": 349068,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "lamp.glb": {
+      "sha256": "f09e00866eb509758547405f43badfecdf7b2fbb3b5fcdba81840c1fd5bed60e",
+      "bytes": 42204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "larva.glb": {
+      "sha256": "44abb661c5b1eccb79984db5e0b7f78ba80c41e78912450d529ed4bebe2c0cc4",
+      "bytes": 739708,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "ledge-a.glb": {
+      "sha256": "0acbf00fe425bd04f8d20497085960157d66e97244a92ea5fc64db6f844a7d66",
+      "bytes": 288516,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "ledge-b.glb": {
+      "sha256": "9c72dd2c178e25325e374cf5f9f3a0f03129ea59c2d9165a14431c5d23ab7fc7",
+      "bytes": 145648,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "mossrock.glb": {
+      "sha256": "2a9cd6ee72bbdea1bf1cd0ab502001143e9728f7029dd270aada53e752e6598b",
+      "bytes": 57152,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "rail.glb": {
+      "sha256": "1f89878ff20049d512f2942ae0f8d7df4977de4ac7faf479c7c395edb44585b2",
+      "bytes": 22876,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "rubble.glb": {
+      "sha256": "8feba96bbea8bd7f03c88ba888d1f3c7cd910a9084dc573da0e373d22d9c18c1",
+      "bytes": 205720,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "sign.glb": {
+      "sha256": "cab5df65399e9d3cc4268f7c9147610b869ec859a647c245f6db75d2f94f9907",
+      "bytes": 18092,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "stalactite-a.glb": {
+      "sha256": "2301ceca7e698ce5624ff0f1174868d89eedf917ec180f9a22e5a13c11ad09be",
+      "bytes": 67948,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "stalactite-b.glb": {
+      "sha256": "c56c464fe51e4a7c2784988b2e880660fd54c516f32c751ef60641b45b023f4d",
+      "bytes": 95744,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "stalactite-c.glb": {
+      "sha256": "9fc37ee80c05e5a0a3056ed7e5a757420804524830696897c54795a92b09f8fc",
+      "bytes": 114644,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "stalagmite-a.glb": {
+      "sha256": "65f7dd6e3cc6477a1ec83335886b25c2853cad8b1015ab56ff307d9d24b0ef5c",
+      "bytes": 51324,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "stalagmite-b.glb": {
+      "sha256": "3a865d358c7dbde08756fe67ea948dd887cb7f9207c8415676f6958f9e2b67e1",
+      "bytes": 63928,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "straws.glb": {
+      "sha256": "2097b7eff1464d382dc3a1ca3366f17de3d8cec3d6545e900b8a813cd0e8781f",
+      "bytes": 237500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "treefern.glb": {
+      "sha256": "fcb55d7ffcb5fb18799c1375806286f0212ccccf07a42e347070aa07704a0f43",
+      "bytes": 1014140,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "edb2fe593d3d758474354a6bab8bfbe90c5a9edcb6b2f56a8269a612053299df",
+      "bytes": 2375,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "lunar-outpost.glb": {
+      "sha256": "7f6f1eb4341971196cf897f7a89e4fbfae6a2fa5f1fbe80617ab604cec23e073",
+      "bytes": 1496864,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/lunar-outpost/v001",
+        "commit": "aadfe3b70cd848b4e393f003e78b35e59e36515d"
+      }
+    },
+    "ship.glb": {
+      "sha256": "c58841821dcc1c9f759d402603ddd5d990c5e12220a179d0fe015a0ad2fb9d14",
+      "bytes": 222160,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/space-fighter/v001",
+        "commit": "ae62b8ced412e045d1a4601dc238c0f910bedaff"
+      }
+    },
+    "station-deck.glb": {
+      "sha256": "36ff7a350c941c4c2c95d1834a42e1b9aa290ed27c04be4d705af16af7eab2c2",
+      "bytes": 1175536,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/station-deck/v002",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "station.glb": {
+      "sha256": "26274df22525b5f7e60a314ec13879f3e2da133fd4d48e3ccfc3591c04a11042",
+      "bytes": 343584,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/orbital-station/v001",
+        "commit": "ae62b8ced412e045d1a4601dc238c0f910bedaff"
+      }
+    }
+  }
+}

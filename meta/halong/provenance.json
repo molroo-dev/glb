@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "94dcb3dc0fa8cbd44440cca4758d56978f854a099512a2998b719fef0a104537",
+      "bytes": 903,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "house.glb": {
+      "sha256": "5ea3eadd68a24ddeca69fd5c981920f5c28f9aa1916b1b451a18177f44e5fe6f",
+      "bytes": 1103844,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "junk.glb": {
+      "sha256": "3017d39b04d9187a2b0a9a1c219bca55ec3285b47708db4fef38c446673518c6",
+      "bytes": 564512,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "karst-a.glb": {
+      "sha256": "456728abf82580c7c2a294e078e7b17d827321f08e11fed725f4c1a8f76397fb",
+      "bytes": 541348,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "karst-b.glb": {
+      "sha256": "2899c337f33e5f30d126ade9eab75062f8949105876ccfefe2982cedfbc018be",
+      "bytes": 565588,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "karst-c.glb": {
+      "sha256": "4bbbed9be1c283b3012d0453fb7b7de43da5b081c3b91cf718284798b3af2e61",
+      "bytes": 611456,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "karst-d.glb": {
+      "sha256": "a95eba852143d0b5d715f7c7f70ddbfea619055b961b238468e7f47389db509c",
+      "bytes": 417160,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "sampan.glb": {
+      "sha256": "0eb40f2e98d2587a6833ad3d0009c11386aa04968412f19a24268e223bc3af16",
+      "bytes": 612440,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

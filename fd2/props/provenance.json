@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "fbba0b07ea6f0ad91ee92f4c8821cf1106e1e54204c8eb734471ad74714a4381",
+      "bytes": 903,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "thief-sword.glb": {
+      "sha256": "d5f7d954efc55d0e150e0cbe87cb8ed5dc9a71ecd5dde3322a046533d0e13f5c",
+      "bytes": 25228,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/fd2/thief-sword/v001",
+        "commit": "149f558a16bc079dca2f0018e9ece71857868d2b"
+      }
+    }
+  }
+}

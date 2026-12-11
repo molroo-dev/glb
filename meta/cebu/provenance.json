@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "42912164c6fd8cf610d79f2f7082d8a867e34e9d9320b78de7176d5d8daed6e6",
+      "bytes": 807,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "banana.glb": {
+      "sha256": "118fbc33f350daeaabff069a139765976259f5aa1970c21bb3ccfc94b6438846",
+      "bytes": 174896,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bangka.glb": {
+      "sha256": "fdce603397bce7689ad9d98124814a678d6917429498add188fe8907b320e2a3",
+      "bytes": 427492,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "hut.glb": {
+      "sha256": "c85a503283e846b4efc39ab256d27799137bf82ff8d3e69af4f635655c8ef187",
+      "bytes": 1059356,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "jack.glb": {
+      "sha256": "ee9b76b783714e9cc4cc98241b26fd0b8f30eb844b150d4c5c8b6ae69e5061cb",
+      "bytes": 63448,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "raft.glb": {
+      "sha256": "55eb4bfc49683172193e22d2fc062a736e600fc39c795f246d61eb0a61562bdd",
+      "bytes": 694880,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "shrub.glb": {
+      "sha256": "d9d0a58193f9e1af9d01941060c7922b18271faf0964150ac5fa8816f2378e91",
+      "bytes": 81768,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "tree.glb": {
+      "sha256": "a9cd9e741146aa4465c8e1bf63664a54edd1722e4f3189cf111c3a4a837884be",
+      "bytes": 581116,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "whaleshark.glb": {
+      "sha256": "fa97f5d1d96c8d12d70049e5fc6481288fd22791486d2e52ab09d99098aea554",
+      "bytes": 210876,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "files": {
+    "body.glb": {
+      "sha256": "b2cd7316ac03e12e212be20456ca75b057e69ad943c3eb035ac5afe9b82cebe5",
+      "bytes": 970844,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-treasure-chest/v002",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "key.glb": {
+      "sha256": "846b21a18e62c64cfec6aef2c78a33d0f96cea313c64aba6c0b3b8052dcb285c",
+      "bytes": 72672,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-treasure-chest/v002",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    },
+    "lid.glb": {
+      "sha256": "32d11227e4f43a31cbbe86dfc95e71a789e5c827733b3af3158eb512fcfc3898",
+      "bytes": 176904,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-treasure-chest/v002",
+        "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
+      }
+    }
+  }
+}

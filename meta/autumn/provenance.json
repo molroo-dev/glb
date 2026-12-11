@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "6a666d7b9203732ce0e63836bcc12a7cffdb9553014a5d10d2fa404739cc35b3",
+      "bytes": 3178,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "alpine-red-train.glb": {
+      "sha256": "e8059f6f24e443c53e76ded841f548c6a59787ef0a118c3995bc50a48926f96e",
+      "bytes": 1754120,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "autumn-maple-round-compact.glb": {
+      "sha256": "3df1fdeae5f84adf5a7c1d4b3a780dee93e5aa23d4cc6d4288d79069e3e72147",
+      "bytes": 3524076,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "autumn-maple-spreading.glb": {
+      "sha256": "2a59b6126b9533c37087ffa8a3c6e52bec5d844e2138e167b786e2f5db40c155",
+      "bytes": 3733624,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "autumn-maple-upright-vase.glb": {
+      "sha256": "60776f1e229435ee5e10263023f6e776d94f0667c1141e1a36da3bcf0cce0c4b",
+      "bytes": 4456996,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "broadleaf-lod0.glb": {
+      "sha256": "9920db54f6d1740dee0f6338a2ac79dd39f7cae41cbf209b12f955dea8fa41c7",
+      "bytes": 474340,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "broadleaf-lod1.glb": {
+      "sha256": "9a29108eb5197a8089e7b678c799b9059e13ffd668e26616e39d6c0c8581b51d",
+      "bytes": 288956,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "broadleaf-lod2.glb": {
+      "sha256": "d870b2b3adcb0425414ad55527fbbc4eba3a10a085b659662b1dbb2feba684a4",
+      "bytes": 179228,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "ginkgo-leaf.glb": {
+      "sha256": "c5963492686db0380a9aeb35be632b20bcaa542598d3c7ff5648f78ef8b5366b",
+      "bytes": 2928,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/fallen-leaf/v001",
+        "commit": "ae62b8ced412e045d1a4601dc238c0f910bedaff"
+      }
+    },
+    "golden-ginkgo-park-dome.glb": {
+      "sha256": "dd83ec14043e87c4e2db88c33a321902abe922e320d991c35065b1043f1f73a5",
+      "bytes": 5736624,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "golden-ginkgo-street-broad.glb": {
+      "sha256": "5a85c00be311cee1b245a8651e56c737a398d9006423547c5a17274d4bc8ea0f",
+      "bytes": 7574768,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "golden-ginkgo-upright-young.glb": {
+      "sha256": "3b7636fbe86fd8256639b1d86259126224ba131d76e468acff778df0cea1f039",
+      "bytes": 6494392,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "grass-tuft.glb": {
+      "sha256": "d688345e7978b9c51d615a5697885dba3ea8cbfa63beba2e21ec93e2b0efb91f",
+      "bytes": 12856,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "maple-leaf.glb": {
+      "sha256": "ca5d59aa1e589692a56747547a7f3483875b76aa0ecd0535ce201cedbea7e361",
+      "bytes": 4452,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/fallen-leaf/v001",
+        "commit": "ae62b8ced412e045d1a4601dc238c0f910bedaff"
+      }
+    },
+    "narrowleaf.glb": {
+      "sha256": "fada70013b5d71cd6244785820295f08bf210b6c1e7785e0902a6fbc20a5bda1",
+      "bytes": 470940,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "279ea4435f7b90f3edd1651c4fd8fa78f5dbc6d32560601810189fc31142a2e3",
+      "bytes": 1860,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "aleppo-pine-young.glb": {
+      "sha256": "ef9ecd1e1ee51569421947db7b29e57817c7a38e61636dcd6a97bf5ee1418e88",
+      "bytes": 399376,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "aleppo-pine.glb": {
+      "sha256": "b3b9dc0f3ac4023c6593f114471ee92c2dc233c5e98fbc1a47995a306d7d1c5e",
+      "bytes": 594440,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "door.glb": {
+      "sha256": "366eb63185ee657e9020d5405292284d9159f0fbb98d40bd4ceed53c2fa658e2",
+      "bytes": 11728,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "fountain.glb": {
+      "sha256": "5adfedf50d8a108dc62008225f91dccf32fa97cc32d4f0c72a965ac0b3fd28fe",
+      "bytes": 11852,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "kasbah.glb": {
+      "sha256": "c18a7aa0bd67d046d99eeec47f58f8294dc6368e8ec5fbb3cdc91bcd82604116",
+      "bytes": 149872,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "mosque.glb": {
+      "sha256": "d0a166c6d31a6b3fe44859469d6bfe8a9f1d4a553b716d64ab7aa998ee86484e",
+      "bytes": 215440,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "pot-geranium.glb": {
+      "sha256": "2be18908c04ff7d0def7311e6acb497bcdabdd29fcd37ca9063c748d88642665",
+      "bytes": 17020,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "pot-trailing.glb": {
+      "sha256": "74f63fcabf9385cda2c1913e63974c890924a86df1ef894fc04cca210ff4b86d",
+      "bytes": 10476,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "shade-tree.glb": {
+      "sha256": "150e3b3d19c22f423a7dc712925a698d492885842497f01c47d99e90d3b8fac0",
+      "bytes": 363336,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "spanish-mosque.glb": {
+      "sha256": "940d88567346741b521e2baeabe59a0793c5cf9ab854459d61e40593e21ba2d0",
+      "bytes": 11884,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "window.glb": {
+      "sha256": "564aac5ad0d3c85321afb2c11782443074db3617fdf02d12900806ed83ce8494",
+      "bytes": 14308,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

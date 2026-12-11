@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "b17985adb0c0aa386727e5938b9b9051609ddd5418cd8af19a64d50956ca2711",
+      "bytes": 3431,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "balcony.glb": {
+      "sha256": "6ff743e4567861b13ac84e549a82315b7c8a6b1c8cb2999636890c09e2e35f89",
+      "bytes": 92600,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bell-tower.glb": {
+      "sha256": "10f1aba2c69e687624133b69531a870ab5dd817f5163d9366b5a5b4505c3e5ca",
+      "bytes": 81396,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bell.glb": {
+      "sha256": "4cc3edf079248ae79d65235a5ea06f286ef45d975ad38033d8f7478b3079ba34",
+      "bytes": 15556,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bench.glb": {
+      "sha256": "399e567b149f704914573c7473fc43ddda76f9f3ba18788e25988ea956cf9b34",
+      "bytes": 10260,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "boat-cruise.glb": {
+      "sha256": "f92931ea20858b28c51e92731fb599b854c3fef1cce914f11dbcd7e8148b0a31",
+      "bytes": 43884,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "boat-fishing.glb": {
+      "sha256": "6a7d030a906340bfcf06328c8e4d923021fe4841f6447a6de69640fc9025dd19",
+      "bytes": 49340,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bougainvillea-far.glb": {
+      "sha256": "13f781e3fe773a9443105bd3e3fe04598e2bd68f1bb689d120e8d348c2712040",
+      "bytes": 195312,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bougainvillea.glb": {
+      "sha256": "c6c0cba2f1eef0defc60838080e57976e2c3367dacd744693e80e3bcf20096c6",
+      "bytes": 670700,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "castle.glb": {
+      "sha256": "662dca95521536835846e23ac42982ccf3083a6379ebe80c7252fe1b9a1d0346",
+      "bytes": 131172,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "cave-house.glb": {
+      "sha256": "9d9531cfa7dcd574bb76c9968cdfa9a55ab3ab14595017265ab46c8ba840eae8",
+      "bytes": 323724,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "cave-low.glb": {
+      "sha256": "52bfca5c87a0640f435d637031303ffa9fc52e81549a3c686579aa801c3b586b",
+      "bytes": 64996,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "chair-teal.glb": {
+      "sha256": "aaf5270a69b3834d3e2852e6de3338189578c648dcb3db82c8578167d3eadf8f",
+      "bytes": 31236,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "chair-white.glb": {
+      "sha256": "5f1edacf01abe161e2efa49523db177986271bf0ef5d22d1d6bf8ac603eb0b24",
+      "bytes": 31232,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "chapel.glb": {
+      "sha256": "cf70f9bc926db57a5616f8f44a92728446e87500a2732f0f56fa87e977fad600",
+      "bytes": 69440,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "church.glb": {
+      "sha256": "585bb361c1c9dbd395f7e23cefea10aac831bd761517eb9649836a1300d496c0",
+      "bytes": 331144,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "cube-ochre.glb": {
+      "sha256": "31f733028388244de776ad164c003c8cc4c500a36ad0c61967f97e308ae432fe",
+      "bytes": 63060,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "cube-pink.glb": {
+      "sha256": "8ca00dd76bd70b1b920a870d0f0dd8fec70c0e8d08a6ea21dbbe158bba984ada",
+      "bytes": 62908,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "cube.glb": {
+      "sha256": "094485f99e2c59178b2051d0eb925a6f0c157419ed1adaa9f7b9e21b0de21bb8",
+      "bytes": 62888,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "easel.glb": {
+      "sha256": "3f6ec0c5fa94d19e9020e9a5741cfcc522e63ac33b74bdf2c983e4e43c08b95c",
+      "bytes": 24680,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "gate.glb": {
+      "sha256": "eed54033db36548465024dca4360fee0d05bf5fab2fa80ba785f9185e29c0b46",
+      "bytes": 44324,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "lamp.glb": {
+      "sha256": "d43d6caab100a18617619234a0d8073830bccb6c5d1b20a90a40c786c8669eda",
+      "bytes": 10032,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "low-wall.glb": {
+      "sha256": "5e36cf5fa22b48ffbad6ff4477ad5aa6b90dc66e6e2431f71a98c9fbb1579cde",
+      "bytes": 5284,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "olive.glb": {
+      "sha256": "4ae601d37a5329d5202924ca5079bee5608af05436656a24f925fa9ed697c79a",
+      "bytes": 264988,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "parasol.glb": {
+      "sha256": "4f534d11cd3f6ae2e7b0b023cd5ae283eba13628bcb5166924cdf597b7c092cb",
+      "bytes": 16216,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "pergola.glb": {
+      "sha256": "b7b45a5cd53567ffa7bc6d0c7f9287dbdd1460f60ed946b3820f9e4439e1a7e2",
+      "bytes": 45752,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "piling.glb": {
+      "sha256": "9a89e53d8be37a46090cce5cdb4d490c3a89780bbe99fea262f5551c7686dc14",
+      "bytes": 16728,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "pots.glb": {
+      "sha256": "71364a96f0570216f091f0a7ef3847ba49aa108cb8c8c25b6f77ff29e80a82f9",
+      "bytes": 75192,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "prickly-pear.glb": {
+      "sha256": "2a285efd66e0dffb6e2f900a3e29fe2b5499ff33f5d3243664a8bdb80c6c22ca",
+      "bytes": 133968,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "sails.glb": {
+      "sha256": "3ca173e98d65c18bb1ecf7154fa3947ea5a98ec7993a9aa08516ef0c2168d3bc",
+      "bytes": 46128,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "sea-blue.glb": {
+      "sha256": "9584f2948d9b84b4d87da04cbe6a13542af19003b53f3d568302970576099bb5",
+      "bytes": 46860,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "sea-red.glb": {
+      "sha256": "db28d3ea71aba520e3506b95bfab022a65a47aa9a885268e2c99a347a35f6f5e",
+      "bytes": 46860,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "shrub.glb": {
+      "sha256": "260ec6fad4fc1c3f0baf98f5b99d8835fbd9f68c973eb8024f2e94f9b283c67a",
+      "bytes": 50852,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "stone-wall.glb": {
+      "sha256": "81b597e3090c9383de377dd7af2c7735781073816d3b54ea786a437181ca2c90",
+      "bytes": 155468,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "sunbed.glb": {
+      "sha256": "71c256c7aad5532a52b8d96c938f8587f5a156106e3f1f62813a3105236d9109",
+      "bytes": 25132,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "table.glb": {
+      "sha256": "e796f68f05abd57f9fbf3b6338e850e8405b0e2a61f77ac725d0d6c382723de1",
+      "bytes": 22228,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "tall.glb": {
+      "sha256": "69198efa30a636d1fe4f9b0e58de0ae60adfcd244121fb7b3b226ac70fb8535b",
+      "bytes": 94576,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "tree-vine.glb": {
+      "sha256": "f96f1067bbff488735e2be6d680be0a886cbd9acf27f51178f65f1212c7e9347",
+      "bytes": 688036,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "wildflowers.glb": {
+      "sha256": "6312ecf3612054b5537bc7102d8c29126755e271ffe1b191bd19b0dc0e4f399f",
+      "bytes": 59672,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "windmill.glb": {
+      "sha256": "a0e6352a2533974e73b3837129d1b2f7de705f55bc508cc69cbff5535776efde",
+      "bytes": 59428,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}

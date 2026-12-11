@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "d1cf0cec6c31fd483e397f25a2196d6986e12b492457d1e476c6c757769fff6c",
+      "bytes": 613,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "pyramid.glb": {
+      "sha256": "1ef14a281adfc62beb93431f2e7730ef035181f3ccaf13c827d8e217ed2de983",
+      "bytes": 2040248,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/pyramid-of-menkaure-giza-pyramid-complex-egypt-b03835b1723c4395a50d0a8c54861c6b",
+        "author": "PolarNick239",
+        "record": "./README.md"
+      }
+    },
+    "sphinx.glb": {
+      "sha256": "36f49e4f671844f64ade19c5972f95302f29809eea2c06afd5ef32c658de2b02",
+      "bytes": 471460,
+      "license": "CC-BY-4.0",
+      "source": {
+        "kind": "reuse",
+        "url": "https://sketchfab.com/3d-models/the-great-sphinx-of-giza-egypt-f169dbe7974648babe327179091e0ee3",
+        "author": "Chenzoss",
+        "record": "./README.md"
+      }
+    }
+  }
+}

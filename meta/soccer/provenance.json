@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "37ce03d80eb5131b22e8466a0d71f325faa42035c10992788af4673e4c118cb5",
+      "bytes": 570,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "soccer-ball.glb": {
+      "sha256": "de82d583f69ebcf4f995539b30c7ef50d34feff2da6d2deeb7067d1463c72ac3",
+      "bytes": 368224,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/soccer-ball/v001",
+        "commit": "ae62b8ced412e045d1a4601dc238c0f910bedaff"
+      }
+    },
+    "soccer-goal.glb": {
+      "sha256": "6f47868036caca7dc77c5e96b4a8d2b2243b427116def3babad39f52f292706a",
+      "bytes": 120392,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/soccer-goal/v001",
+        "commit": "5191a214474744965383570309dce5adf8b5427d"
+      }
+    },
+    "stadium-lamp.glb": {
+      "sha256": "2e47355cd0054dbd6a2071006cfb0745c4d119957cd87d3ff1cb316eedfaa131",
+      "bytes": 151252,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/stadium-lamp/v001",
+        "commit": "ae62b8ced412e045d1a4601dc238c0f910bedaff"
+      }
+    },
+    "stadium-planter.glb": {
+      "sha256": "3e9284ad69e555816db8bc963cebbd52758e966e38daddf414c2a72928e173aa",
+      "bytes": 1230340,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/stadium-planter/v001",
+        "commit": "ae62b8ced412e045d1a4601dc238c0f910bedaff"
+      }
+    }
+  }
+}

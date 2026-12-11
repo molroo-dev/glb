@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "c883bd9e9b5a8318bda4d70d58e7e00afdc24a00a3610e51890c51172d2719ec",
+      "bytes": 1537,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "balloon.glb": {
+      "sha256": "7c451c653c7f8d5a1726b7fac506ce2ba38a17efbd0c62da2757a28c152ffa38",
+      "bytes": 1322172,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "chimney-cap.glb": {
+      "sha256": "fd08ce8e8f26bfab6389147e7d9e68f0469e23daae59d52cd3064bdcd4c42cc3",
+      "bytes": 642072,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "chimney-house.glb": {
+      "sha256": "1694a6430d6a0b256e4118e6efe7ba0d09a4c8228cac757af6cfa82482aadb91",
+      "bytes": 1302260,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "chimney-spire.glb": {
+      "sha256": "17ee96e39177a1aa39ea4411cb4c420ebde86f6518cfc52744be7a606f5d154c",
+      "bytes": 544448,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "chimney-twin.glb": {
+      "sha256": "63e565cbb827f753a1d453e6e400cd3f484bc3b07b0dfe662513a35473ada81a",
+      "bytes": 772372,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}
