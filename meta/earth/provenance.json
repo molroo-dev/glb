@@ -689,6 +689,16 @@
         "record": "assets/models/vegetation/earth-flora/v001",
         "commit": "cd1e8ee2ecb7cc07f1d71fd0740834f9c1601ed7"
       }
+    },
+    "flora-v001.md": {
+      "sha256": "571fc4a9ef469f05e8ece7fc175bc522505ffdaa10dabb3976f93294649dc45d",
+      "bytes": 475,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v001",
+        "commit": "cd1e8ee2ecb7cc07f1d71fd0740834f9c1601ed7"
+      }
     }
   }
 }
