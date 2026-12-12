@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "92352a0d2cabcc3456d001173b3736fdbb7ed984325815efbfd728cdd574cd4d",
-      "bytes": 2127,
+      "sha256": "c9f4c5ae8d3ad31a0ac681a90dea510324f2615a095356c6906e3a6f77347639",
+      "bytes": 2227,
       "license": "own",
       "source": {
         "kind": "handmade",
@@ -56,8 +56,8 @@
       }
     },
     "gate.glb": {
-      "sha256": "5542b9ee6fc89dfd1d42b0570b9e75228fca2ad331f258cacd9143c3904c90a4",
-      "bytes": 500856,
+      "sha256": "2e9b0457f44c230f1b4383b0977737439bf9f5db4248d243077947f33302736d",
+      "bytes": 584268,
       "license": "own",
       "source": {
         "kind": "handmade",
@@ -74,8 +74,8 @@
       }
     },
     "mosque.glb": {
-      "sha256": "ae7732ee1786397f2c7999912290474238c8d635162bc4a107a1dc81ae0b151e",
-      "bytes": 183384,
+      "sha256": "cb28afe119bf6e35d42fbdb20b94f367ac6e3adb956d7b4a1d140b2658c4578b",
+      "bytes": 221632,
       "license": "own",
       "source": {
         "kind": "handmade",
@@ -110,8 +110,8 @@
       }
     },
     "taj-mahal.glb": {
-      "sha256": "62f484421167a3b787fd11b8c470771f63ebc83353f88e444243c1c9df8a873b",
-      "bytes": 577344,
+      "sha256": "1f492bb36668aba9b019c0c99f948cfcc7e95c3840ba842656ba752f1c0c538e",
+      "bytes": 802320,
       "license": "own",
       "source": {
         "kind": "handmade",

@@ -5,9 +5,9 @@ packed with gltfpack 1.3.0 (`-cc -vp 16 -vn 10 -kn -km -ke -af 0 -ac`; needs the
 
 | file | source | what | triangles |
 |---|---|---|---|
-| `taj-mahal.glb` | buildings/taj-mahal/v002 | mausoleum on its 95 m plinth with the front stair, dome, chhatris, 4 minarets; inside, the octagonal hall, passage, cenotaphs, lattice screen and lamp (`Taj_Interior`) | 83,583 |
-| `mosque.glb` | buildings/taj-mahal/v001 | red sandstone mosque, three white domes (also the jawab, turned round) | 27,320 |
-| `gate.glb` | buildings/taj-mahal/v001 | the great gate with its rows of small chhatris | 77,038 |
+| `taj-mahal.glb` | buildings/taj-mahal/v003 | mausoleum on its 95 m plinth with the front stair, dome, chhatris, 4 minarets; inside, the octagonal hall, passage, cenotaphs, lattice screen and lamp (`Taj_Interior`) | 112,607 |
+| `mosque.glb` | buildings/taj-mahal/v003 | red sandstone mosque, three white domes (also the jawab, turned round) | 32,008 |
+| `gate.glb` | buildings/taj-mahal/v003 | the great gate with its rows of small chhatris | 87,150 |
 | `peacock.glb` | animals/agra-fauna/v001 | nodes `Peacock_Body`, `Peacock_TrainClosed`, `Peacock_TrainFan` (pivots at the rump) | 19,332 |
 | `monkey.glb` | animals/agra-fauna/v001 | a sitting rhesus macaque; `Monkey_Head` pivots at the neck | 9,938 |
 | `pigeon.glb` | animals/agra-fauna/v001 | `Pigeon_Body`, `Pigeon_WingL/R` (pivots at the shoulders) | 6,334 |
@@ -18,5 +18,7 @@ packed with gltfpack 1.3.0 (`-cc -vp 16 -vn 10 -kn -km -ke -af 0 -ac`; needs the
 | `bench.glb` | buildings/taj-garden/v001 | the Diana bench, seat at 0.45 m | 400 |
 | `spout.glb` | buildings/taj-garden/v001 | brass lotus-bud fountain spout, origin at the water | 288 |
 | `cypress.glb` | vegetation/agra-cypress/v001 | Italian cypress, 8.6 m, foliage sprays (vertex colour) | 11,118 |
+
+The three v003 facades use raised arch surrounds, eight-point floral inlays and recessed screens.
 
 Plinth top at y 6.0; the scene's collision mirrors these sizes (`src/app/india-ground.ts`).
