@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "jeep.glb": {
+      "sha256": "45decabd8d65882bad87ab982f03e6c78412b78f0eb8e00b7afd7567a59499c2",
+      "bytes": 1510836,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/earth-motors/v001/README.md",
+        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
+      }
+    },
+    "scooter.glb": {
+      "sha256": "5385e0f1e03e746eed49c8ce5591008462f94d4b085d2a5a743a4f33b1fe033d",
+      "bytes": 654260,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/earth-motors/v001/README.md",
+        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
+      }
+    }
+  }
+}
