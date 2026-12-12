@@ -589,6 +589,96 @@
         "record": "assets/models/vehicles/meta-ships/v003",
         "commit": "5ae8084c13b58df7d12d8d0b815da6222a38d180"
       }
+    },
+    "v004/README.md": {
+      "sha256": "0beed74ba3221c579d07175c74d23142e274e7aa9a0a7ba5f69df0b511da666a",
+      "bytes": 432,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    },
+    "v004/boat.glb": {
+      "sha256": "c7cbcf2ea9a638d453930f24e4c661fe7e17d966244bb40b16248e7fdd910550",
+      "bytes": 1155352,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    },
+    "v004/pirate-caravel.glb": {
+      "sha256": "3f08b9748b0d4f504ebba11074fb6dfd573d0a5a587c5bbdb3c404332ab1ee14",
+      "bytes": 927800,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    },
+    "v004/pirate-galleon.glb": {
+      "sha256": "4f15e9df11ea15b12d73b0bea00ac6722a5bf4ce7214062f8de6c1d931053cc4",
+      "bytes": 1229256,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    },
+    "v004/pirate-galley.glb": {
+      "sha256": "5699c312e5b8ab3088bf8143c7b5c4651788f537a8cd7939bf7ccd60b443d513",
+      "bytes": 1102676,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    },
+    "v004/ship-fishing.glb": {
+      "sha256": "d50ba38ae7ff590d5a1f20300a190460796381e7c47c6fe1e84bd1506b0e462a",
+      "bytes": 752828,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    },
+    "v004/ship-liner.glb": {
+      "sha256": "cb9efa39cd3006cea4cdc9eb7d5f270338daaf3d4469966e5b4f5b25e23f8283",
+      "bytes": 1971204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    },
+    "v004/ship-sailboat.glb": {
+      "sha256": "68421b831acb17b5b4dbbdaa2f8ee7ca8d8bcb64f004655c251057e5ce777597",
+      "bytes": 1344120,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
+    },
+    "v004/ship-submarine.glb": {
+      "sha256": "2b51a3dfab83c393979b6d9864b30b3e64fbbb4b47158b4e29b7705f8a9c6a6c",
+      "bytes": 418068,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-ships/v004",
+        "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
+      }
     }
   }
 }
