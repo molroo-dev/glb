@@ -719,6 +719,26 @@
         "record": "assets/models/vegetation/earth-flora/v002",
         "commit": "871cb77f520ec136141c90fe3d3a3a09a07d752f"
       }
+    },
+    "flora-v003.glb": {
+      "sha256": "a0ee721be0735370edd0f8741d32f90e2120cf073002a02f2fd59d451295867f",
+      "bytes": 758876,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v003",
+        "commit": "acfc83144c8d04bd4ad336b19e39edf6ed577f8b"
+      }
+    },
+    "flora-v003.md": {
+      "sha256": "f6d81e2b6a6952fd38d4eb62467c639f91bfa1eb6a5445a26f867a55cc681ce6",
+      "bytes": 354,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v003",
+        "commit": "acfc83144c8d04bd4ad336b19e39edf6ed577f8b"
+      }
     }
   }
 }
