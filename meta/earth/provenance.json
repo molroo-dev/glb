@@ -679,6 +679,16 @@
         "record": "assets/models/vehicles/meta-ships/v004",
         "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
       }
+    },
+    "flora-v001.glb": {
+      "sha256": "495ebcdd33142e284ebc24931471a74aff1a193713caf615e58e96ba3925da1d",
+      "bytes": 562492,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v001",
+        "commit": "cd1e8ee2ecb7cc07f1d71fd0740834f9c1601ed7"
+      }
     }
   }
 }
