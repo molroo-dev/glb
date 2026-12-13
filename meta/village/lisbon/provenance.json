@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "azulejo.glb": {
+      "sha256": "e6df01634feff1d4b05ccfaa193edd717dcdbc542826dca6816eed639ffefb28",
+      "bytes": 1369208,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/lisbon-village/v001/README.md",
+        "commit": "4573cf9e781427231af4fd3ba5365a4b8c677636"
+      }
+    },
+    "tram.glb": {
+      "sha256": "187750e325e1fb3e951dfdc3605fef581c27327e374cbce20061f2dbe2758f79",
+      "bytes": 235776,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/lisbon-village/v001/README.md",
+        "commit": "4573cf9e781427231af4fd3ba5365a4b8c677636"
+      }
+    }
+  }
+}

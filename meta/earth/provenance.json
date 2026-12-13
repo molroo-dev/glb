@@ -310,6 +310,16 @@
         "record": "./README.md"
       }
     },
+    "flags/portugal.webp": {
+      "sha256": "cb16a4d150feecd84e11f158c56770c0485d5b64a5cc8032cfd5b5d0407ddac8",
+      "bytes": 10124,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/lisbon-village/v001/README.md",
+        "commit": "4573cf9e781427231af4fd3ba5365a4b8c677636"
+      }
+    },
     "flags/space.webp": {
       "sha256": "f9c5c13eab1ea82cdaa9ddd01ad70c56af37f11d84d6e47d0983ff5592efebc5",
       "bytes": 13474,
