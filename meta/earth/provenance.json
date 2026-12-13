@@ -320,6 +320,16 @@
         "record": "./README.md"
       }
     },
+    "flags/norway.webp": {
+      "sha256": "e54cf324d9eb032fd664b16682e70ba27deb8ef4cb2762bd6c6f323ca1c36e0e",
+      "bytes": 150,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/fjord-village/v001/README.md",
+        "commit": "35a68f1843eaa66326b59e198fbbbacdf8acfce2"
+      }
+    },
     "flags/peru.webp": {
       "sha256": "3b5b7bcb6326a8deae1c8f1b92f712669f4e8a3e1662ef60ff7dafb9fe9e5f38",
       "bytes": 1028,

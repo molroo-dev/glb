@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "brygge.glb": {
+      "sha256": "15cb3d554bb91ef467d93b96e4cc312533fa6b548f68635afd379ead8197a3fa",
+      "bytes": 818980,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/fjord-village/v001/README.md",
+        "commit": "35a68f1843eaa66326b59e198fbbbacdf8acfce2"
+      }
+    },
+    "cliff.glb": {
+      "sha256": "ec35ad8257d61ca225250b3735cefda6c03c1c55fa405f1e7d587581efe3c950",
+      "bytes": 337728,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/fjord-village/v001/README.md",
+        "commit": "35a68f1843eaa66326b59e198fbbbacdf8acfce2"
+      }
+    },
+    "longship.glb": {
+      "sha256": "282cd6361b70c1098c3609e29e659df97d89bd39df548e0254ee84ee262d284c",
+      "bytes": 449556,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/fjord-village/v001/README.md",
+        "commit": "35a68f1843eaa66326b59e198fbbbacdf8acfce2"
+      }
+    },
+    "rorbu.glb": {
+      "sha256": "034a93bf1bc8ef22f399f3c79be77f174a90a3541837ecc8053335aa2b80bd41",
+      "bytes": 670512,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/fjord-village/v001/README.md",
+        "commit": "35a68f1843eaa66326b59e198fbbbacdf8acfce2"
+      }
+    }
+  }
+}
