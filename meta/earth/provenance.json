@@ -399,6 +399,19 @@
         "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Flag_of_Saudi_Arabia.svg"
       }
     },
+    "flags/southafrica.webp": {
+      "sha256": "a7782c4b633b3b7ea44340a056100f415ace4bdbf73faa6e50c92c29bb586f46",
+      "bytes": 2116,
+      "license": "Public-Domain",
+      "source": {
+        "kind": "reuse",
+        "record": "assets/models/buildings/savanna-village/v001/flag.md",
+        "commit": "a404636c147c2f8da75b2201bfd0f137231b5289",
+        "url": "https://commons.wikimedia.org/wiki/File:Flag_of_South_Africa.svg",
+        "author": "Frederick Brownell / Wikimedia Commons contributors",
+        "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Flag_of_South_Africa.svg"
+      }
+    },
     "flags/space.webp": {
       "sha256": "f9c5c13eab1ea82cdaa9ddd01ad70c56af37f11d84d6e47d0983ff5592efebc5",
       "bytes": 13474,

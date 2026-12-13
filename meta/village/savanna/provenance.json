@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "files": {
+    "animal.glb": {
+      "sha256": "6d6ca82c38f2f912d82b31b54c562bb5bcdadc3c43bb9b311f17a5cf91cc8213",
+      "bytes": 159368,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/savanna-village/v001/README.md",
+        "commit": "a404636c147c2f8da75b2201bfd0f137231b5289"
+      }
+    },
+    "grass.glb": {
+      "sha256": "dbecb1393fd555845409528616bcdf7df47c1ea57f2d8f746444429a6500faf2",
+      "bytes": 143712,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/savanna-village/v001/README.md",
+        "commit": "a404636c147c2f8da75b2201bfd0f137231b5289"
+      }
+    },
+    "house.glb": {
+      "sha256": "b4bbc6760d343bf9a4c5135ec486d5f79cbb2798254735f2bb082254c5941014",
+      "bytes": 1244036,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/savanna-village/v001/README.md",
+        "commit": "a404636c147c2f8da75b2201bfd0f137231b5289"
+      }
+    },
+    "mountain.glb": {
+      "sha256": "193257b45152319c8dbcf5451e2e8184c9209b35b7e91b23dcb07a6c650a881f",
+      "bytes": 1164548,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/savanna-village/v001/README.md",
+        "commit": "a404636c147c2f8da75b2201bfd0f137231b5289"
+      }
+    },
+    "store.glb": {
+      "sha256": "106117b05358400ac706bdc89bc0f92b2b7c7f2d07e61d0079dfbe5f6248ccb2",
+      "bytes": 1288152,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/savanna-village/v001/README.md",
+        "commit": "a404636c147c2f8da75b2201bfd0f137231b5289"
+      }
+    },
+    "tree.glb": {
+      "sha256": "6b1adf689367f2f719d69218745b52c1bef0eeadbd9c89f81bfcb331adfb9049",
+      "bytes": 569392,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/savanna-village/v001/README.md",
+        "commit": "a404636c147c2f8da75b2201bfd0f137231b5289"
+      }
+    }
+  }
+}
