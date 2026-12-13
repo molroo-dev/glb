@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "files": {
+    "cactus.glb": {
+      "sha256": "9253c18925cab45ea57af889c351ecf161f7062f2654018996274964693c528f",
+      "bytes": 682700,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/zocalo-village/v001/README.md",
+        "commit": "560147b5efc67c5ee147d4c1847ebaf8f3affb12"
+      }
+    },
+    "house.glb": {
+      "sha256": "5500f9f82b5ec460f058428557df91a014da76d4fa741447b00d8db64274e997",
+      "bytes": 1134644,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/zocalo-village/v001/README.md",
+        "commit": "560147b5efc67c5ee147d4c1847ebaf8f3affb12"
+      }
+    },
+    "kiosk.glb": {
+      "sha256": "99a6e010f03d7c95fd35b816841a3799b4a50bd0c52b1fea2431bbcf4067ba17",
+      "bytes": 1046336,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/zocalo-village/v001/README.md",
+        "commit": "560147b5efc67c5ee147d4c1847ebaf8f3affb12"
+      }
+    },
+    "stall.glb": {
+      "sha256": "57efd58d605c5c1f4787822a8d3aa73ac1a61deac946111a8bb1b414dba0f4c0",
+      "bytes": 793556,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/zocalo-village/v001/README.md",
+        "commit": "560147b5efc67c5ee147d4c1847ebaf8f3affb12"
+      }
+    },
+    "store.glb": {
+      "sha256": "2565f246accd018f95f389b38a5c2b3f1fd3a288141f2722f746aedf472a1d1f",
+      "bytes": 1251044,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/zocalo-village/v001/README.md",
+        "commit": "560147b5efc67c5ee147d4c1847ebaf8f3affb12"
+      }
+    }
+  }
+}

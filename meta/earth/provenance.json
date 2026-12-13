@@ -267,6 +267,19 @@
         "record": "./README.md"
       }
     },
+    "flags/mexico.webp": {
+      "sha256": "50d853342f892c1e4c76655fe60bcb74ea78ec530ddec803f1a1d09d780d6257",
+      "bytes": 46996,
+      "license": "Public-Domain",
+      "source": {
+        "kind": "reuse",
+        "record": "assets/models/buildings/zocalo-village/v001/flag.md",
+        "commit": "560147b5efc67c5ee147d4c1847ebaf8f3affb12",
+        "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Mexico.svg",
+        "author": "Omar Alejandro Covarrubias Neri",
+        "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Flag_of_Mexico.svg"
+      }
+    },
     "flags/morocco.webp": {
       "sha256": "34928212371aa9da885ecc2d30ea02d74f7aa80558fe86daaa27a381323cd29d",
       "bytes": 4730,
