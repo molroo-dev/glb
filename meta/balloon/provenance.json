@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "c883bd9e9b5a8318bda4d70d58e7e00afdc24a00a3610e51890c51172d2719ec",
-      "bytes": 1537,
+      "sha256": "7d64a434757ecf01abe8f1aaaecc51332ea541c0be1f4e3cb6d368804904f73a",
+      "bytes": 1768,
       "license": "own",
       "source": {
         "kind": "handmade",
@@ -38,8 +38,8 @@
       }
     },
     "chimney-spire.glb": {
-      "sha256": "17ee96e39177a1aa39ea4411cb4c420ebde86f6518cfc52744be7a606f5d154c",
-      "bytes": 544448,
+      "sha256": "c0e2ad071c1bc5659ab3e63d3e4e11eb48db34e4abba523c1369e1a2a7cbc18e",
+      "bytes": 150684,
       "license": "own",
       "source": {
         "kind": "handmade",
