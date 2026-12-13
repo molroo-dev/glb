@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "files": {
+    "cow.glb": {
+      "sha256": "bb59574bb8edade246b52dcb72b308075a42b6470460fb520f34a94decba96ad",
+      "bytes": 148964,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/pampas-village/v001/README.md",
+        "commit": "66654f3151af6e3457f1a349c6635e26e9e1055b"
+      }
+    },
+    "grass.glb": {
+      "sha256": "969576cb6be5fc425f618d30907e65729997d0fb52b4aeffa86fe2851f1686a9",
+      "bytes": 180628,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/pampas-village/v001/README.md",
+        "commit": "66654f3151af6e3457f1a349c6635e26e9e1055b"
+      }
+    },
+    "house.glb": {
+      "sha256": "0bae969c297751c8e7b4f4114cb09a6b7c73d21e564d4813e8262ddc08f51f93",
+      "bytes": 1134356,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/pampas-village/v001/README.md",
+        "commit": "66654f3151af6e3457f1a349c6635e26e9e1055b"
+      }
+    },
+    "ranch.glb": {
+      "sha256": "8d1c9a906fc1819f9cb1a74f18791575e7c423b47f5fa1e5b87c00ddb46f7b23",
+      "bytes": 930632,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/pampas-village/v001/README.md",
+        "commit": "66654f3151af6e3457f1a349c6635e26e9e1055b"
+      }
+    },
+    "store.glb": {
+      "sha256": "28b14ecb0464b03569fb6453d62e7e00b04ba05527fd65b5899939326ed18bc0",
+      "bytes": 1165052,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/pampas-village/v001/README.md",
+        "commit": "66654f3151af6e3457f1a349c6635e26e9e1055b"
+      }
+    },
+    "tango.glb": {
+      "sha256": "ff57bf0dc32613120d5dd6b7d603c2d9787128f5ffd136ab6481784bdea25365",
+      "bytes": 650948,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/pampas-village/v001/README.md",
+        "commit": "66654f3151af6e3457f1a349c6635e26e9e1055b"
+      }
+    }
+  }
+}

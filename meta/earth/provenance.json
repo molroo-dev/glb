@@ -39,6 +39,19 @@
         "record": "./README.md"
       }
     },
+    "flags/argentina.webp": {
+      "sha256": "0fdb11d45b38c5b29c26ff0cd496fb5790b6a1f28937de409e84a549a76fdd46",
+      "bytes": 15838,
+      "license": "Public-Domain",
+      "source": {
+        "kind": "reuse",
+        "record": "assets/models/buildings/pampas-village/v001/flag.md",
+        "commit": "66654f3151af6e3457f1a349c6635e26e9e1055b",
+        "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg",
+        "author": "Manuel Belgrano",
+        "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Flag_of_Argentina.svg"
+      }
+    },
     "flags/australia.webp": {
       "sha256": "7f4877843051fe771794b9c89006830fa35858bd9f6640ad709a71a326832433",
       "bytes": 14908,
