@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "files": {
+    "rumah.glb": {
+      "sha256": "cc3183894da2242451e737f7de0db9df50163dab1bf25c26a2af7bc477400eca",
+      "bytes": 546120,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/sulawesi-village/v001/README.md",
+        "commit": "61ac50e31d760da24d78bc85d7583f0545dfdf55"
+      }
+    }
+  }
+}

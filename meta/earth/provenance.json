@@ -114,6 +114,16 @@
         "record": "./README.md"
       }
     },
+    "flags/france.webp": {
+      "sha256": "26a1820e526f7c7bf22d715cf62196ffac50907d8e3a4d8ead499c0fc13c4771",
+      "bytes": 106,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/loire-village/v001/README.md",
+        "commit": "4b44c75188a96c588387639acfa8636df2c4e4b6"
+      }
+    },
     "flags/greece.webp": {
       "sha256": "e7d09d24319c627e4f707352535a7dcaae7501b5727bc763dd7cd46d6febff9a",
       "bytes": 2356,
@@ -141,6 +151,16 @@
       "source": {
         "kind": "handmade",
         "record": "./README.md"
+      }
+    },
+    "flags/indonesia.webp": {
+      "sha256": "0223d3d8da3aba45ad99cc29c44d9085813fe44a091568d12c46cf0167b3517a",
+      "bytes": 66,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/sulawesi-village/v001/README.md",
+        "commit": "61ac50e31d760da24d78bc85d7583f0545dfdf55"
       }
     },
     "flags/italy.webp": {
@@ -364,6 +384,125 @@
         "url": "https://github.com/hampusborgos/country-flags",
         "author": "country-flags contributors",
         "record": "./README.md"
+      }
+    },
+    "flora-v001.glb": {
+      "sha256": "495ebcdd33142e284ebc24931471a74aff1a193713caf615e58e96ba3925da1d",
+      "bytes": 562492,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v001",
+        "commit": "cd1e8ee2ecb7cc07f1d71fd0740834f9c1601ed7"
+      }
+    },
+    "flora-v001.md": {
+      "sha256": "cb8c932245ac1b109f5ddcdd9e5731ffc77fef27bce3b8c502b05551031bb91e",
+      "bytes": 472,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v001",
+        "commit": "cd1e8ee2ecb7cc07f1d71fd0740834f9c1601ed7"
+      }
+    },
+    "flora-v002.glb": {
+      "sha256": "8ef6adc5397b8cfb85e5622d1c03f8cd7035f721756ff41f6363d72af30a5f44",
+      "bytes": 724876,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v002",
+        "commit": "871cb77f520ec136141c90fe3d3a3a09a07d752f"
+      }
+    },
+    "flora-v002.md": {
+      "sha256": "df01b67bad837375a96388fcb6f81a55fc84aaa2f0b655e66d37695ec45cbe8c",
+      "bytes": 311,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v002",
+        "commit": "871cb77f520ec136141c90fe3d3a3a09a07d752f"
+      }
+    },
+    "flora-v003.glb": {
+      "sha256": "a0ee721be0735370edd0f8741d32f90e2120cf073002a02f2fd59d451295867f",
+      "bytes": 758876,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v003",
+        "commit": "acfc83144c8d04bd4ad336b19e39edf6ed577f8b"
+      }
+    },
+    "flora-v003.md": {
+      "sha256": "6dc86e543938553c443ca5a8053d546f487f8843cf35277593104abc9b632c93",
+      "bytes": 353,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v003",
+        "commit": "acfc83144c8d04bd4ad336b19e39edf6ed577f8b"
+      }
+    },
+    "flora-v004.glb": {
+      "sha256": "08eff1c6fa8ac8166d510d17a3e84bda5e2883e5c77e58d755e4a070317a27db",
+      "bytes": 775988,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v004",
+        "commit": "f4554a49e487ad1556bc8a04bd5c3057645c36c6"
+      }
+    },
+    "flora-v004.md": {
+      "sha256": "87e3483d00df580a5bc70085c5aea10591873298193479ae25af769c0b2de183",
+      "bytes": 417,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v004",
+        "commit": "f4554a49e487ad1556bc8a04bd5c3057645c36c6"
+      }
+    },
+    "flora-v005.glb": {
+      "sha256": "a7ab6623d1250dbb7891d8aeb98b0cc4926d07f645e098b318e7690585e2b2fb",
+      "bytes": 806164,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v005/README.md"
+      }
+    },
+    "motors/jeep.glb": {
+      "sha256": "45decabd8d65882bad87ab982f03e6c78412b78f0eb8e00b7afd7567a59499c2",
+      "bytes": 1510836,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/earth-motors/v001/README.md",
+        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
+      }
+    },
+    "motors/provenance.json": {
+      "sha256": "79aac63c33acb950cbbc08b0725f88ee2306c5d804e61783e2137134a91f1c97",
+      "bytes": 726,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/earth-motors/v001/README.md",
+        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
+      }
+    },
+    "motors/scooter.glb": {
+      "sha256": "5385e0f1e03e746eed49c8ce5591008462f94d4b085d2a5a743a4f33b1fe033d",
+      "bytes": 654260,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/earth-motors/v001/README.md",
+        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
       }
     },
     "pirate-caravel.glb": {
@@ -678,135 +817,6 @@
         "kind": "handmade",
         "record": "assets/models/vehicles/meta-ships/v004",
         "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
-      }
-    },
-    "flora-v001.glb": {
-      "sha256": "495ebcdd33142e284ebc24931471a74aff1a193713caf615e58e96ba3925da1d",
-      "bytes": 562492,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/vegetation/earth-flora/v001",
-        "commit": "cd1e8ee2ecb7cc07f1d71fd0740834f9c1601ed7"
-      }
-    },
-    "flora-v001.md": {
-      "sha256": "cb8c932245ac1b109f5ddcdd9e5731ffc77fef27bce3b8c502b05551031bb91e",
-      "bytes": 472,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/vegetation/earth-flora/v001",
-        "commit": "cd1e8ee2ecb7cc07f1d71fd0740834f9c1601ed7"
-      }
-    },
-    "flora-v002.glb": {
-      "sha256": "8ef6adc5397b8cfb85e5622d1c03f8cd7035f721756ff41f6363d72af30a5f44",
-      "bytes": 724876,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/vegetation/earth-flora/v002",
-        "commit": "871cb77f520ec136141c90fe3d3a3a09a07d752f"
-      }
-    },
-    "flora-v002.md": {
-      "sha256": "df01b67bad837375a96388fcb6f81a55fc84aaa2f0b655e66d37695ec45cbe8c",
-      "bytes": 311,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/vegetation/earth-flora/v002",
-        "commit": "871cb77f520ec136141c90fe3d3a3a09a07d752f"
-      }
-    },
-    "flora-v003.glb": {
-      "sha256": "a0ee721be0735370edd0f8741d32f90e2120cf073002a02f2fd59d451295867f",
-      "bytes": 758876,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/vegetation/earth-flora/v003",
-        "commit": "acfc83144c8d04bd4ad336b19e39edf6ed577f8b"
-      }
-    },
-    "flora-v003.md": {
-      "sha256": "6dc86e543938553c443ca5a8053d546f487f8843cf35277593104abc9b632c93",
-      "bytes": 353,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/vegetation/earth-flora/v003",
-        "commit": "acfc83144c8d04bd4ad336b19e39edf6ed577f8b"
-      }
-    },
-    "flora-v004.glb": {
-      "sha256": "08eff1c6fa8ac8166d510d17a3e84bda5e2883e5c77e58d755e4a070317a27db",
-      "bytes": 775988,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/vegetation/earth-flora/v004",
-        "commit": "f4554a49e487ad1556bc8a04bd5c3057645c36c6"
-      }
-    },
-    "flora-v004.md": {
-      "sha256": "87e3483d00df580a5bc70085c5aea10591873298193479ae25af769c0b2de183",
-      "bytes": 417,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/vegetation/earth-flora/v004",
-        "commit": "f4554a49e487ad1556bc8a04bd5c3057645c36c6"
-      }
-    },
-    "motors/scooter.glb": {
-      "sha256": "5385e0f1e03e746eed49c8ce5591008462f94d4b085d2a5a743a4f33b1fe033d",
-      "bytes": 654260,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/vehicles/earth-motors/v001/README.md",
-        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
-      }
-    },
-    "motors/jeep.glb": {
-      "sha256": "45decabd8d65882bad87ab982f03e6c78412b78f0eb8e00b7afd7567a59499c2",
-      "bytes": 1510836,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/vehicles/earth-motors/v001/README.md",
-        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
-      }
-    },
-    "flags/france.webp": {
-      "sha256": "26a1820e526f7c7bf22d715cf62196ffac50907d8e3a4d8ead499c0fc13c4771",
-      "bytes": 106,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/buildings/loire-village/v001/README.md",
-        "commit": "4b44c75188a96c588387639acfa8636df2c4e4b6"
-      }
-    },
-    "motors/provenance.json": {
-      "sha256": "79aac63c33acb950cbbc08b0725f88ee2306c5d804e61783e2137134a91f1c97",
-      "bytes": 726,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/vehicles/earth-motors/v001/README.md",
-        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
-      }
-    },
-    "flora-v005.glb": {
-      "sha256": "a7ab6623d1250dbb7891d8aeb98b0cc4926d07f645e098b318e7690585e2b2fb",
-      "bytes": 806164,
-      "license": "own",
-      "source": {
-        "kind": "handmade",
-        "record": "assets/models/vegetation/earth-flora/v005/README.md"
       }
     }
   }
