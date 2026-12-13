@@ -17,3 +17,12 @@ handmade-assets의 결정적 Blender 5.3 스크립트 출력이며 수동 수정
 - `station-deck.glb` ← `handmade-assets/assets/models/buildings/station-deck/v002/model.glb` (`build_deck.py`)
 
 3d-maker `inspect`는 세 파일 모두 `issues: []`(`station-deck`은 PNG 쌍둥이 `model-png.glb`로 검사, 경고는 의도한 UV 반복뿐). 정면·측면·후면·사선 렌더와 데크 실내 렌더는 handmade-assets `assets/png/...`에 있다.
+
+## 지구 궤도 함대
+
+meta의 /space 비행 장면에 추가한 독자 제작 모델이다. 원본은 handmade-assets의 assets/models/vehicles/orbit-fleet/v001/build.py이다. 단위는 미터이며 +Z가 기수다. 외부 텍스처가 없는 GLB로 배포한다.
+
+- carrier.glb 우주모함 9,336삼각형
+- escort.glb 호위함 1,340삼각형
+- nacelles.glb space/fighter.glb v005용 후방 장갑·항법등 1,024삼각형
+- wreck.glb 파손 위성 616삼각형
