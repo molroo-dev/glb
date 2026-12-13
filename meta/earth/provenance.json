@@ -339,6 +339,16 @@
         "commit": "51da503acd491d7468448f66e2cd90863f770de4"
       }
     },
+    "flags/switzerland.webp": {
+      "sha256": "541988b41efe61d7191ae469611e6f5fec299416c8b6510b0bf167a24f6997e7",
+      "bytes": 92,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/alpine-village/v001/README.md",
+        "commit": "ae7a5bd4e16bfe9b0d40454e97b62e8701a1ec16"
+      }
+    },
     "flags/thailand.webp": {
       "sha256": "a237abd9cab14c44d06027fb1a726196f287c2ef5a53870eaffaa331a63cc735",
       "bytes": 1302,

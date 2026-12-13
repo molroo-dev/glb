@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "files": {
+    "chalet.glb": {
+      "sha256": "d9597b5a4d8b681fca856918bfbe221a65d76245fdf8ff07135c843eef99ff2b",
+      "bytes": 1226052,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/alpine-village/v001/README.md",
+        "commit": "ae7a5bd4e16bfe9b0d40454e97b62e8701a1ec16"
+      }
+    },
+    "peaks.glb": {
+      "sha256": "09b0d2e856e9fcb3cace907ad197b8cc0d737e3e76e1837fb67897cc0e192c9c",
+      "bytes": 1464712,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/alpine-village/v001/README.md",
+        "commit": "ae7a5bd4e16bfe9b0d40454e97b62e8701a1ec16"
+      }
+    },
+    "railcar.glb": {
+      "sha256": "c104f02a67902c1e7edc59b0747b9f45edc15014fef0419cdae14a539f395c27",
+      "bytes": 698764,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/alpine-village/v001/README.md",
+        "commit": "ae7a5bd4e16bfe9b0d40454e97b62e8701a1ec16"
+      }
+    }
+  }
+}
