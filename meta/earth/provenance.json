@@ -319,6 +319,16 @@
         "record": "./README.md"
       }
     },
+    "flags/spain.webp": {
+      "sha256": "8d0b00fd3f8875edac7731d758698816928a357a8cd2bdf894284c174cb98222",
+      "bytes": 70,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/andalusia-village/v001/README.md",
+        "commit": "51da503acd491d7468448f66e2cd90863f770de4"
+      }
+    },
     "flags/thailand.webp": {
       "sha256": "a237abd9cab14c44d06027fb1a726196f287c2ef5a53870eaffaa331a63cc735",
       "bytes": 1302,

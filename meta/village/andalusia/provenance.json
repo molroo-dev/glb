@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "files": {
+    "arcade.glb": {
+      "sha256": "84e76c0a1c82ec5852b4aa8db3456bd9c1099e16d6fc26d3a895f1ddcd5e8c80",
+      "bytes": 204932,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/andalusia-village/v001/README.md",
+        "commit": "51da503acd491d7468448f66e2cd90863f770de4"
+      }
+    },
+    "casa.glb": {
+      "sha256": "85dd272df225887532568b771827c690f1b9f26be2fc15a66669daa1779fa21a",
+      "bytes": 436296,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/andalusia-village/v001/README.md",
+        "commit": "51da503acd491d7468448f66e2cd90863f770de4"
+      }
+    },
+    "orange.glb": {
+      "sha256": "d1182396ad88ae522cfcf2fea66b8dded4f1a3cdc4a11ba501211d909b9e5785",
+      "bytes": 457612,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/andalusia-village/v001/README.md",
+        "commit": "51da503acd491d7468448f66e2cd90863f770de4"
+      }
+    }
+  }
+}
