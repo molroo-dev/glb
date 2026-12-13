@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "files": {
+    "cathedral.glb": {
+      "sha256": "f1dc678a53e8d9b425e426907a5042da8726cf17304a603dfae355324effe177",
+      "bytes": 1163652,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/winter-village/v001/README.md",
+        "commit": "3a80c238000c8421e5de87e30483e82d73fb2383"
+      }
+    },
+    "drift.glb": {
+      "sha256": "ee97ff18b6adabc2c3f3ca843cc67baedf2ba26bd8071b1344a6de4d4bc739b8",
+      "bytes": 144192,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/winter-village/v001/README.md",
+        "commit": "3a80c238000c8421e5de87e30483e82d73fb2383"
+      }
+    },
+    "house.glb": {
+      "sha256": "6bbe3365ec2fc87ae5dd48cbeed89d7237d7ad80e76b4b92673562041708353f",
+      "bytes": 1043460,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/winter-village/v001/README.md",
+        "commit": "3a80c238000c8421e5de87e30483e82d73fb2383"
+      }
+    },
+    "store.glb": {
+      "sha256": "f8e6d41d4a9da2dce01c60908ec09a66dc8fd1e19caf330a9b18160322ef06fe",
+      "bytes": 1059908,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/winter-village/v001/README.md",
+        "commit": "3a80c238000c8421e5de87e30483e82d73fb2383"
+      }
+    },
+    "tree.glb": {
+      "sha256": "7f7429a59817ede36ac9a70a7811fe58735d63db3cb3e0fdd5216ebe2f8600ca",
+      "bytes": 96104,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/winter-village/v001/README.md",
+        "commit": "3a80c238000c8421e5de87e30483e82d73fb2383"
+      }
+    }
+  }
+}

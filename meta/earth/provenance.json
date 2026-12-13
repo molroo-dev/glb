@@ -386,6 +386,16 @@
         "commit": "4573cf9e781427231af4fd3ba5365a4b8c677636"
       }
     },
+    "flags/russia.webp": {
+      "sha256": "503a8c46090c29e07e478d09755267de99fde1cb3e9115242579054e28a5a92a",
+      "bytes": 110,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/winter-village/v001/flag.md",
+        "commit": "3a80c238000c8421e5de87e30483e82d73fb2383"
+      }
+    },
     "flags/saudi.webp": {
       "sha256": "32c294a8e3fb1043a0d12a0e062095b54567d40709c14cfc01b3c4c3fcf07b26",
       "bytes": 19996,
