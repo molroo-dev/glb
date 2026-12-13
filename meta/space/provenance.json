@@ -2,12 +2,32 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "edb2fe593d3d758474354a6bab8bfbe90c5a9edcb6b2f56a8269a612053299df",
-      "bytes": 2375,
+      "sha256": "ea3bdb4e9c05a7552b5dae08a2b27c94e08df74693af809cd2a5a97b83d28737",
+      "bytes": 2915,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "./README.md"
+      }
+    },
+    "carrier.glb": {
+      "sha256": "b311cdc935b547e13f1cf3777c2b3b85ba2c2b66e29280f2dd6f5def1dfb1539",
+      "bytes": 2938384,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/orbit-fleet/v002",
+        "commit": "063da0cb077e9277355e1dcd16d9b2dc8b4f1bb7"
+      }
+    },
+    "escort.glb": {
+      "sha256": "f67a8eb7d05bc5dacee490f62bc7a177e695703fca941f8720dc1dbf6676e7c2",
+      "bytes": 1218876,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/orbit-fleet/v002",
+        "commit": "063da0cb077e9277355e1dcd16d9b2dc8b4f1bb7"
       }
     },
     "lunar-outpost.glb": {
@@ -18,6 +38,16 @@
         "kind": "handmade",
         "record": "assets/models/buildings/lunar-outpost/v001",
         "commit": "aadfe3b70cd848b4e393f003e78b35e59e36515d"
+      }
+    },
+    "nacelles.glb": {
+      "sha256": "5f6dd78bff5fe38ae41d78997d434f6912138d21dbf19afae1bc46a9d29deb48",
+      "bytes": 93708,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/orbit-fleet/v001",
+        "commit": "3a4d8889287e7144c4216e2dfb1487437782a900"
       }
     },
     "ship.glb": {
@@ -48,6 +78,16 @@
         "kind": "handmade",
         "record": "assets/models/buildings/orbital-station/v001",
         "commit": "ae62b8ced412e045d1a4601dc238c0f910bedaff"
+      }
+    },
+    "wreck.glb": {
+      "sha256": "3fd5267541ffc04dc8932d24a729d5da85bf4c0102b4fd28a3747fcae0033075",
+      "bytes": 56020,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/orbit-fleet/v001",
+        "commit": "3a4d8889287e7144c4216e2dfb1487437782a900"
       }
     }
   }
