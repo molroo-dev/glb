@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "files": {
+    "fiaker.glb": {
+      "sha256": "d79e29df01801b946d95afab32dc81ce2411e179f69ddf751c48f3b268f0c7b0",
+      "bytes": 319688,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/baroque-village/v001/README.md",
+        "commit": "44c23aa57f49eadb6b71a16f90f375585d84eb9e"
+      }
+    },
+    "klavier.glb": {
+      "sha256": "0caf01eeece488e0c110fedf108ecc76006748cccc3521c92a3e6dedc4ed0576",
+      "bytes": 332692,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/baroque-village/v001/README.md",
+        "commit": "44c23aa57f49eadb6b71a16f90f375585d84eb9e"
+      }
+    },
+    "palais.glb": {
+      "sha256": "4214819ad0c13acfef5a2592c22b33b6fdbef4d956ef2de47b2f41562c4584be",
+      "bytes": 358672,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/baroque-village/v001/README.md",
+        "commit": "44c23aa57f49eadb6b71a16f90f375585d84eb9e"
+      }
+    },
+    "salon.glb": {
+      "sha256": "742a6a3d9c624a6bcf46f8bfcbb68deab0a50d1fe46b7e9fe71d3794fff8664e",
+      "bytes": 358672,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/baroque-village/v001/README.md",
+        "commit": "44c23aa57f49eadb6b71a16f90f375585d84eb9e"
+      }
+    },
+    "uhrturm.glb": {
+      "sha256": "f06fe24c8a56f278860e6070e08df976f71dfde2a2e4ee052e57859db8cc2bf4",
+      "bytes": 400956,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/baroque-village/v001/README.md",
+        "commit": "44c23aa57f49eadb6b71a16f90f375585d84eb9e"
+      }
+    }
+  }
+}

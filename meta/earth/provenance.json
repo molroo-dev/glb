@@ -50,6 +50,16 @@
         "record": "./README.md"
       }
     },
+    "flags/austria.webp": {
+      "sha256": "0426cb27bfb9d79de3beb239a0df8e71f0861f1ce2dd24b5a19283af5feb1c8b",
+      "bytes": 74,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/baroque-village/v001/README.md",
+        "commit": "44c23aa57f49eadb6b71a16f90f375585d84eb9e"
+      }
+    },
     "flags/bolivia.webp": {
       "sha256": "ba665e0a8708a3d7ad0e66602d0a8ba96ae700b3271e1fda1c8c2bf91855c2e9",
       "bytes": 15532,
