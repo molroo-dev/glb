@@ -369,6 +369,16 @@
         "commit": "51da503acd491d7468448f66e2cd90863f770de4"
       }
     },
+    "flags/sweden.webp": {
+      "sha256": "856f8f25b6b28441a9b54399b4779447c19fb6f90f8d41d0bd5c64069d535dbf",
+      "bytes": 88,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/midsommar-village/v001/README.md",
+        "commit": "6fcc142d242e3123ca3cafaaaa325d69093cdb55"
+      }
+    },
     "flags/switzerland.webp": {
       "sha256": "541988b41efe61d7191ae469611e6f5fec299416c8b6510b0bf167a24f6997e7",
       "bytes": 92,

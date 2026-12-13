@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "birch.glb": {
+      "sha256": "2f5af31ae30d6c46dc4e3e4f97c40cdf5d3111c5658af44a56b6a4a4d4c3d0e4",
+      "bytes": 239820,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/midsommar-village/v001/README.md",
+        "commit": "6fcc142d242e3123ca3cafaaaa325d69093cdb55"
+      }
+    },
+    "gard.glb": {
+      "sha256": "494330b7ca99e75fed61ce6a73a919813a4269c3fb161ce7c6e339e45f67ec6d",
+      "bytes": 669912,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/midsommar-village/v001/README.md",
+        "commit": "6fcc142d242e3123ca3cafaaaa325d69093cdb55"
+      }
+    },
+    "majstang.glb": {
+      "sha256": "95f431de9c671b7da0121c2366139028e23afc450237c1cfa6b9fad65956b2af",
+      "bytes": 618840,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/midsommar-village/v001/README.md",
+        "commit": "6fcc142d242e3123ca3cafaaaa325d69093cdb55"
+      }
+    },
+    "stuga.glb": {
+      "sha256": "3a251442323a5a614660ba5ce949805bb64d0815e23dcfe614bdbd04dc459316",
+      "bytes": 537048,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/midsommar-village/v001/README.md",
+        "commit": "6fcc142d242e3123ca3cafaaaa325d69093cdb55"
+      }
+    }
+  }
+}
