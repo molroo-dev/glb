@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "files": {
+    "fachwerk.glb": {
+      "sha256": "830cc61bda5bee08a7edc081ff16ad45b5b93df450e5ce1547d89f26f6a67931",
+      "bytes": 273696,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/franconia-village/v001/README.md",
+        "commit": "edf42d85a4b531f3b3587f426847a00da0f24608"
+      }
+    },
+    "kaufhaus.glb": {
+      "sha256": "77b10d45f0ab117652a3ddc3d1b8f4e9287ea0fb4655dde066990f373953a04b",
+      "bytes": 273696,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/franconia-village/v001/README.md",
+        "commit": "edf42d85a4b531f3b3587f426847a00da0f24608"
+      }
+    },
+    "turm.glb": {
+      "sha256": "5673fe515c89f67531c991e4b5c325f10f355e0393fa237825582b39ac164482",
+      "bytes": 548036,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/franconia-village/v001/README.md",
+        "commit": "edf42d85a4b531f3b3587f426847a00da0f24608"
+      }
+    }
+  }
+}

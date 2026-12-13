@@ -124,6 +124,16 @@
         "commit": "4b44c75188a96c588387639acfa8636df2c4e4b6"
       }
     },
+    "flags/germany.webp": {
+      "sha256": "45242eeca7765e9d1f36db0bb439dd829dcc43768eb045e2fd05a2503ce3a646",
+      "bytes": 98,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/franconia-village/v001/README.md",
+        "commit": "edf42d85a4b531f3b3587f426847a00da0f24608"
+      }
+    },
     "flags/greece.webp": {
       "sha256": "e7d09d24319c627e4f707352535a7dcaae7501b5727bc763dd7cd46d6febff9a",
       "bytes": 2356,
