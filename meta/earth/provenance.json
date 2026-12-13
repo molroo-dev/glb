@@ -123,6 +123,16 @@
         "record": "./README.md"
       }
     },
+    "flags/denmark.webp": {
+      "sha256": "c58499659b31edaf4e95d98948f9e180a5cc1bf3ffe09f1b7969ab86aae218e6",
+      "bytes": 86,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/nyhavn-village/v001/README.md",
+        "commit": "c0b7b63550323e652b616b2ef77e710102cc0d30"
+      }
+    },
     "flags/egypt.webp": {
       "sha256": "47a7679a645c08c9a9d349f1f74dcb77876b69ca57744edcb6d8d35249359207",
       "bytes": 9566,

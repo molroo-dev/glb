@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "bike.glb": {
+      "sha256": "3040d6cff7f14ba17b316f12c675c65821695a39f106aaec1189b0de4bda38fc",
+      "bytes": 626856,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/nyhavn-village/v001/README.md",
+        "commit": "c0b7b63550323e652b616b2ef77e710102cc0d30"
+      }
+    },
+    "havn.glb": {
+      "sha256": "f0d643945a4a42718dc013576cd6e4479ab8155ddd9f2fc19326dc483b285f66",
+      "bytes": 493996,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/nyhavn-village/v001/README.md",
+        "commit": "c0b7b63550323e652b616b2ef77e710102cc0d30"
+      }
+    },
+    "kaj.glb": {
+      "sha256": "6f0e60076a3f1ce6e7de991af67dee02940d57017d3272d22192b1bedeb906b5",
+      "bytes": 549432,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/nyhavn-village/v001/README.md",
+        "commit": "c0b7b63550323e652b616b2ef77e710102cc0d30"
+      }
+    },
+    "yacht.glb": {
+      "sha256": "79991a7a6d6c9f2d84d131172c329266db6e5ad3f78e66b13fc45e2903f44647",
+      "bytes": 253580,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/nyhavn-village/v001/README.md",
+        "commit": "c0b7b63550323e652b616b2ef77e710102cc0d30"
+      }
+    }
+  }
+}
