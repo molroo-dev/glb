@@ -32,13 +32,13 @@
       }
     },
     "stall.glb": {
-      "sha256": "03544b3fd434fa75b8688887727b8b9c39cae26c29686de97d2e3a62610b74c7",
-      "bytes": 722804,
+      "sha256": "673dad00cd70c63fad96244e3d76570469f0074900fb5491af6d925750200bed",
+      "bytes": 725156,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "assets/models/buildings/oasis-village/v001/README.md",
-        "commit": "e532c7d9cdf785b027a8cd0b7c174fa40e45268a"
+        "commit": "ed7bbf2db346ea9e443dc84f7f1a9d6600cef1cd"
       }
     },
     "store.glb": {
