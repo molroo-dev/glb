@@ -360,6 +360,19 @@
         "commit": "4573cf9e781427231af4fd3ba5365a4b8c677636"
       }
     },
+    "flags/saudi.webp": {
+      "sha256": "32c294a8e3fb1043a0d12a0e062095b54567d40709c14cfc01b3c4c3fcf07b26",
+      "bytes": 19996,
+      "license": "Public-Domain",
+      "source": {
+        "kind": "reuse",
+        "record": "assets/models/buildings/oasis-village/v001/flag.md",
+        "commit": "e532c7d9cdf785b027a8cd0b7c174fa40e45268a",
+        "url": "https://commons.wikimedia.org/wiki/File:Flag_of_Saudi_Arabia.svg",
+        "author": "The Shura Council (Consultative Assembly of Saudi Arabia)",
+        "downloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Flag_of_Saudi_Arabia.svg"
+      }
+    },
     "flags/space.webp": {
       "sha256": "f9c5c13eab1ea82cdaa9ddd01ad70c56af37f11d84d6e47d0983ff5592efebc5",
       "bytes": 13474,

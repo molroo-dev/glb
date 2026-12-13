@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "files": {
+    "gate.glb": {
+      "sha256": "21914175651f410f8bacf7ed6cdb23bcc636e522211ef1fdd57a918f74c0a168",
+      "bytes": 449384,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/oasis-village/v001/README.md",
+        "commit": "e532c7d9cdf785b027a8cd0b7c174fa40e45268a"
+      }
+    },
+    "house.glb": {
+      "sha256": "68396ba0d9ce208fd6366034d025765fc3bea2868fd1a778434dd061909fed91",
+      "bytes": 1154348,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/oasis-village/v001/README.md",
+        "commit": "e532c7d9cdf785b027a8cd0b7c174fa40e45268a"
+      }
+    },
+    "palm.glb": {
+      "sha256": "c47c6ec31dfff73a3532f13bdce00556220fab2193ec93a64255ccbcdb704980",
+      "bytes": 660804,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/oasis-village/v001/README.md",
+        "commit": "e532c7d9cdf785b027a8cd0b7c174fa40e45268a"
+      }
+    },
+    "stall.glb": {
+      "sha256": "03544b3fd434fa75b8688887727b8b9c39cae26c29686de97d2e3a62610b74c7",
+      "bytes": 722804,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/oasis-village/v001/README.md",
+        "commit": "e532c7d9cdf785b027a8cd0b7c174fa40e45268a"
+      }
+    },
+    "store.glb": {
+      "sha256": "2f0452975340320551e7be46d265110bd58b0b123164f861d8bd3722189d17a7",
+      "bytes": 1205348,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/oasis-village/v001/README.md",
+        "commit": "e532c7d9cdf785b027a8cd0b7c174fa40e45268a"
+      }
+    }
+  }
+}
