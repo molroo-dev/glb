@@ -60,6 +60,16 @@
         "commit": "44c23aa57f49eadb6b71a16f90f375585d84eb9e"
       }
     },
+    "flags/belgium.webp": {
+      "sha256": "f629a11f380e148004b9e6804d6dae34d0da21731f35706ae9c82a3bf1b2afe2",
+      "bytes": 122,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/flemish-village/v001/README.md",
+        "commit": "e0e77b329e0bfd34aef4bc1a4cf1263bb47cc0f5"
+      }
+    },
     "flags/bolivia.webp": {
       "sha256": "ba665e0a8708a3d7ad0e66602d0a8ba96ae700b3271e1fda1c8c2bf91855c2e9",
       "bytes": 15532,

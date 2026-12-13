@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "baksteen.glb": {
+      "sha256": "e75191aa13f3c7be447a6c5b7f2513e9a014589202133e9284772cb2d5974ac2",
+      "bytes": 712496,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/flemish-village/v001/README.md",
+        "commit": "e0e77b329e0bfd34aef4bc1a4cf1263bb47cc0f5"
+      }
+    },
+    "boogbrug.glb": {
+      "sha256": "7b34401a96246f50139bb238ba848281814d6a86ebe9bbde621d3bb2de2462d6",
+      "bytes": 502688,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/flemish-village/v001/README.md",
+        "commit": "e0e77b329e0bfd34aef4bc1a4cf1263bb47cc0f5"
+      }
+    },
+    "praline.glb": {
+      "sha256": "9d6e135c329736316fbc6e7263ac829e925fa6b52c4def1ee2659848c519c596",
+      "bytes": 370732,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/flemish-village/v001/README.md",
+        "commit": "e0e77b329e0bfd34aef4bc1a4cf1263bb47cc0f5"
+      }
+    },
+    "trapgevel.glb": {
+      "sha256": "032a701a082185a08ce1339376a5af62b4e6d3068753769bff823119e0b4b0ec",
+      "bytes": 712500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/flemish-village/v001/README.md",
+        "commit": "e0e77b329e0bfd34aef4bc1a4cf1263bb47cc0f5"
+      }
+    }
+  }
+}
