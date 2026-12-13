@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "075dfbf2cf52e8068a9e9342d94f855a37063bcb7eecced6062144be46ab5800",
+      "bytes": 436,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/loire-village/v001/README.md",
+        "commit": "4b44c75188a96c588387639acfa8636df2c4e4b6"
+      }
+    },
+    "epicerie.glb": {
+      "sha256": "b2f73371c30e639bd8bd3181f1344ac6add1e90d0c7f4f3c9c59352a6e259856",
+      "bytes": 645892,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/loire-village/v001/README.md",
+        "commit": "4b44c75188a96c588387639acfa8636df2c4e4b6"
+      }
+    },
+    "maison.glb": {
+      "sha256": "ccd220899950dd8eea2cade7f8200fcda4cebe0ac2b02a7ee3a3d25e3a39e2fb",
+      "bytes": 521500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/loire-village/v001/README.md",
+        "commit": "4b44c75188a96c588387639acfa8636df2c4e4b6"
+      }
+    }
+  }
+}

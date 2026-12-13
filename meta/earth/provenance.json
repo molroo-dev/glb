@@ -691,8 +691,8 @@
       }
     },
     "flora-v001.md": {
-      "sha256": "571fc4a9ef469f05e8ece7fc175bc522505ffdaa10dabb3976f93294649dc45d",
-      "bytes": 475,
+      "sha256": "cb8c932245ac1b109f5ddcdd9e5731ffc77fef27bce3b8c502b05551031bb91e",
+      "bytes": 472,
       "license": "own",
       "source": {
         "kind": "handmade",
@@ -711,8 +711,8 @@
       }
     },
     "flora-v002.md": {
-      "sha256": "74eaf644c733f939b3b35303852368735484d795cb410f9f4be95a4a6ad2c175",
-      "bytes": 312,
+      "sha256": "df01b67bad837375a96388fcb6f81a55fc84aaa2f0b655e66d37695ec45cbe8c",
+      "bytes": 311,
       "license": "own",
       "source": {
         "kind": "handmade",
@@ -731,8 +731,8 @@
       }
     },
     "flora-v003.md": {
-      "sha256": "f6d81e2b6a6952fd38d4eb62467c639f91bfa1eb6a5445a26f867a55cc681ce6",
-      "bytes": 354,
+      "sha256": "6dc86e543938553c443ca5a8053d546f487f8843cf35277593104abc9b632c93",
+      "bytes": 353,
       "license": "own",
       "source": {
         "kind": "handmade",
@@ -751,13 +751,62 @@
       }
     },
     "flora-v004.md": {
-      "sha256": "7ba909f64d7282c32f0aa3a2c0fd616696eaa84743c358b33bfdee99ef6277e2",
-      "bytes": 418,
+      "sha256": "87e3483d00df580a5bc70085c5aea10591873298193479ae25af769c0b2de183",
+      "bytes": 417,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "assets/models/vegetation/earth-flora/v004",
         "commit": "f4554a49e487ad1556bc8a04bd5c3057645c36c6"
+      }
+    },
+    "motors/scooter.glb": {
+      "sha256": "5385e0f1e03e746eed49c8ce5591008462f94d4b085d2a5a743a4f33b1fe033d",
+      "bytes": 654260,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/earth-motors/v001/README.md",
+        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
+      }
+    },
+    "motors/jeep.glb": {
+      "sha256": "45decabd8d65882bad87ab982f03e6c78412b78f0eb8e00b7afd7567a59499c2",
+      "bytes": 1510836,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/earth-motors/v001/README.md",
+        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
+      }
+    },
+    "flags/france.webp": {
+      "sha256": "26a1820e526f7c7bf22d715cf62196ffac50907d8e3a4d8ead499c0fc13c4771",
+      "bytes": 106,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/loire-village/v001/README.md",
+        "commit": "4b44c75188a96c588387639acfa8636df2c4e4b6"
+      }
+    },
+    "motors/provenance.json": {
+      "sha256": "79aac63c33acb950cbbc08b0725f88ee2306c5d804e61783e2137134a91f1c97",
+      "bytes": 726,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/earth-motors/v001/README.md",
+        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
+      }
+    },
+    "flora-v005.glb": {
+      "sha256": "a7ab6623d1250dbb7891d8aeb98b0cc4926d07f645e098b318e7690585e2b2fb",
+      "bytes": 806164,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v005/README.md"
       }
     }
   }
