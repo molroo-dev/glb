@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "dokon.glb": {
+      "sha256": "484ec569c45823f65c076e1210fa4c7b83ff3def942e6d63a03ca3dadce4407e",
+      "bytes": 471956,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/tashkent-village/v001/README.md",
+        "commit": "69215579103bc5ee46696ac7ab5115b7cb81fe67"
+      }
+    },
+    "hovli.glb": {
+      "sha256": "8e087c86d037af2f56f164fcb34d86e9bc8f0fbb76c48c3ddd841b1506c02030",
+      "bytes": 449156,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/tashkent-village/v001/README.md",
+        "commit": "69215579103bc5ee46696ac7ab5115b7cb81fe67"
+      }
+    }
+  }
+}
