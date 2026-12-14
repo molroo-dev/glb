@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "dukken.glb": {
+      "sha256": "e0cb8612c75601577520dd0a629b43365baba98c23c0d925e3408b32981606e3",
+      "bytes": 619700,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/almaty-village/v001/README.md",
+        "commit": "b33c8d5e4ae6fe98dda26cfc6d41efe70fa8fb2b"
+      }
+    },
+    "uy.glb": {
+      "sha256": "09bc50d5140358f1736b28a31767b2b8d63d661c37f92ba215f2db860552af57",
+      "bytes": 575920,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/almaty-village/v001/README.md",
+        "commit": "b33c8d5e4ae6fe98dda26cfc6d41efe70fa8fb2b"
+      }
+    }
+  }
+}
