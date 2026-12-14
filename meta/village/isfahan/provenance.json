@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "dokkan.glb": {
+      "sha256": "2b70e6ba3b03fa052747668388d88ed35868159298bd71aee688a875863f1182",
+      "bytes": 348816,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/isfahan-village/v001/README.md",
+        "commit": "7c6100cff7cb5fa560ad2ad3ea5dc4b55766d8a7"
+      }
+    },
+    "khaneh.glb": {
+      "sha256": "1a80fb8543d3cce18126519e852f06d811f1116818d192315c503a6788db4253",
+      "bytes": 328732,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/isfahan-village/v001/README.md",
+        "commit": "7c6100cff7cb5fa560ad2ad3ea5dc4b55766d8a7"
+      }
+    }
+  }
+}
