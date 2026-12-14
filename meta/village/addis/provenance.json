@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "suk.glb": {
+      "sha256": "b91898531c887621d778e999a6e0339f5137e4ecfd38f01ed3e8aa8c264f47af",
+      "bytes": 535732,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/addis-village/v001/README.md",
+        "commit": "9eba156e6d4e5563f11267f2ce1ae27a6483d3d4"
+      }
+    },
+    "bet.glb": {
+      "sha256": "8940213a2c002f33928e4356d33919e22092a33924c4ed4447d9a8cf6c9f4459",
+      "bytes": 518860,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/addis-village/v001/README.md",
+        "commit": "9eba156e6d4e5563f11267f2ce1ae27a6483d3d4"
+      }
+    }
+  }
+}
