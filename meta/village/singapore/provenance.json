@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "a440e31f29faf986ce6978da7f484bcaa5e10d582f557feae2be53e89ade8b4f",
+      "bytes": 474220,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/singapore-village/v001/README.md",
+        "commit": "449f2fe69a7555d8dfdb81700200e0b5b930314f"
+      }
+    },
+    "house.glb": {
+      "sha256": "fa2abb0a575b2e92e8c2896f57650810b3efe7f25e97dd06d5a300a132f39cc5",
+      "bytes": 411292,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/singapore-village/v001/README.md",
+        "commit": "449f2fe69a7555d8dfdb81700200e0b5b930314f"
+      }
+    }
+  }
+}
