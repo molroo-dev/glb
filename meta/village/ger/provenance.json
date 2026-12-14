@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "delguur.glb": {
+      "sha256": "5dacf32a93980e9d9b64fafc5e08b6f0ec890f13fc5c43365be863a15446657a",
+      "bytes": 406044,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/ger-village/v001/README.md",
+        "commit": "3013bfac5d0e1f7f1780b17f0e056be28c46cff9"
+      }
+    },
+    "ger.glb": {
+      "sha256": "d77bf81f0586db6fb4619e89742d864c78ed09001c90d3ba517e275c9048afaf",
+      "bytes": 419720,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/ger-village/v001/README.md",
+        "commit": "3013bfac5d0e1f7f1780b17f0e056be28c46cff9"
+      }
+    }
+  }
+}
