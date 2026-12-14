@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "3afaafccb73e32130294831638695368a6681676f83f3f59705f9f9534360fff",
+      "bytes": 479248,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/salento-village/v001/README.md",
+        "commit": "7f5bbeb75397334128cbc105287df72ba4738b80"
+      }
+    },
+    "house.glb": {
+      "sha256": "28f9e3384c5fc996c076de07096b47f13d986c6593fd4b53f24c8dc2a4ce920d",
+      "bytes": 203344,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/salento-village/v001/README.md",
+        "commit": "7f5bbeb75397334128cbc105287df72ba4738b80"
+      }
+    }
+  }
+}
