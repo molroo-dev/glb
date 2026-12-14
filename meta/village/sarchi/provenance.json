@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "a95ff1030d55b11ff3fc16104a7d09b81e1fe69800f701f00970561ce44d6ffd",
+      "bytes": 781108,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/sarchi-village/v001/README.md",
+        "commit": "264b3b198ecd893ed0134033935103196353a43a"
+      }
+    },
+    "house.glb": {
+      "sha256": "9dad19030b112a09f16420e2ab431a339e2eb4c132db4742d4c3ba1fdc7927b5",
+      "bytes": 441856,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/sarchi-village/v001/README.md",
+        "commit": "264b3b198ecd893ed0134033935103196353a43a"
+      }
+    }
+  }
+}
