@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "233df7f66583e859175b83b8d75522a4d68e9a98284bdf916530d4849dc366e6",
+      "bytes": 462360,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/dubai-village/v001/README.md",
+        "commit": "9d23d9e3f17568fd51a79f675ef9bde774381437"
+      }
+    },
+    "house.glb": {
+      "sha256": "7c861ff460f2eaf19f775f83d7550f1820d8735bba6e9534ecb37cdd6b4e2e9e",
+      "bytes": 484248,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/dubai-village/v001/README.md",
+        "commit": "9d23d9e3f17568fd51a79f675ef9bde774381437"
+      }
+    }
+  }
+}
