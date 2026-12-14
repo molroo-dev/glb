@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "8bd972c6a98eb12d1258561447af9763e448eefd730056c60ec67e6d770420a5",
+      "bytes": 284956,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/valpo-village/v001/README.md",
+        "commit": "5b08b17095047bbfae98529643e1f01af09ab44f"
+      }
+    },
+    "house.glb": {
+      "sha256": "ce038af5c22d59001798af5bc129123d7f2f0d024dcba1d50f69414f02696171",
+      "bytes": 279032,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/valpo-village/v001/README.md",
+        "commit": "5b08b17095047bbfae98529643e1f01af09ab44f"
+      }
+    }
+  }
+}
