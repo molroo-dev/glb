@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "a888644e1ccfd49e4c54db59829503c96bd189b621038f07b42c2ec3d3bfaaa9",
+      "bytes": 366616,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/siemreap-village/v001/README.md",
+        "commit": "6f0a6ac845acd566c2aea58f957fa102e13524ff"
+      }
+    },
+    "house.glb": {
+      "sha256": "b355645fd291ef3012f4051eefa33a2440ca6511a0d002234991a4c80d80a29c",
+      "bytes": 324664,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/siemreap-village/v001/README.md",
+        "commit": "6f0a6ac845acd566c2aea58f957fa102e13524ff"
+      }
+    }
+  }
+}
