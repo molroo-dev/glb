@@ -2,23 +2,23 @@
   "version": 1,
   "files": {
     "jeep.glb": {
-      "sha256": "45decabd8d65882bad87ab982f03e6c78412b78f0eb8e00b7afd7567a59499c2",
-      "bytes": 1510836,
+      "sha256": "f2f588648ed1d8fd88e4c4f8f678286afdc0868ee66cd0db5df0a8abd2d1e2c1",
+      "bytes": 1855768,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/vehicles/earth-motors/v001/README.md",
-        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
+        "record": "assets/models/vehicles/earth-motors/v006/README.md",
+        "commit": "a3c519e44997bb6e79fa5c17b4d276226e30466f"
       }
     },
     "scooter.glb": {
-      "sha256": "5385e0f1e03e746eed49c8ce5591008462f94d4b085d2a5a743a4f33b1fe033d",
-      "bytes": 654260,
+      "sha256": "13279cf35d303c8b843cf01b5813993c2ebd5c3d43569697ff050a2aeaf69c77",
+      "bytes": 699084,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/vehicles/earth-motors/v001/README.md",
-        "commit": "efca876c40bf23a166b4c1bc3e74a862508150a5"
+        "record": "assets/models/vehicles/earth-motors/v006/README.md",
+        "commit": "a3c519e44997bb6e79fa5c17b4d276226e30466f"
       }
     }
   }
