@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "kauppa.glb": {
+      "sha256": "b001b3b18e23cbd05d9f3b5e37b3a45bcf2170d3ab90c940d442b2e3d5144546",
+      "bytes": 193484,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/helsinki-village/v001/README.md",
+        "commit": "f0f0bdea6fb1cd69826e18aac40b6dedce6a619e"
+      }
+    },
+    "talo.glb": {
+      "sha256": "92a05b78d85ffdc0ab94083bfc38541514ff17d3122f236765b2e11ba9ded92d",
+      "bytes": 177568,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/helsinki-village/v001/README.md",
+        "commit": "f0f0bdea6fb1cd69826e18aac40b6dedce6a619e"
+      }
+    }
+  }
+}
