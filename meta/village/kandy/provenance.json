@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "d21d740813a56748bad9c038c37f4038cfbcea82c7674071c463ac04efedf8fd",
+      "bytes": 289072,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/kandy-village/v001/README.md",
+        "commit": "aaa001f7b35c5aea167aa0878ad575da0a6fd75f"
+      }
+    },
+    "house.glb": {
+      "sha256": "434b56500f45b92adaf61211578f75aaf4ce1d291bc621b2dfec21cc701c5e22",
+      "bytes": 394872,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/kandy-village/v001/README.md",
+        "commit": "aaa001f7b35c5aea167aa0878ad575da0a6fd75f"
+      }
+    }
+  }
+}
