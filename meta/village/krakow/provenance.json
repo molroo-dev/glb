@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "kamienica.glb": {
+      "sha256": "2672e99ebde567be58502a22fc3af41b1a637b244451ccfb40d12275376203fe",
+      "bytes": 326148,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/krakow-village/v001/README.md",
+        "commit": "a6b0567a0ab07d71d385050f43660226c7367599"
+      }
+    },
+    "sklep.glb": {
+      "sha256": "873b9dd58838909ecfe582e636bc00ae4d445872c791711d2f2093da5d323324",
+      "bytes": 363552,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/krakow-village/v001/README.md",
+        "commit": "a6b0567a0ab07d71d385050f43660226c7367599"
+      }
+    }
+  }
+}
