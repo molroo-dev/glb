@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "8dd758068371bd2f8f179b9bd4ac338498d1f437ca0096bf9dea8256470360c5",
+      "bytes": 495608,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/abeokuta-village/v001/README.md",
+        "commit": "90679bb105fd8489b40ad2e33b2ffec0e13f2e03"
+      }
+    },
+    "house.glb": {
+      "sha256": "90ff65a4f7d607f71835ac19197cf0f4520326a6c996d188c2ac392fc83e22b0",
+      "bytes": 555796,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/abeokuta-village/v001/README.md",
+        "commit": "90679bb105fd8489b40ad2e33b2ffec0e13f2e03"
+      }
+    }
+  }
+}
