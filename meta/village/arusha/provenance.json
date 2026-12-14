@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "duka.glb": {
+      "sha256": "d4fd080ee3b0940e6f6d5f13af122a3bc92803a018ed12205e170b995016e9ee",
+      "bytes": 353800,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/arusha-village/v001/README.md",
+        "commit": "e5ce6aa492eb584c96ba503b7a1f53399ff85f7a"
+      }
+    },
+    "nyumba.glb": {
+      "sha256": "766a74c7e09400def91cbbd1ce120a0cf7d53eac6d9c2690f8e86f7669bf1a6b",
+      "bytes": 445008,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/arusha-village/v001/README.md",
+        "commit": "e5ce6aa492eb584c96ba503b7a1f53399ff85f7a"
+      }
+    }
+  }
+}
