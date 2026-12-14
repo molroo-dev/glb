@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "dokan.glb": {
+      "sha256": "0fd4f511916856d13e79482d3ecbc8e9a9d1093349ebe3e27644c5d63d9ebc5a",
+      "bytes": 500668,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/dhaka-village/v001/README.md",
+        "commit": "1fbdedf0b1a653d6fb9a667d280eb9c2aebd3ae2"
+      }
+    },
+    "bari.glb": {
+      "sha256": "c299aa58817bda51b770b265afbdf89c40804f6ddafc9f6ceb4de11c20afa7f9",
+      "bytes": 427684,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/dhaka-village/v001/README.md",
+        "commit": "1fbdedf0b1a653d6fb9a667d280eb9c2aebd3ae2"
+      }
+    }
+  }
+}
