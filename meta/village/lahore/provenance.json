@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "dukan.glb": {
+      "sha256": "a0ec891e625bb6b76a8d963ab1563d340356745492994a1f80b18df6625aa8fb",
+      "bytes": 424988,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/lahore-village/v001/README.md",
+        "commit": "69f033eac92ae0fe4625ee2de0d0f2160a0c0a3d"
+      }
+    },
+    "haveli.glb": {
+      "sha256": "ea6990aaf7c84c875e918aae5ce29b2a40375bb9750a667551df04fee32c76fd",
+      "bytes": 360688,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/lahore-village/v001/README.md",
+        "commit": "69f033eac92ae0fe4625ee2de0d0f2160a0c0a3d"
+      }
+    }
+  }
+}
