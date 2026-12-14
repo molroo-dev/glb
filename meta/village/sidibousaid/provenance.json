@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "dar.glb": {
+      "sha256": "2340589031f710a4a730445af0adc81c612ba8c35445cf9c6dbf8719b5a7e089",
+      "bytes": 555860,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/sidibousaid-village/v001/README.md",
+        "commit": "ea6e2046a0315173d611d4605f7c9013e236c453"
+      }
+    },
+    "hanout.glb": {
+      "sha256": "4e6c6931a44a95ecc47016a740b098c0a85f4102fb87f69550d27838826d40ab",
+      "bytes": 588644,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/sidibousaid-village/v001/README.md",
+        "commit": "ea6e2046a0315173d611d4605f7c9013e236c453"
+      }
+    }
+  }
+}
