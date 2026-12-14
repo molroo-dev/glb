@@ -2,23 +2,23 @@
   "version": 1,
   "files": {
     "shop.glb": {
-      "sha256": "fc84d934095d1ddd8f6707ea73dc5bf7a7469b3ef340b33457c95584b441bb0e",
-      "bytes": 991792,
+      "sha256": "a728dea48cca282f7fdc1dd8e4a76b70fa10d4903bb8ea70678bcac5e248798f",
+      "bytes": 637012,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "assets/models/buildings/havana-village/v001/README.md",
-        "commit": "c074529f54015bc7aeda330d1b9b0fab7f7e3cb0"
+        "commit": "d90ef9a8179fb8f3e2a5abc799f8db39afe853df"
       }
     },
     "house.glb": {
-      "sha256": "7ecc8e6ebb0d1a2b5310729939c02ef13f992733ae2fc8c81203cc0fc0375251",
-      "bytes": 1012772,
+      "sha256": "deddc1af044b1485e1bfd219d6eade6e59589db32b044de781077eb782ea5189",
+      "bytes": 662560,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "assets/models/buildings/havana-village/v001/README.md",
-        "commit": "c074529f54015bc7aeda330d1b9b0fab7f7e3cb0"
+        "commit": "d90ef9a8179fb8f3e2a5abc799f8db39afe853df"
       }
     }
   }
