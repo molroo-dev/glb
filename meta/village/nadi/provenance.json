@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "9a6b15d61dcb6eb9a7efc58eea7b9d27923ba25bc0066434b2ee45d0af46609c",
+      "bytes": 174156,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/nadi-village/v001/README.md",
+        "commit": "be51075c5b70a1ec060c6e663eefbb6708c92c48"
+      }
+    },
+    "house.glb": {
+      "sha256": "83d138ea70368d2725d2a50e6f11ee3d0824fd42af35264f2f87fc891ec0bebb",
+      "bytes": 140428,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/nadi-village/v001/README.md",
+        "commit": "be51075c5b70a1ec060c6e663eefbb6708c92c48"
+      }
+    }
+  }
+}
