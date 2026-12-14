@@ -12,13 +12,13 @@
       }
     },
     "scooter.glb": {
-      "sha256": "13279cf35d303c8b843cf01b5813993c2ebd5c3d43569697ff050a2aeaf69c77",
-      "bytes": 699084,
+      "sha256": "88515470c6a31991ebadb7d1e66657a7bc8bbe5aa3af279d706960b221fb1df2",
+      "bytes": 690308,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/vehicles/earth-motors/v006/README.md",
-        "commit": "a3c519e44997bb6e79fa5c17b4d276226e30466f"
+        "record": "assets/models/vehicles/earth-motors/v007/README.md",
+        "commit": "b93f0d36bc6170e90b0f49e5abd2310d56364aa2"
       }
     }
   }
