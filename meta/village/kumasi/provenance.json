@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "251c1ca2d520ab483346a3d7fe13681507a4f07cfc5c2b388ff8ccd2862bd11d",
+      "bytes": 543048,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/kumasi-village/v001/README.md",
+        "commit": "27215488a6b86ecfd10b5d83af51e9f60aa17285"
+      }
+    },
+    "house.glb": {
+      "sha256": "6f693f735cdf3e0bb1cf56d8cdd11b20a5be8b2f568a18a1c4bb3a3c26c65d98",
+      "bytes": 504288,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/kumasi-village/v001/README.md",
+        "commit": "27215488a6b86ecfd10b5d83af51e9f60aa17285"
+      }
+    }
+  }
+}
