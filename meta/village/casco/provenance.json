@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "964cb52497510fd81b8c8fb1de648da11df5c692f09c17e11b18dfc9c8e63db3",
+      "bytes": 548104,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/casco-village/v001/README.md",
+        "commit": "d3f5be6442400fa9f94a782a559721db40aba660"
+      }
+    },
+    "house.glb": {
+      "sha256": "59eb69f977ad7770b6c7e96e0f8a4c4cc46ff11a5cfc57abddd2cd192a0b82ce",
+      "bytes": 481076,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/casco-village/v001/README.md",
+        "commit": "d3f5be6442400fa9f94a782a559721db40aba660"
+      }
+    }
+  }
+}
