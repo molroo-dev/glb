@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "fc84d934095d1ddd8f6707ea73dc5bf7a7469b3ef340b33457c95584b441bb0e",
+      "bytes": 991792,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/havana-village/v001/README.md",
+        "commit": "c074529f54015bc7aeda330d1b9b0fab7f7e3cb0"
+      }
+    },
+    "house.glb": {
+      "sha256": "7ecc8e6ebb0d1a2b5310729939c02ef13f992733ae2fc8c81203cc0fc0375251",
+      "bytes": 1012772,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/havana-village/v001/README.md",
+        "commit": "c074529f54015bc7aeda330d1b9b0fab7f7e3cb0"
+      }
+    }
+  }
+}
