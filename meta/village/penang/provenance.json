@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "shop.glb": {
+      "sha256": "8e76eb3d00fbb4e4e3988c5ce0212dc009a9f739b7a8a41c4d5cbba490e32c81",
+      "bytes": 502032,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/penang-village/v001/README.md",
+        "commit": "27c1ef1acb7e31fe3d04ad89d04a3ad055fb4ee8"
+      }
+    },
+    "house.glb": {
+      "sha256": "67472cabd8a1c865c1ba48840a873df89321150bdfc19ab2c6c1ac65f3882672",
+      "bytes": 560860,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/penang-village/v001/README.md",
+        "commit": "27c1ef1acb7e31fe3d04ad89d04a3ad055fb4ee8"
+      }
+    }
+  }
+}
