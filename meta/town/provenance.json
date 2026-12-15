@@ -227,6 +227,15 @@
         "kind": "handmade",
         "record": "./README.md"
       }
+    },
+    "fountain-v005.glb": {
+      "sha256": "ee21b7724f3dba12bf9078a0d59d8f196aac26f4c46974ec06621aa868b5b2ee",
+      "bytes": 782232,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/stone-fountain/v005/README.md"
+      }
     }
   }
 }
