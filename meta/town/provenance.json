@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "782e0e1bab561f6c6a720f32bfc6bdeeee3bcd6289551533f68726036d0a63da",
-      "bytes": 2812,
+      "sha256": "6af0f4f3bc826bfd33500b8a3a3b0714cb5143d9e2dbe9ff6e5b8cea455719c1",
+      "bytes": 2969,
       "license": "own",
       "source": {
         "kind": "handmade",
@@ -48,12 +48,12 @@
       }
     },
     "fountain.glb": {
-      "sha256": "2b8d17ec2ab49663f3617754c057e0d641c671bc629fef1f57881c2f82d0bc5c",
-      "bytes": 198432,
+      "sha256": "e9a2e76d8399582c66f0d91c0a15dbb9b40cdae54f504c78fecd3baaeb818a71",
+      "bytes": 71748,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "./README.md"
+        "record": "assets/models/props/stone-fountain/v004/README.md"
       }
     },
     "goods-crafts.glb": {
