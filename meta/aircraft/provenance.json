@@ -60,6 +60,96 @@
         "record": "assets/models/vehicles/meta-aircraft/v001",
         "commit": "8711210ddc75c70ddaaf03e1c578269e39be170a"
       }
+    },
+    "v002/biplane.glb": {
+      "sha256": "9e46b99a563344a4de8d009bf2e4204d626015115ffbd12e1552807a95cd3705",
+      "bytes": 260500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v002/README.md"
+      }
+    },
+    "v002/monoplane.glb": {
+      "sha256": "8bf1980194bf945d048cf3828d78fc3e91b4000e991d906e1367da5f26e5e665",
+      "bytes": 259964,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v002/README.md"
+      }
+    },
+    "v002/turboprop.glb": {
+      "sha256": "9a58fb954cebb8524eafae317d927085b4ce37a1386c845dfd195d5ffe6a51c5",
+      "bytes": 338836,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v002/README.md"
+      }
+    },
+    "v002/cruiser.glb": {
+      "sha256": "7fee7d0dd0c9cce3943aed0481b6e133cce7bc7ea12342aeea74ed8cd4c817e8",
+      "bytes": 311956,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v002/README.md"
+      }
+    },
+    "v002/delta.glb": {
+      "sha256": "ca1d72f6f97b81f4914bbd74c36aee05ae6cef6651f2981ba71008a77a30a409",
+      "bytes": 198992,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v002/README.md"
+      }
+    },
+    "v003/biplane.glb": {
+      "sha256": "73d5493e88cd095d9b78cc3a69525a54c28ffaccd5e4ec1d3c4dd5b0f0337379",
+      "bytes": 794204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v003/README.md"
+      }
+    },
+    "v003/monoplane.glb": {
+      "sha256": "98c92603560cd6d2028eb6ceb8d250556be2cdbb959fda38694587ef0be8c30a",
+      "bytes": 709964,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v003/README.md"
+      }
+    },
+    "v003/turboprop.glb": {
+      "sha256": "3f99e3b1a41c32981fa8586782b3324f0117eca8334a214da69a58cd280421ca",
+      "bytes": 893316,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v003/README.md"
+      }
+    },
+    "v003/cruiser.glb": {
+      "sha256": "4d3bce73b9e9a1151e58c8d2939a25b563b29680e59a0054c084801fa1af4d35",
+      "bytes": 787472,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v003/README.md"
+      }
+    },
+    "v003/delta.glb": {
+      "sha256": "83f22e4bec1b9a669193d253b232459d6fb201aa602010087d85d64964fe7aa6",
+      "bytes": 624804,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v003/README.md"
+      }
     }
   }
 }
