@@ -1,0 +1,194 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "ca4d09c2902332d513b1d50fa537e7806a66eb0e5ccb8bc4b6da0b116284a24c",
+      "bytes": 8732,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "astronaut.glb": {
+      "sha256": "5e4b366a4d246ba0f17464b2210eeaba8409d372abadcf487249c97f9e39364d",
+      "bytes": 7724356,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "astronaut.png": {
+      "sha256": "84d8ee577b19631f2fc557ca1b88d7cbcbccce5d313374a954623170e6453bf1",
+      "bytes": 407345,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bob-coat.glb": {
+      "sha256": "a8552f7fc5a0175dd180d26cdc0eb4a0ba867e8c9bf0194e6cc2b6c2adfd7d29",
+      "bytes": 4102588,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "bob-coat.png": {
+      "sha256": "59d19abc6ed3851e21d1b87bffa1557b5837fed838faafa815686ec2a49185eb",
+      "bytes": 76930,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "boy.glb": {
+      "sha256": "ab71ff7c78361bee5a61a0e925909ea51d9a5b3b525d1f049da03d527511988b",
+      "bytes": 4102024,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "boy.png": {
+      "sha256": "57c5d4e03b58bb47cd5d6cb68d38cb4f3c21f8f80b1f220e641455e6c041aa78",
+      "bytes": 239982,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "father.glb": {
+      "sha256": "9fa0e57ef597aa3ccbd8f6120591756be69130444e7ffe1c0f1690ec6d2726c2",
+      "bytes": 3821588,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "father.png": {
+      "sha256": "6890288cccc8d5c74009a71347bc6638196c4ceccc908d2e32f4cdab4a463f05",
+      "bytes": 266111,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flower-hat-girl.glb": {
+      "sha256": "f1ff4ac8e402721b7a4c1aa20c5dd4c96f5b0919078930b9289b39e5568d669a",
+      "bytes": 4257560,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "flower-hat-girl.png": {
+      "sha256": "40166368fc91410505675e4e979de1f88cc2685a9eb17b04a0e06a7c9d8f1713",
+      "bytes": 270817,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "licenses/License-Hunyuan3D-2.0.txt": {
+      "sha256": "94259df223918a5733677965c1bfe1774a2dba25042d9c3b47a3418ea6c1f324",
+      "bytes": 17829,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "licenses/License-KayKit.txt": {
+      "sha256": "88ae6e8a912f0587599ca8beb49a32f217714bf33b145c81d28e34dbd9652d0b",
+      "bytes": 1485,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "licenses/NOTICE-Hunyuan3D-2.0.txt": {
+      "sha256": "9ef89c88faf6fa97a7cc9ffc15deec7a8c27fb7ac9bca1f57e2884a5f8d48f42",
+      "bytes": 32065,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "long-hair-cardigan.glb": {
+      "sha256": "c067ae2afdf33a387c495ce878a6d1a6849092821686c56a37abdf58bf3d573d",
+      "bytes": 5481964,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "long-hair-cardigan.png": {
+      "sha256": "d2007aea0a323ee7fced4e4a24779e6ff1edad5e7508ea2a3dbc5a62b17ca916",
+      "bytes": 243949,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "manifest.json": {
+      "sha256": "770b8a82de337540cd84f88c39357351a72aa5efa36b1e601d01ea946e4fd8f6",
+      "bytes": 21742,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "santa-man.glb": {
+      "sha256": "758ba0caafaaa8fc6199b83b3b15a2f265bcf6e551b0ea3e5a063d73d8307061",
+      "bytes": 7971608,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "santa-man.png": {
+      "sha256": "447fddf365b28c51c14ef8d3a73ccc6d4d1e2f0ad82e65ab79921b835d4eb1c2",
+      "bytes": 256869,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "santa-woman.glb": {
+      "sha256": "ce2f2fcd4b9ae7553ba89bbdcf853ac5532ea8e0ba48364249c4589b528b89b3",
+      "bytes": 7203724,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    },
+    "santa-woman.png": {
+      "sha256": "b08c67142c587751220ca2fb0a10268e67e3d34f30f938921cd34ccb008b1d10",
+      "bytes": 250688,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md"
+      }
+    }
+  }
+}
