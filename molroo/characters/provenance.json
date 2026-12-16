@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "b13d1c0f4cf5a432ea2cb5f1985b2aeca67e5e9b339dc11bae3871efeef306e0",
-      "bytes": 8458,
+      "sha256": "2e5a2601c43e5a0d0fe9477141ff457524828e5e972c08e945db193b3a54e50c",
+      "bytes": 6574,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -83,8 +83,8 @@
       }
     },
     "flower-hat-girl.glb": {
-      "sha256": "f1ff4ac8e402721b7a4c1aa20c5dd4c96f5b0919078930b9289b39e5568d669a",
-      "bytes": 4257560,
+      "sha256": "f2a435115b10e95df129a15ae0d954972f825d63076a6aea450c52396ccc98c5",
+      "bytes": 3665596,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -92,8 +92,8 @@
       }
     },
     "flower-hat-girl.png": {
-      "sha256": "40166368fc91410505675e4e979de1f88cc2685a9eb17b04a0e06a7c9d8f1713",
-      "bytes": 270817,
+      "sha256": "679b7f7827f8efe4903ed7ef5f86d425b786e92d49fd1120241fc1d1e14156e6",
+      "bytes": 96551,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -146,8 +146,8 @@
       }
     },
     "manifest.json": {
-      "sha256": "97c12e791e57a161ff8bcb9cc3ae56891a85f3d52b5a25d4989a58f529094238",
-      "bytes": 21282,
+      "sha256": "8a6d295ac4532038563b33cd80a70d677e346fe18b2a2f4efd7ad0bfb72495dc",
+      "bytes": 17585,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
