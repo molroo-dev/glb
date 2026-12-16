@@ -44,8 +44,8 @@ The component CC0 notice is not a blanket license for the entire character. Stag
 
 ![Mom Idle_A](flower-hat-girl.png)
 
-- Mom v012 uses the common face and body with a short perm, a knitted flower hat, round glasses and a checked blouse. Source in handmade-assets/assets/models/characters/parts/flower-hat-girl/v012 and game export in full/flower-hat-girl/v012.
-- 3,665,596 bytes, 65,628 triangles, 33,934 vertices. Two embedded pattern maps. Head and skinned Body use 21 Rig_Medium joints and both hand sockets.
+- Mom v013 uses the common face and body with a short perm, a knitted flower hat, round glasses and a checked blouse. Source in handmade-assets/assets/models/characters/parts/flower-hat-girl/v013 and game export in full/flower-hat-girl/v013.
+- 3,616,076 bytes, 63,990 triangles, 33,107 vertices. Two embedded pattern maps. Head and skinned Body use 21 Rig_Medium joints and both hand sockets.
 - Use the nine embedded clips for fitted movement and gestures. Map Idle_A, Walking_A and Running_A to idle, walk and run. Use shared clips for other motions.
 
 ## Father

@@ -213,12 +213,12 @@
       "file": "flower-hat-girl.glb",
       "preview": "flower-hat-girl.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/parts/flower-hat-girl/v012/mom.glb",
-      "source_version": "v012",
-      "bytes": 3665596,
-      "sha256": "f2a435115b10e95df129a15ae0d954972f825d63076a6aea450c52396ccc98c5",
-      "triangles": 65628,
-      "vertices": 33934,
+      "source_path": "assets/models/characters/parts/flower-hat-girl/v013/mom.glb",
+      "source_version": "v013",
+      "bytes": 3616076,
+      "sha256": "4ebef1cb2501ba426c9586d027be1e03906ec09b4c0fb32f4955ea5476ded753",
+      "triangles": 63990,
+      "vertices": 33107,
       "meshes": [
         "Cranium",
         "Iris_L",
@@ -325,7 +325,7 @@
         "licenses/License-Hunyuan3D-2.0.txt",
         "licenses/NOTICE-Hunyuan3D-2.0.txt"
       ],
-      "source_delivery_sha256": "22fe0d21564cec60b20f0afa0b0dfa85d0ae0467cc44b943cc0b88d4907760b8",
+      "source_delivery_sha256": "ad23b6ba18697763f96b1dc6950de7b019a4ecb0bf8acb2c96fad0d4dd5f78b1",
       "delivery_transform": "Common face and body, short perm, flower hat, glasses, scarf, checked blouse, trousers and shoes. Skin tone on assembly only. Retain facial morph targets and nine fitted motions.",
       "reduction": "Join compatible primitives, simplify non-morph surfaces with meshoptimizer, resample animations, deduplicate and store sparse morph data."
     },
