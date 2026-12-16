@@ -8,12 +8,12 @@
       "file": "bob-coat.glb",
       "preview": "bob-coat.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/bob-coat/v042/body.glb",
-      "source_version": "v042",
-      "bytes": 4102588,
-      "sha256": "a8552f7fc5a0175dd180d26cdc0eb4a0ba867e8c9bf0194e6cc2b6c2adfd7d29",
-      "triangles": 57591,
-      "vertices": 29291,
+      "source_path": "assets/models/characters/full/bob-coat/v043/out/body.glb",
+      "source_version": "v043",
+      "bytes": 4128440,
+      "sha256": "39c5732934bb9e16778d3d4b4869adc5a7d66a351dfed6a0956a425038603cee",
+      "triangles": 57487,
+      "vertices": 29237,
       "meshes": [
         "Cranium",
         "Iris_L",
@@ -58,14 +58,14 @@
       },
       "required_extensions": [],
       "known_limitations": [
-        "Sampled playback only. No continuous collision or performance guarantee."
+        "Sampled playback only; does not certify continuous collision or every seat/gear combination."
       ],
       "verification": {
         "gltf_validator": {
           "errors": 0,
           "warnings": 0
         },
-        "threejs": "Skeleton clone, 17 motions with embedded overrides, Idle_A preview at 0.3 seconds"
+        "threejs": "Real Meta floor/chair sit and stand clips plus seven action/regression clips, 504 pose/view samples per model; retained 21-bone rig, named equipment anchors and two embedded clips."
       },
       "notices": [
         "licenses/License-KayKit.txt",
@@ -98,8 +98,8 @@
         ],
         "grounding_reference": "bob-coat/v019"
       },
-      "source_delivery_sha256": "b8255098d1c72e949ba123bd527cc471ff4f92dd0b5fe10b0a72ba1e3af97ee1",
-      "delivery_transform": "Group outfit on Body, head on head joint, skin material, preserve two fitted motions",
+      "source_delivery_sha256": "d14174b670c98b96f7aed82cd50d07a6c7a3ccd91259a00957fd19f9e2587c78",
+      "delivery_transform": "Integrated front seam, recessed lining and refit lower-coat skin; existing Body/Head, rig, sockets and two fitted motions",
       "reduction": "Meshopt simplification for large non-morph primitives"
     },
     {

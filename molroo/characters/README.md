@@ -17,7 +17,9 @@ Character meshes, embedded textures and rigs. Shared animations are loaded separ
 
 ## Bob coat
 
-The v042 release uses a separate Head group and a skinned Body with 21 Rig_Medium joints. Use the shared library with the embedded Waving and Melee_Unarmed_Attack_Punch_A overrides. The thumbnail uses Idle_A at 0.3 seconds. The source is handmade-assets/assets/models/characters/full/bob-coat/v042/body.glb. See manifest.json for the release digest and geometry counts. Both equipment slots and the armature are retained.
+The v043 release repairs the bob-coat front seam and lower lining during floor and chair sitting. The coat front is now part of the outer shell, the purple lining sits inward and the lower cloth follows the hips and thighs without being pulled apart. The previous hair, trousers, boots, and buttons remain. The v042 version stays available by its previous immutable commit.
+
+This version keeps the separate Head group and skinned Body, 21 Rig_Medium joints, equipment anchors, and embedded Waving and Melee_Unarmed_Attack_Punch_A overrides. The thumbnail shows Idle_A at 0.3 seconds. The source and pose review are in the handmade-assets bob-coat v043 folder on the authoring computer. See manifest.json for model identity and QA limits.
 
 ## Sources and notices
 

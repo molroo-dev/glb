@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "ca4d09c2902332d513b1d50fa537e7806a66eb0e5ccb8bc4b6da0b116284a24c",
-      "bytes": 8732,
+      "sha256": "2528fe765093ed78b81b15d75264e26f4ca5308197c3995b85057c68f229b6b0",
+      "bytes": 9048,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -29,8 +29,8 @@
       }
     },
     "bob-coat.glb": {
-      "sha256": "a8552f7fc5a0175dd180d26cdc0eb4a0ba867e8c9bf0194e6cc2b6c2adfd7d29",
-      "bytes": 4102588,
+      "sha256": "39c5732934bb9e16778d3d4b4869adc5a7d66a351dfed6a0956a425038603cee",
+      "bytes": 4128440,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -38,8 +38,8 @@
       }
     },
     "bob-coat.png": {
-      "sha256": "59d19abc6ed3851e21d1b87bffa1557b5837fed838faafa815686ec2a49185eb",
-      "bytes": 76930,
+      "sha256": "bc0457c31876e41c43c2ba96c7adf3f1ebeeeaec91f63e79c9897eb9a5654afb",
+      "bytes": 76243,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -146,8 +146,8 @@
       }
     },
     "manifest.json": {
-      "sha256": "770b8a82de337540cd84f88c39357351a72aa5efa36b1e601d01ea946e4fd8f6",
-      "bytes": 21742,
+      "sha256": "e477cd9005eafe8ad14d024d6068cd8c0926cd1393a0712797c415a578fcfc4b",
+      "bytes": 21902,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
