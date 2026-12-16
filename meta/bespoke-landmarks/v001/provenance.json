@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "files": {
+    "charles-bridge.glb": {
+      "sha256": "41efb2af37be3c6dab27f9da75146245562384b807d0166a2cc00888895ac974",
+      "bytes": 3044052,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-bespoke-landmarks/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    },
+    "machu-entrance.glb": {
+      "sha256": "00119c26b590f1f6ef97f71b806bdf388cf5f35e2099fabb9eb618a236a10ac4",
+      "bytes": 18452,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-bespoke-landmarks/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    },
+    "machu-intihuatana.glb": {
+      "sha256": "ed87a562bbd4c38cd5512a83fa4f1ac71bcf7564f751b7fa83b5cc0e2a223575",
+      "bytes": 9644,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-bespoke-landmarks/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    },
+    "machu-roof.glb": {
+      "sha256": "792c67a0206c94c415862067720b44e4ba1cbb0b517399b57b6565d1f1208b35",
+      "bytes": 549184,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-bespoke-landmarks/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    },
+    "machu-sun-temple.glb": {
+      "sha256": "03f12106bc7bf952a251f8e29fd5c7fed62cab97f375ab5ae23f809053cebac1",
+      "bytes": 1120188,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-bespoke-landmarks/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    },
+    "machu-wall.glb": {
+      "sha256": "c5c5a34f59d304ebe5d1319aa93691236b457e47375bb3cd1a3ba027c9f24a51",
+      "bytes": 159164,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-bespoke-landmarks/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    },
+    "petra-treasury.glb": {
+      "sha256": "74dc537931cda695e980ac9f587c14fb6c468a800867fd4285f7a9c560e43310",
+      "bytes": 2465152,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-bespoke-landmarks/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    },
+    "prague-east-tower.glb": {
+      "sha256": "9536521915d0d6c5705f5a3e636ce795f4c9a713eeef710218f051b9a7617cc1",
+      "bytes": 705060,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-bespoke-landmarks/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    },
+    "prague-west-tower.glb": {
+      "sha256": "df91c92feb5dba95ffe06c8379dd3619edfad07d41d186dc1e550b8e53cb28cc",
+      "bytes": 717156,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-bespoke-landmarks/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    }
+  }
+}

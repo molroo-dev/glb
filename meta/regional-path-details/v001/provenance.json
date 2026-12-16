@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "files": {
+    "lanna-gate.glb": {
+      "sha256": "f44f5123b2faaa10946077d4045162e2410f42f83fd5fec3d431a46f5f9636ca",
+      "bytes": 983508,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-regional-path-details/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    },
+    "maple-overlook.glb": {
+      "sha256": "7fe8027448ce9d25265cca59899d6b783ac12b98b4ca6a52d67d2aded48e5453",
+      "bytes": 1293320,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-regional-path-details/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    },
+    "polder-bridge.glb": {
+      "sha256": "c80fc3f1319736425bba4edd343e2ea61b2075a77c26660a80f1df78dfcaebd1",
+      "bytes": 1261636,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-regional-path-details/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    }
+  }
+}

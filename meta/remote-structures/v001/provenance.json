@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "antarctica-station.glb": {
+      "sha256": "7c41a6a2b1e75fdc4f558b71a505b31acbe861c7b99be9dce3012eb9e64a0c8f",
+      "bytes": 2678420,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-remote-structures/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    },
+    "lagoon-boardwalk.glb": {
+      "sha256": "97fc2d2ac9e65e12ebfd709aa64173381e9ab6bf753b84b6332febd9e29cf724",
+      "bytes": 2971248,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/2064fa52766f483e692ac9fef45ff398ec62550a/assets/models/buildings/meta-remote-structures/v001/README.md",
+        "commit": "2064fa52766f483e692ac9fef45ff398ec62550a"
+      }
+    }
+  }
+}
