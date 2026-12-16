@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "files": {
+    "andalusia-arcade.glb": {
+      "sha256": "652dff3def707817af6bc115d6cbf7ff82caf7af2cf89f70930233e4306f3584",
+      "bytes": 505412,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "baroque-uhrturm.glb": {
+      "sha256": "3035d5f8283e805ceded2c5861f0bb3097b2926023ce5aea2a7dbc9f2d84f9ee",
+      "bytes": 822848,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "battle.glb": {
+      "sha256": "948b2bd87413d8ffb3e84785604ed4f362da9cad9ace56dcaf5bd4339a08a1fc",
+      "bytes": 343244,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "board-game.glb": {
+      "sha256": "fb1605f7381d3c47fb712f1663b7c7049915d9cbe3614687fdac18fac0c5041e",
+      "bytes": 603536,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "casino.glb": {
+      "sha256": "e17866f7cb7e467b64064b77deff18a9d1a92bef92f84ec0073680a05a0c0984",
+      "bytes": 1170100,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "cathedral.glb": {
+      "sha256": "f550c3c66aee68931d62177e7442ad18366f47612136cb4cd337f5096e9bde3b",
+      "bytes": 2622736,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "church.glb": {
+      "sha256": "99988959d4b05756e8ce063a971f1746bd51ef90cac92f19c5cdedfa3203f4f8",
+      "bytes": 721532,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "club.glb": {
+      "sha256": "a89ae7b6db130c5a04d6f7628e9fa5eaaccc5766447d46521b9e98b37b78d3c9",
+      "bytes": 678244,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "cyberia.glb": {
+      "sha256": "caec4b1777a050662484ceb242f9c67eaa95b60771350ef7910a14c1bac58609",
+      "bytes": 354852,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "earth.glb": {
+      "sha256": "212112c645f7e36793cdd87648ff4ddf7612388a4d0336a183fac28a46aa42dc",
+      "bytes": 165852,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "escape.glb": {
+      "sha256": "9717827072798eb932f954efa22d9b49a07951fb31191771cb1a967fc7c27d24",
+      "bytes": 1772768,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "flemish-boogbrug.glb": {
+      "sha256": "cccccbf5750358c0e0c3a7ba1173a9fb550412cca1f5e468dcf83f144a0bafab",
+      "bytes": 692608,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "flemish-praline.glb": {
+      "sha256": "f4c1dd8cb3373864788f47a5f7c55d7a576c63437140d83d3b014dd9477bd44e",
+      "bytes": 486516,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "forge.glb": {
+      "sha256": "e8298d0498f6b87b9e01ff019002ba9ee14d6edf12ea61ec3a8b1f57ac918453",
+      "bytes": 252864,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "franconia-turm.glb": {
+      "sha256": "1b06f34a0ae934c8c5b9b74f996bd350fec975c8f3f8a276e051a2498312452d",
+      "bytes": 824756,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "gate.glb": {
+      "sha256": "1640450672e2507db672d153566da25c5a71e8999e111bb42ee792d1d8a0cb3e",
+      "bytes": 179184,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "kiosk.glb": {
+      "sha256": "4e1dbc80430b9c6ee5bcde8eee17da3cd7b3c4dcfe5dbf3d69b3e97403d0fac9",
+      "bytes": 885260,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "midsommar-majstang.glb": {
+      "sha256": "143d7ac5af2182e4105db724231b51631ca206e896a1d738b0e85c1983c34be2",
+      "bytes": 1011492,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "oasis-gate.glb": {
+      "sha256": "6fff941d7aafeef79a6f8aece1868a1349dd22343612e68e50aa8cf84118d87f",
+      "bytes": 524476,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "oasis-stall.glb": {
+      "sha256": "770a2c9e6df70a3872149784054225d07f6cad1347c49f7e673895273bca96dc",
+      "bytes": 773584,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "pampas-ranch.glb": {
+      "sha256": "5802b0d8a9ab66c5b734433e2c5c9eeece2c2886ec45d2f949746eb19231cfa2",
+      "bytes": 1137364,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "pampas-tango.glb": {
+      "sha256": "4ead6bea6e1b92328dfd8816e830b872d348bac51e4ee60f63bf2a3e9fe4ae34",
+      "bytes": 866516,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "spoil.glb": {
+      "sha256": "ac37eff6821feda867ce200c0eea7d03648f10cf4347acf6deff3a6254cb2c89",
+      "bytes": 190268,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "stage.glb": {
+      "sha256": "28ca8030e77f4d5d5d872b79d029fec262416e0d45724616063bcac0d15af954",
+      "bytes": 1248728,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "stall.glb": {
+      "sha256": "54378f981ca968fe6123a4f557d8d65ea6cf4a6ca910e18ec0a4aa9d9e8e0701",
+      "bytes": 203348,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "trade.glb": {
+      "sha256": "9d79618b90eb3058d52e24857c1fe584656f3b7615e154a64c8a0373d2112a89",
+      "bytes": 108252,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "wedding.glb": {
+      "sha256": "4efb6410b42e8ec57cdbd1bd5b0787474e12a37a77f15da5f5c617598af97b5f",
+      "bytes": 3280660,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "winter-cathedral.glb": {
+      "sha256": "3a9dcaefe2afe1e276d27761448707cc386afe2637ba090b983de3a656ef7e98",
+      "bytes": 1334364,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "zocalo-kiosk.glb": {
+      "sha256": "5d4a1e3cb99555bd99ac40a2ba60484100e816e49439f7b987ab5daabc4edba9",
+      "bytes": 1333160,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "zocalo-stall.glb": {
+      "sha256": "a208021564dfa995569ffb1f6e419f04f02552e368c28d5d91bbb046344cd5cc",
+      "bytes": 888708,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-town-landmarks/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    }
+  }
+}

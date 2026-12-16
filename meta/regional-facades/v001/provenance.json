@@ -1,0 +1,725 @@
+{
+  "version": 1,
+  "files": {
+    "abeokuta-house.glb": {
+      "sha256": "ada204f10cc001c2bc6a4e941a4bf43008ba72df834cda905c778191cb1333e4",
+      "bytes": 1056304,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "abeokuta-shop.glb": {
+      "sha256": "5e7975c2b68d2ce620be053f1a2bf2f8ad17798788d9ce8ae64f4b5099a0e74b",
+      "bytes": 993228,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "addis-bet.glb": {
+      "sha256": "2c5cca17fc0a5cac5c11a9552d0071f3524922d1ec5eadc89ab5cccf957c9274",
+      "bytes": 981912,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "addis-suk.glb": {
+      "sha256": "ee4039ab73f513f16e5613a8cd8ac49b7ee4aa86d1239fcc91607f11a66f4bd6",
+      "bytes": 1004548,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "almaty-dukken.glb": {
+      "sha256": "9e624f3f180cb5165ad1e7fe7d9b150d5a545ae3fe543e654e88dab60ae041e1",
+      "bytes": 946444,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "almaty-uy.glb": {
+      "sha256": "684713fdcb27a55fe43f22b1c097bed46965d135d5ac73a3c17f0e2b89532b6b",
+      "bytes": 902656,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "alpine-chalet.glb": {
+      "sha256": "99f6b96aaa8f4d6df551d1d674236338b1f7f9f4b3fdc33a2a4bd7f5b9ab6422",
+      "bytes": 1933940,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "andalusia-casa.glb": {
+      "sha256": "5bd0668e6d2301e54e7eff1dc88015b39f6dc41cb00a7dfedcfd882b730df48e",
+      "bytes": 738084,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "arusha-duka.glb": {
+      "sha256": "de7efae75fbefd65849733f706376f36d0cc68950d059a31ecb563119ff2b308",
+      "bytes": 834132,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "arusha-nyumba.glb": {
+      "sha256": "ec7605fea7de8382f3433b0282b91efcff1001f3e2884865278ef03a305261a4",
+      "bytes": 945512,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "baroque-palais.glb": {
+      "sha256": "461d71b70a662c82faa2762cfeb2c6c4c2cfd93cea6030845fa857ae794420cd",
+      "bytes": 905272,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "baroque-salon.glb": {
+      "sha256": "feb852044d7ac8b15ba0bede0c03ef68da16eb16335466ad529b84ba35fecdb4",
+      "bytes": 905268,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "casco-house.glb": {
+      "sha256": "42f9b085ef6a9e86aba26853b30f2d1a8221439e8bbce53b37be2da69930a90e",
+      "bytes": 970064,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "casco-shop.glb": {
+      "sha256": "a999a06d8d956a31cd67041b202b486d2e3d5739ca5b25f314747a6ef772ea38",
+      "bytes": 1060140,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "dubai-house.glb": {
+      "sha256": "3f10eb3aea9a79ca97596cd8364829863bae5158cc9f5ada7809a516d8e50f53",
+      "bytes": 793708,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "dubai-shop.glb": {
+      "sha256": "680af8efdd11ac76aafdc3ca8ffd3e6dd73b2f0f5bdab0ce614c46d66d5c4b0c",
+      "bytes": 763172,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "fjord-brygge.glb": {
+      "sha256": "207d18bf3a54332aecd5eea9c8bc01157e90f4a6b3453b6832e499fd2fb2403b",
+      "bytes": 1420288,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "fjord-rorbu.glb": {
+      "sha256": "451c7a32fb48236d5bcd6985a2ebc55b9f33ae3a9d4c915ee6f4d47ae2b4b424",
+      "bytes": 1375500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "flemish-baksteen.glb": {
+      "sha256": "03b2b5ab3afc8ff23145a8065c1f12944db757b4bf7b858e39a668e995ae5a93",
+      "bytes": 1437668,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "flemish-trapgevel.glb": {
+      "sha256": "0def55755a8e9beb999e5a1b6099c8bcb8318901f8b4b8605418e17f2270c302",
+      "bytes": 1443432,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "franconia-fachwerk.glb": {
+      "sha256": "27b0d71e59ae36ce18d5d3416007a93bcb3c276174fcbf5f541fe34743a16aa3",
+      "bytes": 843340,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "franconia-kaufhaus.glb": {
+      "sha256": "1e86e180d2435015739dcf0b19a509fb50ed9862b84c397dea586107b647379a",
+      "bytes": 843340,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "ger-delguur.glb": {
+      "sha256": "7c1950ae9ba9ac6953b91671707d4418ba70ecb874e4400ac8c3e188137a9558",
+      "bytes": 580140,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "ger-ger.glb": {
+      "sha256": "829aa39b5b542943c8309d80d11545db08cecbe70bf461b1396176cffa192dac",
+      "bytes": 593808,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "havana-house.glb": {
+      "sha256": "510bcd9b7dccab6501daf18de3861dfc56c44ce6fad0d11e07040d4db98d550d",
+      "bytes": 954740,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "havana-shop.glb": {
+      "sha256": "bc3aee8e1792d0a8de707eddde4d0d350ebe22747e164e2d7c96278b9a46b432",
+      "bytes": 929192,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "helsinki-kauppa.glb": {
+      "sha256": "f5b1740192eb8950fd39fddb4beadb7a0a0c24db4978ddeb36e221fe747974d1",
+      "bytes": 817832,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "helsinki-talo.glb": {
+      "sha256": "f990ee1712cd2487761e65e56fc245183b4297eb69bff547ffef528afe382fa5",
+      "bytes": 801916,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "isfahan-dokkan.glb": {
+      "sha256": "31c076ddc532c9b61b2fcaa70f74e344b2073d9ec7a32c2a195a8d9dde7557bc",
+      "bytes": 632364,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "isfahan-khaneh.glb": {
+      "sha256": "c7980d215fc1b3512a556ee2a8ffd4a0af1d981de78d8d6945cf7b6e440d3791",
+      "bytes": 612276,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "kandy-house.glb": {
+      "sha256": "14cd8f3e967aa60bf59ee5f2efc82cdd15662a61fab14b8135608e001333a974",
+      "bytes": 1125788,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "kandy-shop.glb": {
+      "sha256": "909bb223c45e96beb80219a94a4948dfdc62bd914725103047e1e03d9f9531da",
+      "bytes": 1019984,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "krakow-kamienica.glb": {
+      "sha256": "8d18fe9af2a33b0cdb92c8b1280b315f62c2066ed3f9d856cb8577fdcf5e0e7b",
+      "bytes": 941876,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "krakow-sklep.glb": {
+      "sha256": "654a6e729ca45b5dc9b194b20fd3e133dab657f42605406053ad427e40e7bc73",
+      "bytes": 979276,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "kumasi-house.glb": {
+      "sha256": "94b93ece61f3c2707cb69f07117a35c03a75e70ecb17b4d1ab7bc2e4fa3cbc4e",
+      "bytes": 802224,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "kumasi-shop.glb": {
+      "sha256": "1d99efb07f947d01eda892fb725bdbd504d85a42374f4b6712f69e0372d98585",
+      "bytes": 840984,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "lahore-dukan.glb": {
+      "sha256": "102947340ddc1144b5818a7cb73c0f30c01310930120c42974cfaae7223fe899",
+      "bytes": 725808,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "lahore-haveli.glb": {
+      "sha256": "749a5473199e28ee2c8dc6a35286d067114b827ff6aa1ecc9e17405709efd505",
+      "bytes": 661512,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "lisbon-azulejo.glb": {
+      "sha256": "7ed2596e2f741804af13bfb5e6c4062cd971ccab9028bc556372c32ace59ce04",
+      "bytes": 1671004,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "loire-epicerie.glb": {
+      "sha256": "91e323a0d441d8a76d4fbee20e990e94f1323e28d6c24f9d451ce875aaf33776",
+      "bytes": 1258740,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "loire-maison.glb": {
+      "sha256": "99180526b67c39e42a07e3db6622c98906b76da5965289868287b0dffb8dec05",
+      "bytes": 1134340,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "midsommar-gard.glb": {
+      "sha256": "4085cdfe4d0037e4d3de44919fefb0e4042a0776b32860ed2c92b2942a41b64a",
+      "bytes": 1305800,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "midsommar-stuga.glb": {
+      "sha256": "48d2467ba334642f1f18380e3cd0aa6f2700c57ec71026bf88ab27c4cbd0348e",
+      "bytes": 1265096,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "nadi-house.glb": {
+      "sha256": "5278057285be99a387731659f3cec642aebc24a7ea6a59318060eef78771b81d",
+      "bytes": 945500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "nadi-shop.glb": {
+      "sha256": "14f2fe694039cb156b794f9430ffb35c71032f27a947f7eea5dab2a3743e0bc7",
+      "bytes": 973464,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "oasis-house.glb": {
+      "sha256": "c87457159e89a455be282badab56ce1d1b2302c4ef4e3a6a9a1bdfa07b8c71bb",
+      "bytes": 1432128,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "oasis-store.glb": {
+      "sha256": "947a1799067998bb3c500afde84a8f9ece81a8f1e7bc903001a02f24cdbcc314",
+      "bytes": 1480248,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "pampas-house.glb": {
+      "sha256": "074d77e3f10e4650cedcecf3c0439ed1c50f6433d2f06c3993526938787d9f92",
+      "bytes": 1850880,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "pampas-store.glb": {
+      "sha256": "3ec001d3d1d9e06e998f9b0ec67dac01eb45d251f93fb83127ca061650054484",
+      "bytes": 1806700,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "penang-house.glb": {
+      "sha256": "900b62d9e9c1e38fef8d47e5fd42f6fecd41876a308ff43f1828849f29dda33c",
+      "bytes": 1098816,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "penang-shop.glb": {
+      "sha256": "329806fcf3ba53fba212713553b0788a03a3a068e861902d431f729a1db2c5b6",
+      "bytes": 1034228,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "salento-house.glb": {
+      "sha256": "201d0e12202201ac6981bb22c4790db053054252188ca05b5a26565042810b63",
+      "bytes": 868020,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "salento-shop.glb": {
+      "sha256": "925d5bc4220e201b0dde93cb82c124076382d49cb45b1422836fade95e2689de",
+      "bytes": 1138164,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "sarchi-house.glb": {
+      "sha256": "337da3305b3f2bf862ae4e5e183f3e0dc18c3d994a6a018d0a7613b82721093e",
+      "bytes": 1023012,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "sarchi-shop.glb": {
+      "sha256": "19f4fcfbc7cb2718478a5a578e8892022e3e815f061dc9bf61ff211b6c103514",
+      "bytes": 1362268,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "savanna-house.glb": {
+      "sha256": "3e7d0155e7e6b7fd60adc0323b4dc61e7a2b6fdede21a870644e5d28a2b1e0c4",
+      "bytes": 1663916,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "savanna-store.glb": {
+      "sha256": "8c6915a22810431635677e567290073b3ab207ba68a12058fb756bcef57e48ea",
+      "bytes": 1769952,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "sidibousaid-dar.glb": {
+      "sha256": "909abeb5085ef020861d7da7d0949bd0c0691ac500ed155cbef7db26d4a4176c",
+      "bytes": 859568,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "sidibousaid-hanout.glb": {
+      "sha256": "918d2f34a3c0e06c8d6fcb6269b70a39172b8cbbe916baf9b73734d58a37ff58",
+      "bytes": 886596,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "siemreap-house.glb": {
+      "sha256": "86b635538daa849b2e6f9c26c2fc37ceed6b3dc5d3e10ee087b4d4dced4ca9a5",
+      "bytes": 1038304,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "siemreap-shop.glb": {
+      "sha256": "7783936a1995333fc4fbe04008e706f2aa31e5c7a18e875b486c478b3dad5c8a",
+      "bytes": 1074496,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "singapore-house.glb": {
+      "sha256": "1bd078e6ff152529b0d9054009418ecb5b4b2c9a43684f84cc9adc2c95fed72c",
+      "bytes": 957892,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "singapore-shop.glb": {
+      "sha256": "c6bdf334e9f5d65d473a17d65ec36718eea53c13f5590033d1981125610af5d9",
+      "bytes": 1009300,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "sulawesi-rumah.glb": {
+      "sha256": "61ff6644e2c18187bb51d933d95e7bf49958fe15df8a78d4db2c692a1bb94bfa",
+      "bytes": 1233844,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "tashkent-dokon.glb": {
+      "sha256": "43deb4bee006591937247fc2d8bf52c4937860109840d8bc6f5a7695d356e8ba",
+      "bytes": 743976,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "tashkent-hovli.glb": {
+      "sha256": "5416c27e03f643e1c6ff6993d9567ae7479b10a049d03629def28adc8a62083b",
+      "bytes": 721176,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "valpo-house.glb": {
+      "sha256": "67c07e358c776ae0ec8d75ab531262155c7813ae9581752037ea72152ae215c5",
+      "bytes": 877448,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "valpo-shop.glb": {
+      "sha256": "7f740f86948112487aee2d8dbd31c89537f6f689441e538cb32e53687e37ea1a",
+      "bytes": 883372,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "winter-house.glb": {
+      "sha256": "65597b377f74b3d880a28f70d6aac95a6e0bdc10c98d86124ae3b4ad6cffbf75",
+      "bytes": 1309720,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "winter-store.glb": {
+      "sha256": "29f88b78587166981d9eca4b578b5a42b5485cee8b96fa2342e9ced74888041c",
+      "bytes": 1337692,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "zocalo-house.glb": {
+      "sha256": "c0aac7cc58ffb2c6e740bd5a2bac8684ded5879ce012c717cceaaf647805b8e4",
+      "bytes": 1421064,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "zocalo-store.glb": {
+      "sha256": "66670ccbb814b1ad984d97dbef864bd46e3e46388335a5c08d127090cf18816d",
+      "bytes": 1534588,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-regional-facades/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    }
+  }
+}

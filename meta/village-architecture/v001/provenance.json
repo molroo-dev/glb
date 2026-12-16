@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "files": {
+    "bari.glb": {
+      "sha256": "875a21337668f8c76bafca06fbaca3a7687014c29ee6cd577b9aaa55a24a58ee",
+      "bytes": 1745428,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-village-architecture/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "dokan.glb": {
+      "sha256": "4b4b5baaec258a8505f804c31677a1b6e2de6fd248be5167e8448d4a38655b8c",
+      "bytes": 1679880,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-village-architecture/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "hangar.glb": {
+      "sha256": "4eabdee22463f4c9fa5f7ad2f70d319fd1d097642232fbd0cc48c71083686f11",
+      "bytes": 612444,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-village-architecture/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "havn.glb": {
+      "sha256": "6f1b20954c35d2528845451e2825c93bb76e8ce7863a3c085590a698df605bd5",
+      "bytes": 1067484,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-village-architecture/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "kaj.glb": {
+      "sha256": "a72643f1ac2a89f7a5e60bc126f5c2c79234c1811933a090e12644e513a381be",
+      "bytes": 1050052,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-village-architecture/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "motors.glb": {
+      "sha256": "0ffc6da06204e6b1779b7d30e41dbd27525444c926f108df89c5858b53dc29a9",
+      "bytes": 80052,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-village-architecture/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "shipyard.glb": {
+      "sha256": "97346551a9afbbd043c010cf9e03b6d27f332016492daa27bb4e773c5a87f3d5",
+      "bytes": 592440,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-village-architecture/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    },
+    "town-store.glb": {
+      "sha256": "70c85698dff2e591ccdd2ee807777a6f5c0d254c063394d5ac0004a0e5dc883d",
+      "bytes": 1447868,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "https://github.com/kisscuseme/handmade-assets/blob/0d9bd3299e81a9440519321ff1ed13597d96cfc6/assets/models/buildings/meta-village-architecture/v001/README.md",
+        "commit": "0d9bd3299e81a9440519321ff1ed13597d96cfc6"
+      }
+    }
+  }
+}
