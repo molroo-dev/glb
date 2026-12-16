@@ -107,21 +107,35 @@
       "file": "boy.glb",
       "preview": "boy.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/boy/v008/model.glb",
-      "source_version": "v008",
-      "bytes": 4102024,
-      "sha256": "ab71ff7c78361bee5a61a0e925909ea51d9a5b3b525d1f049da03d527511988b",
-      "triangles": 40444,
-      "vertices": 31089,
+      "source_path": "assets/models/characters/parts/boy/v012/boy.glb",
+      "source_version": "v012",
+      "bytes": 3215296,
+      "sha256": "e404ec7478db7cf32625fb122de9e0ece53f0bd0fc5f5e7c0d054093176e07e9",
+      "triangles": 59954,
+      "vertices": 30287,
       "meshes": [
+        "Cranium",
+        "Iris_L",
+        "Light_L_1",
+        "Lash_L",
+        "Brow_L",
+        "Iris_R",
+        "Light_R_1",
+        "Lash_R",
+        "Brow_R",
+        "Smile",
+        "Teeth",
+        "Tongue",
+        "Back",
+        "Sides",
+        "Fringe",
         "Body",
-        "Head",
-        "Neck"
+        "Joined"
       ],
       "units": "metres",
       "up_axis": "+Y",
       "forward_axis": "+Z",
-      "bind_height_m": 2.234,
+      "bind_height_m": 2.235675,
       "rig": {
         "family": "KayKit Rig_Medium",
         "skin_joints": 21,
@@ -130,7 +144,17 @@
           "handslot.r"
         ]
       },
-      "animations": [],
+      "animations": [
+        "Idle_A",
+        "Walking_A",
+        "Running_A",
+        "Crouching",
+        "Waving",
+        "Jump_Start",
+        "Jump_Idle",
+        "Jump_Land",
+        "Melee_Unarmed_Attack_Punch_A"
+      ],
       "preview_clip": "Idle_A",
       "preview_time_seconds": 0.3,
       "preview_size_px": [
@@ -138,51 +162,22 @@
         512
       ],
       "textures": {
-        "embedded_base_color_maps": 2,
-        "size_px": [
-          1024,
-          1024
-        ]
+        "embedded_base_color_maps": 0
       },
       "required_extensions": [],
       "known_limitations": [
-        "Sampled maximum edge stretch 2.911x in Running_B, diagnostic limit 3x",
-        "Minimum sampled sole height -90 mm in Walking_C; shared root-Y keys retained",
-        "Continuous collision, native-engine behavior and performance untested"
+        "Sampled poses only. Continuous collisions and all equipment combinations not tested."
       ],
       "verification": {
-        "destination_inspect": {
-          "file": "H:\\assets\\glb\\molroo\\characters\\boy.glb",
-          "command": "inspect",
-          "exit": 0,
-          "issues": [],
-          "warnings": []
-        },
-        "destination_texture_inspect": {
-          "file": "H:\\assets\\glb\\molroo\\characters\\boy.glb",
-          "command": "texture-inspect",
-          "exit": 0,
-          "issues": [],
-          "warnings": []
-        },
-        "shared_animation_binding": {
-          "clips": 17,
-          "poses": 544,
-          "sampled_vertex_comparisons": 835584,
-          "max_bone_matrix_error": 0,
-          "max_vertex_distance_m": 0,
-          "independent_instances": true,
-          "evidence": "handmade-assets/validation/molroo-characters-distribution/v020/binding-delivered.json"
-        },
-        "grounding": "Sampled minimum sole height -90 mm in Walking_C; existing root-Y retained",
-        "geometry_review": "Centered lower neck with retained user-painted atlas; 408-pose stretch maximum 2.911x in Running_B; bind, Idle_A and Crouching visually reviewed"
+        "gltf_validator": "0 errors and 0 warnings",
+        "threejs": "Local Meta Town avatar selection and sampled action playback, including floor and chair poses and basic armor/helmet. Additional four-angle fit renders."
       },
       "notices": [
         "licenses/License-KayKit.txt",
         "licenses/License-Hunyuan3D-2.0.txt",
         "licenses/NOTICE-Hunyuan3D-2.0.txt"
       ],
-      "embedded_animation_count": 0,
+      "embedded_animation_count": 9,
       "animation_library": {
         "id": "kaykit-medium",
         "file": "../animations/kaykit-medium.glb",
@@ -209,9 +204,9 @@
         ],
         "grounding_reference": "bob-coat/v019"
       },
-      "source_delivery_sha256": "dca829739596bee456c45f087cc2e8e63db8c609b1b4b357c5354ca4857c387e",
-      "delivery_transform": "Center the lower neck in the collar and retain the user-painted atlas. Keep the existing Boy rig and shared animation library.",
-      "reduction": "2026-12-05: head and body decimated to about 20,000 triangles each (handmade-assets validation/molroo-characters-distribution/v022); rig, weights, UVs, maps and shared-clip binding kept"
+      "source_delivery_sha256": "004ef0a2b8a2f34c0e8680cbe075aae5a6e8ac23d16e282ebfad7a2139665fc4",
+      "delivery_transform": "Common face and body, fitted layered hair, sweatshirt, trousers and sneakers. Skin tone on assembly only. Retain facial morph targets and nine fitted motions.",
+      "reduction": "Join compatible primitives, simplify non-morph surfaces with meshoptimizer, resample animations, deduplicate and store sparse morph data."
     },
     {
       "id": "flower-hat-girl",
