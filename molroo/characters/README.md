@@ -50,10 +50,12 @@ The component CC0 notice is not a blanket license for the entire character. Stag
 
 ## Father
 
-Father v006 removes the upper nose's dark UV patch, building on v005's nose skin tone correction. It uses separate Body and Head meshes, fitted to the shared KayKit Medium rig with 21 joints and hand sockets. The GLB contains 209,970 triangles, two embedded 1024×1024 maps, and zero embedded clips. The thumbnail renders shared Idle_A at 0.3s.
+Father v011 rebuilds the charcoal waves, color-block windbreaker and lace-up boots on the shared face and body. The side hairline reaches just above the ears and the rear sweeps lower around the nape. The v011 release is a byte-for-byte copy from the separately retained Molroo handmade authoring bundle (`Molroo-Father-v011-Final/out/father.glb`).
 
-External playback matched the recombined library across 544 sampled poses. Walking_C soles reached about 69mm below ground in samples. Full deformation quality and continuous collision are unverified.
-
+- [Model](father.glb): 10,549,984 bytes, 207,653 triangles, 112,231 vertex records. Geometry uses vertex colors; no external textures. The KayKit Rig_Medium skin keeps 21 joints and both hand sockets. `Head` and `Body` remain available for the equipment system.
+- [Selection thumbnail](father.png): 512×512, rendered from v011 in shared `Idle_A` at 0.192s.
+- The 12 embedded clips are facial expressions only. No locomotion or seating clip is bundled with the model; existing shared playback remains in place.
+- Khronos validation: zero errors and warnings. Both ears are clear. Hair and collar remained separated at 1,016 sampled poses across idle, gestures, crouch, walk and both seating cycles. This does not certify all animation times or equipment clearance.
 
 ## Long hair cardigan
 

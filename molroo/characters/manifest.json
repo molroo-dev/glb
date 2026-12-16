@@ -334,20 +334,34 @@
       "file": "father.glb",
       "preview": "father.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/father/v006/model.glb",
-      "source_version": "v006",
-      "bytes": 3821588,
-      "sha256": "9fa0e57ef597aa3ccbd8f6120591756be69130444e7ffe1c0f1690ec6d2726c2",
-      "triangles": 41992,
-      "vertices": 29784,
+      "source_path": "Molroo-Father-v011-Final/out/father.glb",
+      "source_version": "v011",
+      "bytes": 10549984,
+      "sha256": "3b82c3e2491d0ab58af8a4dbc03ba247d2562a11adbd4ff49a8e547d697b7a1f",
+      "triangles": 207653,
+      "vertices": 112231,
       "meshes": [
         "Body",
-        "Head"
+        "Cranium",
+        "Pinna_L",
+        "Iris_L",
+        "Light_L_1",
+        "Lash_L",
+        "Brow_L",
+        "Pinna_R",
+        "Iris_R",
+        "Light_R_1",
+        "Lash_R",
+        "Brow_R",
+        "Smile",
+        "Teeth",
+        "Tongue",
+        "River-turned charcoal waves"
       ],
       "units": "metres",
       "up_axis": "+Y",
       "forward_axis": "+Z",
-      "bind_height_m": 1.936,
+      "bind_height_m": 2.178,
       "rig": {
         "family": "KayKit Rig_Medium",
         "skin_joints": 21,
@@ -356,27 +370,42 @@
           "handslot.r"
         ]
       },
-      "animations": [],
+      "animations": [
+        "Rest",
+        "Grin",
+        "Laugh",
+        "Wink",
+        "Surprise",
+        "Worry",
+        "Anger",
+        "Pout",
+        "Sleep",
+        "Doubt",
+        "Ah",
+        "Blink"
+      ],
       "preview_clip": "Idle_A",
-      "preview_time_seconds": 0.3,
+      "preview_time_seconds": 0.192,
       "preview_size_px": [
         512,
         512
       ],
       "textures": {
-        "embedded_base_color_maps": 2
+        "embedded_base_color_maps": 0
       },
       "shared_animations": "../animations/kaykit-medium.glb",
       "known_limitations": [
-        "Walking_C sampled soles reach about 69mm below ground",
-        "Continuous collision and full deformation quality are unverified"
+        "Embedded clips are facial expressions only; Meta still plays shared locomotion and seating clips.",
+        "Continuous collision and equipment fit outside the sampled motion checks are unverified."
       ],
       "notices": [
         "licenses/License-KayKit.txt",
         "licenses/License-Hunyuan3D-2.0.txt",
         "licenses/NOTICE-Hunyuan3D-2.0.txt"
       ],
-      "reduction": "2026-12-05: head and body decimated to about 20,000 triangles each (handmade-assets validation/molroo-characters-distribution/v022); rig, weights, UVs, maps and shared-clip binding kept"
+      "source_delivery_sha256": "3b82c3e2491d0ab58af8a4dbc03ba247d2562a11adbd4ff49a8e547d697b7a1f",
+      "source_note": "Handmade authoring bundle retained separately by Molroo; v011 release uses its export byte-for-byte.",
+      "delivery_transform": "Shared face, body and Rig_Medium; sculpted charcoal hair with a lower nape; fitted blue, charcoal and coral windbreaker, trousers and lace-up boots. Hairline refinements do not modify outfit, face or rig."
     },
     {
       "id": "long-hair-cardigan",
