@@ -412,20 +412,34 @@
       "file": "long-hair-cardigan.glb",
       "preview": "long-hair-cardigan.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/long-hair-cardigan/v003/model.glb",
-      "source_version": "v003",
-      "bytes": 5481964,
-      "sha256": "c067ae2afdf33a387c495ce878a6d1a6849092821686c56a37abdf58bf3d573d",
-      "triangles": 39724,
-      "vertices": 28389,
+      "source_path": "Molroo-Sister-v004-Final/out/long-hair-cardigan.glb",
+      "source_version": "v004",
+      "bytes": 10461224,
+      "sha256": "deff6cdfbd3dee53fda37110744e12fae33aef8fa0d24ef15ba99e749cdf7959",
+      "triangles": 215035,
+      "vertices": 113254,
       "meshes": [
         "Body",
-        "Head"
+        "Cranium",
+        "Pinna_L",
+        "Iris_L",
+        "Light_L_1",
+        "Lash_L",
+        "Brow_L",
+        "Pinna_R",
+        "Iris_R",
+        "Light_R_1",
+        "Lash_R",
+        "Brow_R",
+        "Smile",
+        "Teeth",
+        "Tongue",
+        "Swept chestnut and sunglasses"
       ],
       "units": "metres",
       "up_axis": "+Y",
       "forward_axis": "+Z",
-      "bind_height_m": 2.047,
+      "bind_height_m": 2.246,
       "rig": {
         "family": "KayKit Rig_Medium",
         "skin_joints": 21,
@@ -434,13 +448,26 @@
           "handslot.r"
         ]
       },
-      "animations": [],
+      "animations": [
+        "Rest",
+        "Grin",
+        "Laugh",
+        "Wink",
+        "Surprise",
+        "Worry",
+        "Anger",
+        "Pout",
+        "Sleep",
+        "Doubt",
+        "Ah",
+        "Blink"
+      ],
       "preview_size_px": [
         512,
         512
       ],
       "textures": {
-        "embedded_base_color_maps": 5
+        "embedded_base_color_maps": 0
       },
       "shared_animations": "../animations/kaykit-medium.glb",
       "notices": [
@@ -448,7 +475,15 @@
         "licenses/License-Hunyuan3D-2.0.txt",
         "licenses/NOTICE-Hunyuan3D-2.0.txt"
       ],
-      "reduction": "2026-12-05: head and body decimated to about 20,000 triangles each (handmade-assets validation/molroo-characters-distribution/v022); rig, weights, UVs, maps and shared-clip binding kept"
+      "preview_clip": "Idle_A",
+      "preview_time_seconds": 0.192,
+      "source_delivery_sha256": "deff6cdfbd3dee53fda37110744e12fae33aef8fa0d24ef15ba99e749cdf7959",
+      "source_note": "Handmade authoring bundle retained separately by Molroo; release files are byte-for-byte exports.",
+      "delivery_transform": "Shared face and body; chestnut ponytail and oval sunglasses; fitted graphite knit cardigan, trousers and slides.",
+      "known_limitations": [
+        "Embedded clips are facial expressions only; Meta still uses external locomotion and seating clips.",
+        "Sampled motion and Town checks do not certify continuous intersections or armor/helmet compatibility."
+      ]
     },
     {
       "id": "astronaut",

@@ -59,9 +59,9 @@ Father v011 rebuilds the charcoal waves, color-block windbreaker and lace-up boo
 
 ## Long hair cardigan
 
-- Source: `handmade-assets/assets/models/characters/full/long-hair-cardigan/v003/model.glb`. The [distribution GLB](long-hair-cardigan.glb) removes the eight embedded clips and preserves the source meshes, skin, hand sockets and five embedded base-color textures. The [512px preview](long-hair-cardigan.png) is the source v005 three-quarter bind-pose render.
-- Three.js loaded the model and bound all tracks of the 29 clips used by Meta's shared character and battle playback. The sampled skinned vertices moved and stayed finite in each clip. The source's eight embedded clips also passed those checks before stripping.
-- Across 21 samples per shared clip, edges at least 1 mm long stretched up to 2.97× in Walking_A, 3.26× in sit_floor and 3.31× in Lie_StandUp. This sampled check leaves continuous clipping and in-scene contact unverified.
+- Sister v004 uses the unchanged shared face and body, KayKit Rig_Medium with 21 joints, and both hand sockets. It retains chestnut swept hair, a hanging ponytail and oval sunglasses, with a graphite cardigan, rounded stitch pockets, cropped trousers and cream slides.
+- [Distribution GLB](long-hair-cardigan.glb): 10,461,224 bytes, 215,035 triangles, 113,254 vertex records. Vertex colors, no external textures. [Selection thumbnail](long-hair-cardigan.png): 512×512, captured from the same model in shared `Idle_A` at 0.192 s. Both files match the separately retained handmade authoring bundle.
+- Khronos validation returned zero errors and warnings. The 12 embedded animations are facial expressions only. Representative skinned vertices were finite at 6,503 samples across 15 external clips. The hair and collar were separated by at least 69.83 mm across a separate 1,016-frame check. Local Town floor and bench seating and standing were exercised. Continuous intersection and armor/helmet fit remain unverified.
 
 ## Santa man and Santa woman
 

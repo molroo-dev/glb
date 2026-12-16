@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "df23bec1371ebe7806142e75911192750508e64be60840124a22c38ca60e96ae",
-      "bytes": 7141,
+      "sha256": "666326957b891f22ca42ffdff14f24a6285ca62fdbf729c29ba8f00486bd1b89",
+      "bytes": 7313,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -128,8 +128,8 @@
       }
     },
     "long-hair-cardigan.glb": {
-      "sha256": "c067ae2afdf33a387c495ce878a6d1a6849092821686c56a37abdf58bf3d573d",
-      "bytes": 5481964,
+      "sha256": "deff6cdfbd3dee53fda37110744e12fae33aef8fa0d24ef15ba99e749cdf7959",
+      "bytes": 10461224,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -137,8 +137,8 @@
       }
     },
     "long-hair-cardigan.png": {
-      "sha256": "d2007aea0a323ee7fced4e4a24779e6ff1edad5e7508ea2a3dbc5a62b17ca916",
-      "bytes": 243949,
+      "sha256": "9bfb3fb69f2bb8228a4de7e10dc2cbba9b64a2b828858ded964fd25c5dfef0fe",
+      "bytes": 67665,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -146,8 +146,8 @@
       }
     },
     "manifest.json": {
-      "sha256": "a948a05a8c42016c71c84d20c4ad12da72d4e354378315664f78d632b08604e1",
-      "bytes": 18387,
+      "sha256": "5fedac33fee8c350b0c95cc3a4b8c95271f9ecf3bec2e8ffa72de1b5c775602f",
+      "bytes": 19355,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
