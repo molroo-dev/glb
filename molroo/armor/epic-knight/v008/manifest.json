@@ -1,0 +1,42 @@
+{
+  "rig": "Rig_Medium",
+  "slots": [
+    "Helmet",
+    "Chest",
+    "Gloves",
+    "Pants",
+    "Boots"
+  ],
+  "files": [
+    {
+      "file": "boots.glb",
+      "sha256": "913eca8ea8ae5f3e445d4232ee7a01a452dd04681627ce446097940a040ad67f",
+      "triangles": 5080
+    },
+    {
+      "file": "chest.glb",
+      "sha256": "2dd1abb45935bb8a93c6ab48d9de2c14becd12566d6885c154f74d95a0252ec2",
+      "triangles": 8856
+    },
+    {
+      "file": "epic-knight.glb",
+      "sha256": "7a7315e02390c8ef36b42a894473e59d58b7eb94d4f67375ee9669b93d90fd4e",
+      "triangles": 40436
+    },
+    {
+      "file": "gloves.glb",
+      "sha256": "7b428795fa70a07d3dc7e28a7e461a373fc724e72d90da3bae7d4f5765ae79fd",
+      "triangles": 4144
+    },
+    {
+      "file": "helmet.glb",
+      "sha256": "bd8c8c2c47d789fd92be4d7563a5cbfe03f3e0fccbe1185b1c061df3293bb76a",
+      "triangles": 15404
+    },
+    {
+      "file": "pants.glb",
+      "sha256": "b35d4b882ed662002135ffc9bdfe8eedcc13fec2dea6ea65ce5c33bd4e590851",
+      "triangles": 6952
+    }
+  ]
+}

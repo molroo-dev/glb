@@ -1,0 +1,42 @@
+{
+  "rig": "Rig_Medium",
+  "slots": [
+    "Helmet",
+    "Chest",
+    "Gloves",
+    "Pants",
+    "Boots"
+  ],
+  "files": [
+    {
+      "file": "boots.glb",
+      "sha256": "017172e11790fb8113885d45c205443b6005fdcd7dee7f466731a38e02447d83",
+      "triangles": 5384
+    },
+    {
+      "file": "chest.glb",
+      "sha256": "711e95ec8d7a84d476ac354d8e9dea693a890837076735adb6b15492406f7118",
+      "triangles": 11280
+    },
+    {
+      "file": "gloves.glb",
+      "sha256": "f433f0c749aa4ffbcde7f777094cdce4f6eb7b0b411d392e7b3e23a731f4550b",
+      "triangles": 5384
+    },
+    {
+      "file": "helmet.glb",
+      "sha256": "5349d3b99ff946c1200f54c0f9ea05ab97327b9a99e61a989fb91563d8d3af59",
+      "triangles": 11604
+    },
+    {
+      "file": "pants.glb",
+      "sha256": "61c2ca4f8f109629c19bed105b5cbeb38b8c9a93ea93046adb15ac5be72dd389",
+      "triangles": 7564
+    },
+    {
+      "file": "rare-knight.glb",
+      "sha256": "d48a08e0fb5054c0cd0a632b4da3aaaba0533ade0ca7ef4aa637fdb8464dc0bf",
+      "triangles": 41216
+    }
+  ]
+}
