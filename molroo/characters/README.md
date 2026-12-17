@@ -36,8 +36,8 @@ The component CC0 notice is not a blanket license for the entire character. Stag
 
 ![Boy Idle_A](boy.png)
 
-- v012 uses the shared mannequin, custom chestnut waves, sweatshirt, trousers and sneakers. Source in handmade-assets/assets/models/characters/parts/boy/v012 and game export in full/boy/v012.
-- 3,215,296 bytes, 59,954 triangles, 30,287 vertices. Separate Head and skinned Body with 21 Rig_Medium joints and both hand sockets. The 512px preview shows Idle_A at 0.3s.
+- v015 closes four visible recesses above the brow and around the temples and crown, retaining the chestnut hair flow, shared face and body, and clothing. Source in handmade-assets/assets/models/characters/parts/boy/v015; game export and QA in full/boy/v015.
+- 4,029,320 bytes, 94,198 triangles, 47,240 vertices. Separate Head and skinned Body with 21 Rig_Medium joints and both hand sockets. The 512px preview shows Idle_A at 0.3s.
 - Prefer the nine embedded clips listed in manifest.json for this model. Meta maps Idle_A, Walking_A and Running_A to idle, walk and run. Other motions use shared clips. The old painted Boy and its runtime weight correction belong to the previous release.
 
 ## Flower hat girl

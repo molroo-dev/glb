@@ -107,12 +107,12 @@
       "file": "boy.glb",
       "preview": "boy.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/parts/boy/v012/boy.glb",
-      "source_version": "v012",
-      "bytes": 3215296,
-      "sha256": "e404ec7478db7cf32625fb122de9e0ece53f0bd0fc5f5e7c0d054093176e07e9",
-      "triangles": 59954,
-      "vertices": 30287,
+      "source_path": "assets/models/characters/full/boy/v015/boy.glb",
+      "source_version": "v015",
+      "bytes": 4029320,
+      "sha256": "b9a7906dd00c2f8a5f935b6c47121c18c9ef88791606eb6b3aad4e05b989bad4",
+      "triangles": 94198,
+      "vertices": 47240,
       "meshes": [
         "Cranium",
         "Iris_L",
@@ -126,9 +126,7 @@
         "Smile",
         "Teeth",
         "Tongue",
-        "Back",
-        "Sides",
-        "Fringe",
+        "Hair",
         "Body",
         "Joined"
       ],
@@ -166,11 +164,12 @@
       },
       "required_extensions": [],
       "known_limitations": [
-        "Sampled poses only. Continuous collisions and all equipment combinations not tested."
+        "Sampled poses only; continuous motion and all equipment combinations not tested.",
+        "Source Maker game-high remains non-passing on inherited outfit deformation, existing mesh quality flags, and bounded intersection comparison."
       ],
       "verification": {
         "gltf_validator": "0 errors and 0 warnings",
-        "threejs": "Local Meta Town avatar selection and sampled action playback, including floor and chair poses and basic armor/helmet. Additional four-angle fit renders."
+        "threejs": "Matched nine view angles and 1,066 samples across 11 clips for collar clearance; unchanged face, body, rig and embedded clips; separate Blender intersection test found no hair-to-ear crossings."
       },
       "notices": [
         "licenses/License-KayKit.txt",
@@ -204,9 +203,9 @@
         ],
         "grounding_reference": "bob-coat/v019"
       },
-      "source_delivery_sha256": "004ef0a2b8a2f34c0e8680cbe075aae5a6e8ac23d16e282ebfad7a2139665fc4",
-      "delivery_transform": "Common face and body, fitted layered hair, sweatshirt, trousers and sneakers. Skin tone on assembly only. Retain facial morph targets and nine fitted motions.",
-      "reduction": "Join compatible primitives, simplify non-morph surfaces with meshoptimizer, resample animations, deduplicate and store sparse morph data."
+      "source_delivery_sha256": "a6e79a614d0b0062a0a503accc5510936f01e7ce2b38a69076ae9a9cb2c8e520",
+      "delivery_transform": "Local crown and temple surface repair; unchanged face, outfit, rig and animation.",
+      "reduction": "Meshopt simplification for large non-morph primitives; closed hair surface checked after simplification."
     },
     {
       "id": "flower-hat-girl",

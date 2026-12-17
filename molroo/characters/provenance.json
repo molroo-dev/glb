@@ -2,8 +2,8 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "666326957b891f22ca42ffdff14f24a6285ca62fdbf729c29ba8f00486bd1b89",
-      "bytes": 7313,
+      "sha256": "795ddfca2970d087e6afebf99510de61eb0e163b3365b04e75ebb09a34baa383",
+      "bytes": 7380,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -47,8 +47,8 @@
       }
     },
     "boy.glb": {
-      "sha256": "e404ec7478db7cf32625fb122de9e0ece53f0bd0fc5f5e7c0d054093176e07e9",
-      "bytes": 3215296,
+      "sha256": "b9a7906dd00c2f8a5f935b6c47121c18c9ef88791606eb6b3aad4e05b989bad4",
+      "bytes": 4029320,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -56,8 +56,8 @@
       }
     },
     "boy.png": {
-      "sha256": "83bd54e9bff6cad86ce7a30d3bdd450fa3f84d406e6d357d79af615c0ea5b9a2",
-      "bytes": 76861,
+      "sha256": "499981d70acf58025c10ad598364a15aefe1758d63bc96cad4eced15d6ae049b",
+      "bytes": 73910,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
