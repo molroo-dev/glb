@@ -1,0 +1,266 @@
+{
+  "rig": "Rig_Medium",
+  "status": "review",
+  "files": [
+    {
+      "file": "cat/boots.glb",
+      "sha256": "51dc50dd3e0391d3e6440f9aa926e89d570740dd2035852011c118b93864373d",
+      "triangles": 4428,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 2144
+      }
+    },
+    {
+      "file": "cat/chest.glb",
+      "sha256": "2a9d2d839fec4a23923b9e048a9d652cd5898994254cadc477679456cca15ef7",
+      "triangles": 6850,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 2870
+      }
+    },
+    {
+      "file": "cat/gloves.glb",
+      "sha256": "7b1ed08e7978df6b1e9107b7ff987234bd4fe86c8f6619c5deafd424ae6953f4",
+      "triangles": 3528,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 1163
+      }
+    },
+    {
+      "file": "cat/helmet.glb",
+      "sha256": "257f4d3584875b8539978903226fad124336823d7b9f492a6e63eaede46ccaca",
+      "triangles": 6134,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 2470
+      }
+    },
+    {
+      "file": "cat/pants.glb",
+      "sha256": "0643211c9df5fa01873ffc3e4cf6f6a9da8b23521a5d7dedeec3fb3fd66b6e26",
+      "triangles": 3392,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 1560
+      }
+    },
+    {
+      "file": "fox/boots.glb",
+      "sha256": "59a6935fc9e0de95f6805062ee399bd35c4a74af95e0b07f8c9120db32f94042",
+      "triangles": 3384,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 1644
+      }
+    },
+    {
+      "file": "fox/chest.glb",
+      "sha256": "21b45b3e8979a10223cf685b7433a5e350b41561c804aef035c92c114d08fb07",
+      "triangles": 6698,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 3450
+      }
+    },
+    {
+      "file": "fox/gloves.glb",
+      "sha256": "2011838e56aa96d315ffd8306d1ae6f38c5edb34b90019067715fa8816735e10",
+      "triangles": 3764,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 1174
+      }
+    },
+    {
+      "file": "fox/helmet.glb",
+      "sha256": "5977099c1d5e85cf7f569d008a0f06df666a9c973b12f4ef65184847169214b9",
+      "triangles": 7468,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 3262
+      }
+    },
+    {
+      "file": "fox/pants.glb",
+      "sha256": "c811628097ed4a2f9065b07cf85ca21a6d41abb7a0b9d558a47da0b5b0cb8dd3",
+      "triangles": 2100,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 770
+      }
+    },
+    {
+      "file": "phoenix/boots.glb",
+      "sha256": "f7c63185b3be972b9fa6eaaf4ea7e25dde77c73cca6c6e751e912de73c849542",
+      "triangles": 4436,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 2329
+      }
+    },
+    {
+      "file": "phoenix/chest.glb",
+      "sha256": "fef4e3e5ac9b58a2897e4f27aec119535819a20629202b11710c638e5e547338",
+      "triangles": 11236,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 6587
+      }
+    },
+    {
+      "file": "phoenix/gloves.glb",
+      "sha256": "5fc08bbd877dba41b47e561cea662c6d3a0d34b3e67eedcf458585e4242fe6c8",
+      "triangles": 4328,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 1740
+      }
+    },
+    {
+      "file": "phoenix/helmet.glb",
+      "sha256": "d90e49520727e019268dd3afcff2cf3850628c63d29942f1f4f08f8b1d69520d",
+      "triangles": 8834,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 4048
+      }
+    },
+    {
+      "file": "phoenix/pants.glb",
+      "sha256": "1e99c2fcbadc404847e07db14fca576fa1b7046741ed25f7e92205945d3687d6",
+      "triangles": 3184,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 1534
+      }
+    },
+    {
+      "file": "squirrel/boots.glb",
+      "sha256": "e98afc21af9914b78e30b980bf242675b478370740f9257ba04e58d04f8906d8",
+      "triangles": 4364,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 2142
+      }
+    },
+    {
+      "file": "squirrel/chest.glb",
+      "sha256": "8569ed263586b74739f03530dddb8f43e581aea0bb989862cb9cb607444691b0",
+      "triangles": 6964,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 3069
+      }
+    },
+    {
+      "file": "squirrel/gloves.glb",
+      "sha256": "88b71362bcdc8e52a096871e37413b0e691d206bf9c149df4e4e6aefbc1d7838",
+      "triangles": 3176,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 1091
+      }
+    },
+    {
+      "file": "squirrel/helmet.glb",
+      "sha256": "497ecc16ddc4c9ec7ec25f4e7fb8dd4de3d3713699feab9d12958b0e64f0d085",
+      "triangles": 9860,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 3374
+      }
+    },
+    {
+      "file": "squirrel/pants.glb",
+      "sha256": "2216ee0105ef9569975e845de2e730a1d12224ea0d79d37356893b39aaec2891",
+      "triangles": 3064,
+      "quality": {
+        "degenerate": 0,
+        "duplicate": 0,
+        "nonManifold": 0,
+        "winding": 0,
+        "inward": 0,
+        "intersection": 1325
+      }
+    }
+  ]
+}
