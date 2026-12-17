@@ -10,13 +10,13 @@
   "files": [
     {
       "file": "silver-knight.glb",
-      "sha256": "44ce8ab44572f10db8ddd7c7ab1e95546bcbf1a17e54e20a8163e6fbffe4e528",
-      "triangles": 15904
+      "sha256": "6d93c94f8ac54e5304eb99bea6908206191e688d7f746d3f5dab5af2d3a92dbc",
+      "triangles": 17456
     },
     {
       "file": "helmet.glb",
-      "sha256": "8c8fb0f557401051e74446f6afb32d800e6cd5efcbcd8eea01a3eef78b9b5b37",
-      "triangles": 3904
+      "sha256": "090658b38992d0d67bc5de2b0fcab4bf872d558122662b60e14e02ce0ca08701",
+      "triangles": 5456
     },
     {
       "file": "chest.glb",
