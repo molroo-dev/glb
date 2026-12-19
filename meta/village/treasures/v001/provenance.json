@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "longship.glb": {
+      "sha256": "bb7596c6dcf87ec44bd8a402a190561045f46519d47c6a08736ef375a4ab3782",
+      "bytes": 449704,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v001/README.md",
+        "commit": "5c810a293414fa4c3d70b66a074c40a8ec6e4893"
+      }
+    },
+    "perfume.glb": {
+      "sha256": "d8db4afc523c2ab246f611e0c641e474ae4999dee5b71e9329b98ace57365bd4",
+      "bytes": 87440,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v001/README.md",
+        "commit": "5c810a293414fa4c3d70b66a074c40a8ec6e4893"
+      }
+    },
+    "rickshaw.glb": {
+      "sha256": "0bcec8a08905659d02f84dccf3b53fca387b31892030c2e3d4373ee9367af530",
+      "bytes": 141772,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v001/README.md",
+        "commit": "5c810a293414fa4c3d70b66a074c40a8ec6e4893"
+      }
+    },
+    "safari.glb": {
+      "sha256": "aae4aee3bc194b0a0911637437114db7c16e483885e1078bc25a6560a76f92eb",
+      "bytes": 709964,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v001/README.md",
+        "commit": "5c810a293414fa4c3d70b66a074c40a8ec6e4893"
+      }
+    }
+  }
+}
