@@ -1,0 +1,405 @@
+{
+  "version": 1,
+  "files": {
+    "adire.glb": {
+      "sha256": "fae8a67b7da092761218b14303b92dbc94b3146bdd289b2fd25d18d11430a19d",
+      "bytes": 447168,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "amber.glb": {
+      "sha256": "54099c5ee5f6c1493d3d9942d050a3a3796e02ac318ea7c075c86bbd371764ec",
+      "bytes": 268000,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "andes.glb": {
+      "sha256": "c40b8475b290a2589a5e10472c9067edee2e834eb3b1c2767d51ce43679fc0bf",
+      "bytes": 887992,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "azure.glb": {
+      "sha256": "530b346e0947720baca897abba8087abd5e3888fd123bdd93fc042037652be82",
+      "bytes": 593772,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "bell.glb": {
+      "sha256": "7b536dd1fc72d4dea60881e9b2d4bd75374d62eb706d2bd4ccc56a7db0edef99",
+      "bytes": 166360,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "canal.glb": {
+      "sha256": "d108bf35567a8acd19135d041260c1aebcf4b06dd5460e49d7859422d44e0fc0",
+      "bytes": 440068,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "carpet.glb": {
+      "sha256": "44ec6e35624cf458615e6c0ae0533c63da055983a8c9681e43f05c2873a662fa",
+      "bytes": 206672,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "coffee.glb": {
+      "sha256": "8b5ebac0a58fe92421813d17663ab6c72352fb49b5654cb66897cb922115dc04",
+      "bytes": 911344,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "crown.glb": {
+      "sha256": "09c723960e8bc3ec8063828dfbf168116cce88e24dc96c70f6303875b92f274d",
+      "bytes": 277192,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "cup.glb": {
+      "sha256": "0c3d8ffd9178ac01b09202a1947bb354ed62297ef94692d1c66a0d637a78f229",
+      "bytes": 234048,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "eagle.glb": {
+      "sha256": "d2e7e7ba03033ed64b86ebbd5f86555113b49dc9a8599ec99b20cf38b6ab21d5",
+      "bytes": 984712,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "emir.glb": {
+      "sha256": "d6e33178de5f4a8d8927edbac852a3fe7efdecb9b704de723a199f553639aa9a",
+      "bytes": 846320,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "explorer.glb": {
+      "sha256": "f974a7ad884d800ebea775aa0c732c93f0c1a0e4b7da8908a2fa610659d758ea",
+      "bytes": 700736,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "fan.glb": {
+      "sha256": "98dd21b44313f5f844ca05175e2d49b92e61a50a44a9fcfc8e91103214918b27",
+      "bytes": 675424,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "fiesta.glb": {
+      "sha256": "2b07deb6c1d336ab07f3da351d4efd1f8a9753b6cc77717ce5d60bfbb7591ead",
+      "bytes": 935636,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "freight.glb": {
+      "sha256": "5b4fa3c626fd8aca1607c423b5653556e29d3051ff580211565023c9de3ac20a",
+      "bytes": 653292,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "havana.glb": {
+      "sha256": "b99f734c5f194b6915b6afe5debf7db1d2ce00bd6eae97b81954b8aa4b0d416a",
+      "bytes": 804432,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "lahore.glb": {
+      "sha256": "cb4c9736748bad14b38faa8471678af3ac999eb995ea38fcafda680bb09af9b7",
+      "bytes": 1012216,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "lamp.glb": {
+      "sha256": "b3c468df5588d426d42cf98a666c86ae4ebcf1317ec27610f1a90b842ece89de",
+      "bytes": 193292,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "longship.glb": {
+      "sha256": "62356bb9a3961df6de7d207a434bca4150e3195f79e4f5c77380333d96ccb448",
+      "bytes": 626944,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "mask.glb": {
+      "sha256": "b38e9826fc0504814fab59831dd7c97c5624e7df439ef148b031546edda04323",
+      "bytes": 329880,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "neon.glb": {
+      "sha256": "c72c24e74e947c4b9b35bb714caf0983f49001c1bb20c798af9e5ebd6107667c",
+      "bytes": 353704,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "orchid.glb": {
+      "sha256": "7da7d5e8ea5c023f9cb7d2638ca31ef02d73b5bab115484f4f13093bb3234408",
+      "bytes": 309780,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "outrigger.glb": {
+      "sha256": "e3e1a0dbfd6f6f61971468ebee5e85fe29b20644fd6843c7c2a3915d9ccdfa88",
+      "bytes": 558576,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "perfume.glb": {
+      "sha256": "d657d41628a54b76fffa7a35e40b5728247265dadcddfbd0b4ea1e6be288da43",
+      "bytes": 325560,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "pinisi.glb": {
+      "sha256": "7a5b520dd521150bf43ee09e1b208e6c5fa7ff5c47ad7c34c3adb3e961eee423",
+      "bytes": 784900,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "rickshaw.glb": {
+      "sha256": "fa1c2716abbd8f7968e48e1e4493b424ec97874778e017926ed1f36a30fa3297",
+      "bytes": 431004,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "safari.glb": {
+      "sha256": "ac00d4b9c04732adc820c4f5cb40096effa044fc24357908bf2b74abc684fe42",
+      "bytes": 833816,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "sarchi.glb": {
+      "sha256": "4fa904d6ad8e57452ddcd02fb10be32c58fb9330bb518436dd2599f73e959851",
+      "bytes": 412400,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "ski.glb": {
+      "sha256": "126176a0377b706f283f422cf5fc7d2d82a09685aa5b6eeed5626b8140a66639",
+      "bytes": 689280,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "snowcape.glb": {
+      "sha256": "517e8d382c9df24c3968197a3df768f24eda850ecbb60fa5a661127a250eb8c1",
+      "bytes": 862268,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "steppe.glb": {
+      "sha256": "03d90ee9fb587680bd9ee7543c89e9e3d27585abe3fb44b211c539a952193470",
+      "bytes": 988656,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "sunset.glb": {
+      "sha256": "84e7a27792fd1af580e2a981c23b62303259c2a529df8d832b31332d25c88b68",
+      "bytes": 885116,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "tango.glb": {
+      "sha256": "45efc87f0c4254d751d1a540725da4c7a8ca8c6a206968c48e1fd06cd721fe43",
+      "bytes": 657936,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "tuk.glb": {
+      "sha256": "5d89c7ab707f3eeda4f4eea46a392dacf4690c17b8bc61944242e186b8463438",
+      "bytes": 402452,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "turban.glb": {
+      "sha256": "6c4977187bafe9dbfd58fd101589d6ff9deac83633d375ae294eb792db9ed4ad",
+      "bytes": 489408,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "violin.glb": {
+      "sha256": "9bee9a68b54427f3405d7d9bb0c3a4b9daf38d671e6810d35574fe61ceb5f66e",
+      "bytes": 194696,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "watch.glb": {
+      "sha256": "7ccdb1cf9ffbd59d02fa417e4467ec3f2787fcf72bb844baee5ef3a29a43d70a",
+      "bytes": 369544,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "wreath.glb": {
+      "sha256": "792463e89162be75e97e88f337045a3161e69a83b9162b121a9e7e3dfa9d0c80",
+      "bytes": 680000,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    },
+    "yacht.glb": {
+      "sha256": "890b85bd3ccaf7864a821451f41a903ff552d7f007c44cc81a577dfef437b063",
+      "bytes": 519868,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/village-treasures/v004/README.md",
+        "commit": "9bddd8aee52c4170f9277ba847862bcd2984b1e0"
+      }
+    }
+  }
+}
