@@ -980,6 +980,36 @@
         "record": "assets/models/buildings/earth-halt/v001/README.md",
         "commit": "77b1617ba59a4e549307c814f206f3314ab115c0"
       }
+    },
+    "palm-v001.glb": {
+      "sha256": "af734aa68583a4a66b09a40dbaecc2bda156a8ce0da82e491a582cbbdc57caad",
+      "bytes": 133544,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/earth-hamlets/v001/README.md",
+        "commit": "24bdff668e9a59f9f3f41330e1cd3d5b0d12a032"
+      }
+    },
+    "arcade-v001.glb": {
+      "sha256": "77dade100238ce495be9d5938feda71077adea1764779ff20f1aef150a84ff73",
+      "bytes": 154896,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/earth-hamlets/v001/README.md",
+        "commit": "24bdff668e9a59f9f3f41330e1cd3d5b0d12a032"
+      }
+    },
+    "gable-v001.glb": {
+      "sha256": "4bfaba47da2527042e342cfdcd10514d4ddcb4b543e627bfd0a0a8059d7221cd",
+      "bytes": 127700,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/earth-hamlets/v001/README.md",
+        "commit": "24bdff668e9a59f9f3f41330e1cd3d5b0d12a032"
+      }
     }
   }
 }
