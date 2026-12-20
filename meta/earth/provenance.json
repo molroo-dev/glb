@@ -970,6 +970,16 @@
         "record": "assets/models/vehicles/meta-ships/v004",
         "commit": "32faa596ea5a41c1e325e42b3b804bbf629a28c7"
       }
+    },
+    "earth-halt-v001.glb": {
+      "sha256": "ff74ff811288189da1813418c6fbc34a150173277a5d0997d2c3c6c87a519660",
+      "bytes": 517856,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/earth-halt/v001/README.md",
+        "commit": "77b1617ba59a4e549307c814f206f3314ab115c0"
+      }
     }
   }
 }
