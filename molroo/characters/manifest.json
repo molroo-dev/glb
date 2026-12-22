@@ -489,12 +489,12 @@
       "file": "astronaut.glb",
       "preview": "astronaut.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/astronaut/v001/model.glb",
-      "source_version": "v001",
-      "bytes": 7724356,
-      "sha256": "5e4b366a4d246ba0f17464b2210eeaba8409d372abadcf487249c97f9e39364d",
-      "triangles": 99982,
-      "vertices": 65514,
+      "source_path": "assets/models/characters/full/astronaut/v002/out/astronaut.glb",
+      "source_version": "v002",
+      "bytes": 3368972,
+      "sha256": "5643b727ed3987c14ff98411be1d1321e56f4411370f710a87076713a1201722",
+      "triangles": 90936,
+      "vertices": 51999,
       "meshes": [
         "Mesh_0"
       ],
@@ -516,11 +516,11 @@
         700
       ],
       "textures": {
-        "embedded_base_color_maps": 1,
-        "embedded_maps": 3,
+        "embedded_base_color_maps": 0,
+        "embedded_maps": 1,
         "size_px": [
-          1024,
-          1024
+          256,
+          256
         ]
       },
       "shared_animations": "../animations/kaykit-medium.glb",

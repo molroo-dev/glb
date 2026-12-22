@@ -11,21 +11,23 @@
       }
     },
     "astronaut.glb": {
-      "sha256": "5e4b366a4d246ba0f17464b2210eeaba8409d372abadcf487249c97f9e39364d",
-      "bytes": 7724356,
+      "sha256": "5643b727ed3987c14ff98411be1d1321e56f4411370f710a87076713a1201722",
+      "bytes": 3368972,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
-        "record": "./README.md"
+        "record": "assets/models/characters/full/astronaut/v002/README.md",
+        "commit": "b537db4731b774f1285d1b785f666bb5783023e7"
       }
     },
     "astronaut.png": {
-      "sha256": "84d8ee577b19631f2fc557ca1b88d7cbcbccce5d313374a954623170e6453bf1",
-      "bytes": 407345,
+      "sha256": "ba634bc987f81d1cb6506114bfdcc2a1b00024cf3e19fa655e0835f08a962599",
+      "bytes": 244594,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
-        "record": "./README.md"
+        "record": "assets/models/characters/full/astronaut/v002/README.md",
+        "commit": "b537db4731b774f1285d1b785f666bb5783023e7"
       }
     },
     "bob-coat.glb": {
@@ -146,12 +148,13 @@
       }
     },
     "manifest.json": {
-      "sha256": "5fedac33fee8c350b0c95cc3a4b8c95271f9ecf3bec2e8ffa72de1b5c775602f",
-      "bytes": 19355,
+      "sha256": "b04f4a33afb07801ae155dc3254d03b16d46fd0d20e704d0f765e9443bf777df",
+      "bytes": 19405,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
-        "record": "./README.md"
+        "record": "./README.md",
+        "commit": "b537db4731b774f1285d1b785f666bb5783023e7"
       }
     },
     "santa-man.glb": {
