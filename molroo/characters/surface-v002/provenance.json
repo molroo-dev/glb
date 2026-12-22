@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "bf1750156942ead5f1473711fa06163b276aa6900042e7688782bae1df78066f",
+      "bytes": 522,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v002/README.md",
+        "commit": "2cd20003de761573044fe71650e37049f4a66d2b"
+      }
+    },
+    "bob-coat.glb": {
+      "sha256": "0d2f338c0524d91955e10a7c600a62d11efb8caa00438f4affddc6c25358269c",
+      "bytes": 6312408,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v002/README.md",
+        "commit": "2cd20003de761573044fe71650e37049f4a66d2b"
+      }
+    },
+    "bob-coat.png": {
+      "sha256": "1af9b0454a1ac63ca85a56ef79fa3d7c9004d9db8197d1dfcdc5df9f99a37d3e",
+      "bytes": 121044,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v002/README.md",
+        "commit": "2cd20003de761573044fe71650e37049f4a66d2b"
+      }
+    },
+    "boy.glb": {
+      "sha256": "8aad209b2cb5df03b77c2ebbe5f30359d86641b59fb29e759df679ab2bfda145",
+      "bytes": 4933316,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v002/README.md",
+        "commit": "2cd20003de761573044fe71650e37049f4a66d2b"
+      }
+    },
+    "boy.png": {
+      "sha256": "1c04d3d0a58039ba8bd1c321d44694838e6264bf00ec6d89f8439d826d2bb584",
+      "bytes": 102475,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v002/README.md",
+        "commit": "2cd20003de761573044fe71650e37049f4a66d2b"
+      }
+    },
+    "father.glb": {
+      "sha256": "944fee618af2efe6618b14a3648240b749ff9abb56238abf955cf1e866a676fc",
+      "bytes": 7268832,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v002/README.md",
+        "commit": "2cd20003de761573044fe71650e37049f4a66d2b"
+      }
+    },
+    "father.png": {
+      "sha256": "3e158a389a2c9b9b9bac534f05145d250dcf8d283b9be710beb6459bda13821c",
+      "bytes": 94807,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v002/README.md",
+        "commit": "2cd20003de761573044fe71650e37049f4a66d2b"
+      }
+    },
+    "flower-hat-girl.glb": {
+      "sha256": "c2f3abeb07562ce13a2804ee65834b5c1366b26eed1954805b46b52907cdd581",
+      "bytes": 5826496,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v002/README.md",
+        "commit": "2cd20003de761573044fe71650e37049f4a66d2b"
+      }
+    },
+    "flower-hat-girl.png": {
+      "sha256": "59c83f191d4777f9bc13d536226cbe417fb223644eb0e30000bb3d1af221c184",
+      "bytes": 116364,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v002/README.md",
+        "commit": "2cd20003de761573044fe71650e37049f4a66d2b"
+      }
+    },
+    "long-hair-cardigan.glb": {
+      "sha256": "21ab5f8fd049bb31aa81bd9c14e78a7083cd14edc2d90f42f1c1adcea4a6614c",
+      "bytes": 7535356,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v002/README.md",
+        "commit": "2cd20003de761573044fe71650e37049f4a66d2b"
+      }
+    },
+    "long-hair-cardigan.png": {
+      "sha256": "63f457c10e6c2033e5d8e25aa55e5826ad7dea240b71d9567ff09347fc17a30c",
+      "bytes": 99107,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v002/README.md",
+        "commit": "2cd20003de761573044fe71650e37049f4a66d2b"
+      }
+    }
+  }
+}
