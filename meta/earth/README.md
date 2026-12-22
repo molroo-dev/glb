@@ -29,3 +29,5 @@ meta 저장소 `node scripts/earth.mjs <signboard|flagpole|boat>` → 3d-maker `
 `pirate-caravel.glb` (1.2 MB), `pirate-galley.glb` (1.2 MB), `pirate-galleon.glb` (1.5 MB) (added 2026-12-06): 해상 전투 해적선. 뱃머리 +z, 수면 y 0, 전장 9 / 12 / 15 m, 돛대 끝 7.3 / 8.0 / 11.7 m. 갤리선 양옆 노는 Blender 보강. 원본·검증은 handmade-assets `assets/models/vehicles/meta-ships/v002/`. WebP 텍스처 + gltfpack `-cc -kn`(Meshopt).
 
 `rail-train-v002.glb`, `rail-coach-v002.glb`, `earth-halt-v002.glb` (added 2026-12-22): 동화풍으로 다시 만든 세계 철도 기관차·객차와 간이역. 피벗 이름과 위치, 궤간, 연결 길이는 이전 파일과 같다. KHR_mesh_quantization(법선·UV)과 WebP 텍스처를 쓴다. 원본은 handmade-assets `vehicles/earth-train/v002`, `vehicles/earth-coach/v002`, `buildings/earth-halt/v002`. 이전 `rail-train.glb`, `rail-coach.glb`, `earth-halt-v001.glb`는 고정 URL 호환용으로 남긴다.
+
+`palm-v003.glb`, `arcade-v003.glb`, `arcade-hall-v003.glb`, `gable-v003.glb`, `gable-hall-v003.glb` (added 2026-12-22): 동화풍으로 다시 만든 지역 진입점 마을 건물. 기준점·벽·층 높이는 v002와 같고 기초 밑면은 y=-.3이다. 재질 `Tint`는 앱이 마을별 지붕·회벽 색을 곱하는 부분이다. EXT_meshopt_compression(정점 코덱 v0), KHR_mesh_quantization, EXT_texture_webp가 필요하다. 커밋 `b6a88f4b`의 같은 이름 파일은 앱 디코더가 읽지 못하는 코덱 v1이므로 쓰지 않는다.
