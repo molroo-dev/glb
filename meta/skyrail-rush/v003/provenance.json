@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "car.glb": {
+      "sha256": "066d11945244287087ec341420243c236aa660577e0336cc731daaa3ec8b3771",
+      "bytes": 1048808,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/skyrail-rush/v003",
+        "commit": "3f761437c301d858b22691328b0538b5094dc9de"
+      }
+    },
+    "rail.glb": {
+      "sha256": "de8212ef6d91780999b270e581f3d180e28ca137e4f9bedf3c657bfce81946ab",
+      "bytes": 1871872,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/skyrail-rush/v003",
+        "commit": "3f761437c301d858b22691328b0538b5094dc9de"
+      }
+    },
+    "road.glb": {
+      "sha256": "279efd801580b2f53351a1adbaec0d67cc22296e0b89742d5de38a4c64df8b3b",
+      "bytes": 1101164,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/skyrail-rush/v003",
+        "commit": "3f761437c301d858b22691328b0538b5094dc9de"
+      }
+    },
+    "rock.glb": {
+      "sha256": "09d1afeb8bc95b932965654224aa29b707e1f6501d7dbf0249c69c84c6a888e6",
+      "bytes": 2233584,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/skyrail-rush/v003",
+        "commit": "3f761437c301d858b22691328b0538b5094dc9de"
+      }
+    }
+  }
+}
