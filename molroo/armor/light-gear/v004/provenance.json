@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "files": {
+    "cat/boots.glb": {
+      "sha256": "82ac61f839a23437da4d3905019492be16a3850da93a313474e73705f59d8c60",
+      "bytes": 489968,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "cat/chest.glb": {
+      "sha256": "ae5f1585be03148f84509c08339a74b9b5e2e39fd235dc2768cf09831a50e10d",
+      "bytes": 814976,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "cat/gloves.glb": {
+      "sha256": "719d1b8b72eef87d577be0f486a206820ffa3d597353dcc56a24b0f9915228af",
+      "bytes": 416556,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "cat/helmet.glb": {
+      "sha256": "537500a9289c554129fe73aa4799a0c4f2ba532bb3dd1d10975cdce6940cad99",
+      "bytes": 672156,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "cat/pants.glb": {
+      "sha256": "b9683d732871502155be8490da4830059baf65b04b0519fd3b67faaa40f4e41a",
+      "bytes": 401104,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "fox/boots.glb": {
+      "sha256": "5a3a570e168f370ec0f2b5607c1332312b7a7176b63c55c32a9f9f3c115ba291",
+      "bytes": 417540,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "fox/chest.glb": {
+      "sha256": "83ee8fb267cf746b1566409c5a311fd61ad3859a7c6968d7422f105655b99c03",
+      "bytes": 839988,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "fox/gloves.glb": {
+      "sha256": "28be57e9ee9b36b76496b6540710e4f4c7c7fad23dce3f4e24c62f3727708f85",
+      "bytes": 433272,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "fox/helmet.glb": {
+      "sha256": "457502b50c1e4de9c97d23444a4ee948fb1ce5da3ed5b13b6fdc129335645b16",
+      "bytes": 823752,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "fox/pants.glb": {
+      "sha256": "d33836c5d26a92e222799dc7951af4b883d1828065799dc030fdfef171ac09c5",
+      "bytes": 337608,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "phoenix/boots.glb": {
+      "sha256": "4a88547f1c61016ba0b27d722435aa98c0047ce27cd7faffb3ba295ac78092c6",
+      "bytes": 481340,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "phoenix/chest.glb": {
+      "sha256": "126f0a9a198a241dee19b6dcfd9ae51ef19698230baf88d06907a10b780c1772",
+      "bytes": 1068308,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "phoenix/gloves.glb": {
+      "sha256": "eaf485bc68b8a60ff39e1d21f35da50ab6350f52f9260a8ded485e95dd026026",
+      "bytes": 451848,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "phoenix/helmet.glb": {
+      "sha256": "f938a92f5c223401b229f7c8fcad38d55e3a73a36b8d58bdd126b056ca40e637",
+      "bytes": 842428,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "phoenix/pants.glb": {
+      "sha256": "b9764a3236e0b06a5d9eb104f2f47ebbd2ba12b92c06c672cda9d4aca127b078",
+      "bytes": 403256,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "squirrel/boots.glb": {
+      "sha256": "ae6dd3021ee102b8c5065610a2f1f2ab5d7c9fab9066c0f7bfc0997242faa78d",
+      "bytes": 484224,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "squirrel/chest.glb": {
+      "sha256": "7590318b3db27ef737f0393d2be922f1bae8c7f73fc67638f77b3a8e3a556fe8",
+      "bytes": 833688,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "squirrel/gloves.glb": {
+      "sha256": "b2328a009c7071be0da946aaf7f0391491a4e61f297a8878961253606ed65199",
+      "bytes": 386876,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "squirrel/helmet.glb": {
+      "sha256": "9d713ad74ae740e953da0ac44e6a82fa9969372291e00d9666ff8a51d80a1abf",
+      "bytes": 917764,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "squirrel/pants.glb": {
+      "sha256": "a03fa5940163c8c6cf2a8e99d4e658f052a46faad044da9bf5ddc43bcaf417c4",
+      "bytes": 389400,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/light-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    }
+  }
+}

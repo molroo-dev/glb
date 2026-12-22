@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "files": {
+    "amazon.glb": {
+      "sha256": "6107c356622c9b396d9dd98ce56dc34e983f5002e6d618b21b9bd6e0e5b3e4ec",
+      "bytes": 2741704,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-conquest-weapons/v006/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "antarctica.glb": {
+      "sha256": "f09fb6d71f3e6c176f2c3e01e4f4da7505d7c4e42f7057a81b2c9507e21bb436",
+      "bytes": 2141408,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-conquest-weapons/v006/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "everest.glb": {
+      "sha256": "77fffe570c1e2716fe485be7a89a3dd9c829440fd831715d16b25b5f9ca03548",
+      "bytes": 1856332,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-conquest-weapons/v006/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "great-wall.glb": {
+      "sha256": "057d5ede31f0be93d0f41c55eddfed46a09adfd5c44aebffdd3d9d37e0640130",
+      "bytes": 2466492,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-conquest-weapons/v006/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "pyramid.glb": {
+      "sha256": "af185d2519bc0ac24837e81306daa7d9141a7a3224761251c1372ad5ea414281",
+      "bytes": 1820528,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-conquest-weapons/v006/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "switzerland.glb": {
+      "sha256": "3c8a18b0afb1e27eeebe235dee63877e154aa504b1b1156fcec3aea6418889b5",
+      "bytes": 1745028,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-conquest-weapons/v006/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "town.glb": {
+      "sha256": "7b19bb93a04df5c7e762e9da2cc20739fe1e97f02d2371363e7e6ff8c591b94a",
+      "bytes": 1942244,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-conquest-weapons/v006/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "volcano.glb": {
+      "sha256": "cf5921dcc8b7b7c64133da11a4edb28bcf28a62c11d89095029ec9abf655625f",
+      "bytes": 1867264,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-conquest-weapons/v006/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "files": {
+    "bob-coat.glb": {
+      "sha256": "cb9d85178ce1630ede0d58d7c3750771962561c9e2d786a6bea79b74316a9ea8",
+      "bytes": 6312408,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/bob-coat/v044/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "bob-coat.png": {
+      "sha256": "b267d1d12fdb4646178f5bd635b1a629d60e32f437916bc24b6f5f55c286917a",
+      "bytes": 120641,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/bob-coat/v044/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "boy.glb": {
+      "sha256": "c30d1b9e29822131cda4142562e9610cb535f235fc47a0525f6d1ea86465943e",
+      "bytes": 4933316,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/boy/v016/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "boy.png": {
+      "sha256": "3d13c979243b792a1ec03d8f297d6bf7d6a2707f05c0c62e341e1c1674188b7f",
+      "bytes": 102704,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/boy/v016/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "father.glb": {
+      "sha256": "31d4467778e8b1e3558211d79ba58a09fa428cb5d67d1ca866514cc7d61de936",
+      "bytes": 7268836,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/father/v012/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "father.png": {
+      "sha256": "6ff3150f84b2c8d6ce593db2d01cbcd1786795a7271baece2827a76f8965f2fb",
+      "bytes": 95049,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/father/v012/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "flower-hat-girl.glb": {
+      "sha256": "c6107d00b22039e17c9fbbfe6e9d945536d3ed82d9211ce6abb496b7f05de078",
+      "bytes": 5743528,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/flower-hat-girl/v014/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "flower-hat-girl.png": {
+      "sha256": "bf73d2c1690bbda667e7ccae5aac5ed951757eb47f5e9142e30acce2bd0e3994",
+      "bytes": 114658,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/flower-hat-girl/v014/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "long-hair-cardigan.glb": {
+      "sha256": "c7c4d5120c4e1e2b305fbfb686f86926299a2903808e1ae34168fb26bc373f44",
+      "bytes": 7452384,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/long-hair-cardigan/v005/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "long-hair-cardigan.png": {
+      "sha256": "0db3a66f0d9f6efc04d974c65663f89dbd09e72f17af6c50bc7fcf7dedf4fc7a",
+      "bytes": 93094,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/long-hair-cardigan/v005/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "files": {
+    "boots.glb": {
+      "sha256": "1d9e3a4e7439497b7fd0c6dd9efb3f6734c69929ed66b80aaf8fe9cf97aa763c",
+      "bytes": 602852,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/silver-knight/v009/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "chest.glb": {
+      "sha256": "8c7c9e18c0c2bebadf71934d275cd9c7736023380b4b263173ed9f15b5069f9d",
+      "bytes": 889140,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/silver-knight/v009/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "gloves.glb": {
+      "sha256": "f8b347875c6ea74dce00102b17000c4d9561f521d693a73381ae4c7a4674f3d1",
+      "bytes": 493112,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/silver-knight/v009/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "helmet.glb": {
+      "sha256": "affb72d790502fae577843604f41db950b991e22725563bf6a8276b7f9fc35d6",
+      "bytes": 857528,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/silver-knight/v009/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "pants.glb": {
+      "sha256": "4c6c912a3da198b0d9b0f1111a0b0fe69a20df459876343811b5cfdaa3c71306",
+      "bytes": 639776,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/silver-knight/v009/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "silver-knight.glb": {
+      "sha256": "cc73ffcbb475296c955a9585d934858ec369056e420cf34102fdb2f6cf536607",
+      "bytes": 2139304,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/silver-knight/v009/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    }
+  }
+}

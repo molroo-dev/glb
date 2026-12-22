@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "files": {
+    "boots.glb": {
+      "sha256": "e6978380ef1cbc10767b57b96459ffccac1cadc0a0b36204c2a81ac1e9a000ff",
+      "bytes": 464452,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/silver-knight/v009/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "chest.glb": {
+      "sha256": "8abfa9e507e331b28e6517ac4b114887c184c13cec826ee616cb82ba4d761368",
+      "bytes": 918464,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/silver-knight/v009/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "gloves.glb": {
+      "sha256": "96cd65f53446575b9b8e8407dbf49da7192d5164cda3f4062ed6014acf335d62",
+      "bytes": 458040,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/silver-knight/v009/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "helmet.glb": {
+      "sha256": "e7433a2d2deace62bf6774bd69ae4f252fc78634e9be83f9b4a9f019c8617087",
+      "bytes": 893196,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/silver-knight/v009/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "pants.glb": {
+      "sha256": "cdd4315a8a48794a565597d2480b01df63941bed6e4200407d3c06b891566731",
+      "bytes": 587016,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/parts/silver-knight/v009/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    }
+  }
+}

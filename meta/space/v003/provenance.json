@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "files": {
+    "carrier.glb": {
+      "sha256": "acaea819fda5fb5740612cdbfb1eaa953a0d9eb4f50a3e597cccd9ce9212fc16",
+      "bytes": 3552008,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/orbit-fleet/v003/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "drone.glb": {
+      "sha256": "391a3a268baf3c38f80878a467c22383c173c22a2e244eab894c7fb2049414d9",
+      "bytes": 3784596,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/space-drone/v002/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "escort.glb": {
+      "sha256": "490a4700eb8ca2b351db0f9852830485c5b2cf071fbd8201a2a6d2703a9f33e6",
+      "bytes": 1448088,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/orbit-fleet/v003/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "fighter.glb": {
+      "sha256": "4446ca6a3302b1782bf0a2cf79938cd0aef12e84f354ae1bbbff13a4f19765cb",
+      "bytes": 1918716,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/space-fighter/v006/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "nacelles.glb": {
+      "sha256": "4c66df7d5b6cc478b6f2d45f1ff2c406eac87473550fd95e7d7641603f3dc640",
+      "bytes": 33932,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/space-fighter/v006/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "wreck.glb": {
+      "sha256": "3fd5267541ffc04dc8932d24a729d5da85bf4c0102b4fd28a3747fcae0033075",
+      "bytes": 56020,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "meta/space/wreck.glb"
+      }
+    }
+  }
+}

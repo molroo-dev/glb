@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "files": {
+    "arrow-epic.glb": {
+      "sha256": "466b52bfccdcffdfbd139e1f97a48807c35ba75fb19ec7bf1694f71d3b7f4631",
+      "bytes": 29980,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "meta/battle/arrow-epic.glb"
+      }
+    },
+    "arrow-legendary.glb": {
+      "sha256": "5267b478d52cbca93cab66d8e49dd0a44898fea2472660ffb20a450dda7f4f4c",
+      "bytes": 32328,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "meta/battle/arrow-legendary.glb"
+      }
+    },
+    "arrow-rare.glb": {
+      "sha256": "b9347ac5f23d43aec216d30af5c1b7f0ac74193a57665a7afdf662efc30c2469",
+      "bytes": 29144,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "meta/battle/arrow-rare.glb"
+      }
+    },
+    "arrow.glb": {
+      "sha256": "6493a9d8620b1907014ec9f39962d82f62de87e8dba3ad7132b1929998d6cc23",
+      "bytes": 27316,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "meta/battle/arrow.glb"
+      }
+    },
+    "bow-epic.glb": {
+      "sha256": "01bb0c7dfd1a25ded23d5e77fe166da68c71668d979285698ff87b6ca522a0f6",
+      "bytes": 709792,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-battle-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "bow-legendary.glb": {
+      "sha256": "dec0ae37758ea7e391df23c2a2244a540d4b33535560818eb84f8ad28a06ef0f",
+      "bytes": 830060,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-battle-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "bow-rare.glb": {
+      "sha256": "18ffd3601f8e89699a86a9a8cfbb1cd12774f504610deaf8ed484b0f3587adb9",
+      "bytes": 599092,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-battle-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "bow.glb": {
+      "sha256": "dd78a5590e27c7656755c284586c127626912c3c769945518d1e1f29bbd2e37f",
+      "bytes": 780332,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-battle-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "spear-epic.glb": {
+      "sha256": "60fdb76313399d6d1b08126834bd336c53239df10e6ea41021114b29b7728ff9",
+      "bytes": 706808,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-battle-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "spear-legendary.glb": {
+      "sha256": "ff9ca674ed835277eac1feae7e5abd97e300de0219dde7cbc818e828ef047a3e",
+      "bytes": 659532,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-battle-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "spear-rare.glb": {
+      "sha256": "d7bbb0e12408e103df75da2bf8d56abc5766e271ede178205d44a91e94f1c7c5",
+      "bytes": 713476,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-battle-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "spear.glb": {
+      "sha256": "98b2d92c3deb6b3695af88cffb595978bb0c5ca73685c5f2f7f03782d5ae5fd9",
+      "bytes": 622876,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-battle-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "sword-epic.glb": {
+      "sha256": "9b5025429544eff7e83577c33ed3a9d48eb3fd72ed97b79fced50835167938e2",
+      "bytes": 650684,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-battle-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "sword-legendary.glb": {
+      "sha256": "9110713be29a9637018a119b5aaf392f8b57fd54cd758e1305a2e23bd051b40c",
+      "bytes": 723176,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-battle-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "sword-rare.glb": {
+      "sha256": "617ad469b07a15aedb52ab7e7dcac17fb9fdaee7a838d13193c571fc59ca4bba",
+      "bytes": 668900,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-battle-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "sword.glb": {
+      "sha256": "5451883e6147a2189700e8157b2783621edb1d297f540a7f3659159c72a09a84",
+      "bytes": 495032,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/meta-battle-gear/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    }
+  }
+}
