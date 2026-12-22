@@ -1,0 +1,185 @@
+{
+  "version": 1,
+  "files": {
+    "battle.glb": {
+      "sha256": "74ed2a38cf4efd19b15950197798560cae0ee1e4f6d87cd0b84ee633c4a117eb",
+      "bytes": 746212,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "board-game.glb": {
+      "sha256": "2bc595d3dca06278e0148c11d9ed8a2d8bf264ad57dc31d6fd4fb0892daf0b45",
+      "bytes": 922500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "casino.glb": {
+      "sha256": "c4d3fa74cdc8d2debce8c76bb3ef5424968425f6d6516b19bf1820e4558a7e4d",
+      "bytes": 1395336,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "cathedral-chair.glb": {
+      "sha256": "8e3db7d0671bf425417b12900ffaebb8f11af522ec6c75796fc020bf63e7214c",
+      "bytes": 18424,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "cathedral.glb": {
+      "sha256": "f4b67bd9b56f529ebb3062c650633e50eaadd32192902ef3a6f08f6e400886da",
+      "bytes": 5122584,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "church.glb": {
+      "sha256": "52d44ed5c79622cdb2b4d37cc8546e4e19462435b7c2efcbb74d1cf24baaacf8",
+      "bytes": 3410036,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "club.glb": {
+      "sha256": "efd72c5a9de83a3d43eb802dfb1393b0c471ed2772d228df69fa0394f19daea0",
+      "bytes": 2230084,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "cyberia-chair.glb": {
+      "sha256": "d43fb05dd739ffd301f94ba65a2db942ff78e749a5fd01434aa6d54cf9ab1651",
+      "bytes": 37716,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "cyberia-desk.glb": {
+      "sha256": "47870216cdde7f74efd2d83b3abddea93a0bf4d3b6d47adde8861b9e588abee5",
+      "bytes": 36288,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "cyberia.glb": {
+      "sha256": "afdd570f90d0ee92e575c6ae27dcdb9d46d4b92006e6635aa1aafe1d767de1ed",
+      "bytes": 1935848,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "escape.glb": {
+      "sha256": "dd351ec4f399b057b4fa46f83f113a6d60269735493e5fa5b0bea6e3edbf8aa7",
+      "bytes": 1173672,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "forge.glb": {
+      "sha256": "89cbd69677d42f4faaf0141191cbab0cd1dc3c0461e7d0f4b1943be3bc85aa29",
+      "bytes": 357636,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "myroom.glb": {
+      "sha256": "6928d115016c709237e14bf17fc42985e9c5f5157bdf973333be5245e2e8af00",
+      "bytes": 644132,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "spoil.glb": {
+      "sha256": "ac678727d9dd2adffe56766d274f63a09246107281292d83a5d77760966cbfa4",
+      "bytes": 712480,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "temple-hall.glb": {
+      "sha256": "af55754d32f5fd271cf9241624c2e0ffc60437561181fb4129bf814f09637d0d",
+      "bytes": 3939508,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "temple-yard.glb": {
+      "sha256": "35b8476f99d77f18e4c9eced2989d1ec4a27dd0639def55a56a34072304e5fd8",
+      "bytes": 776728,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "trade.glb": {
+      "sha256": "07bb2dcd2b102d0a77ade2ab5e2685a6915d6d31779782a093b5e9c7632176d2",
+      "bytes": 2574532,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    },
+    "wedding.glb": {
+      "sha256": "95e966305d83376fdcc7da2a3b64688a3bec04e4d90c2fe0720833060af59fe3",
+      "bytes": 3800156,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
+        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+      }
+    }
+  }
+}
