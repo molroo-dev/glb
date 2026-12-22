@@ -27,3 +27,5 @@ meta 저장소 `node scripts/earth.mjs <signboard|flagpole|boat>` → 3d-maker `
 `flags/peru.webp`, `flags/czechia.webp` (768×512), `flags/iceland.webp` (700×504, 18:25) and `flags/jordan.webp` (768×384) (added 2026-12-05): the 페루·체코·아이슬란드·요르단 signposts' flags, drawn in PIL from the flags' official geometry by meta `scripts/earth-flags.py peru czechia iceland jordan`. Peru's is the plain national flag (bandera nacional), without the state ensign's arms.
 
 `pirate-caravel.glb` (1.2 MB), `pirate-galley.glb` (1.2 MB), `pirate-galleon.glb` (1.5 MB) (added 2026-12-06): 해상 전투 해적선. 뱃머리 +z, 수면 y 0, 전장 9 / 12 / 15 m, 돛대 끝 7.3 / 8.0 / 11.7 m. 갤리선 양옆 노는 Blender 보강. 원본·검증은 handmade-assets `assets/models/vehicles/meta-ships/v002/`. WebP 텍스처 + gltfpack `-cc -kn`(Meshopt).
+
+`rail-train-v002.glb`, `rail-coach-v002.glb`, `earth-halt-v002.glb` (added 2026-12-22): 동화풍으로 다시 만든 세계 철도 기관차·객차와 간이역. 피벗 이름과 위치, 궤간, 연결 길이는 이전 파일과 같다. KHR_mesh_quantization(법선·UV)과 WebP 텍스처를 쓴다. 원본은 handmade-assets `vehicles/earth-train/v002`, `vehicles/earth-coach/v002`, `buildings/earth-halt/v002`. 이전 `rail-train.glb`, `rail-coach.glb`, `earth-halt-v001.glb`는 고정 URL 호환용으로 남긴다.
