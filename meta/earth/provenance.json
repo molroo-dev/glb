@@ -538,6 +538,16 @@
         "record": "./README.md"
       }
     },
+    "flora-v007.glb": {
+      "sha256": "893cf04cfeca358ab5d1cd6cf45aa250413b44b541f5b99a8826ce8d2fb467ab",
+      "bytes": 2263956,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/earth-flora/v007",
+        "commit": "0c489836e431e657ae4127960f554bae3593919e"
+      }
+    },
     "flora-v001.glb": {
       "sha256": "495ebcdd33142e284ebc24931471a74aff1a193713caf615e58e96ba3925da1d",
       "bytes": 562492,
