@@ -489,12 +489,12 @@
       "file": "astronaut.glb",
       "preview": "astronaut.png",
       "source_project": "handmade-assets",
-      "source_path": "assets/models/characters/full/astronaut/v002/out/astronaut.glb",
-      "source_version": "v002",
-      "bytes": 3368972,
-      "sha256": "5643b727ed3987c14ff98411be1d1321e56f4411370f710a87076713a1201722",
-      "triangles": 90936,
-      "vertices": 51999,
+      "source_path": "assets/models/characters/full/astronaut/v003/out/astronaut.glb",
+      "source_version": "v003",
+      "bytes": 3381660,
+      "sha256": "da23ea04c3a63f7ff94496423b55d22ee583f54ab604cff1df611f2937e24a05",
+      "triangles": 91048,
+      "vertices": 52259,
       "meshes": [
         "Mesh_0"
       ],

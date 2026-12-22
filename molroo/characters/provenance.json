@@ -11,23 +11,23 @@
       }
     },
     "astronaut.glb": {
-      "sha256": "5643b727ed3987c14ff98411be1d1321e56f4411370f710a87076713a1201722",
-      "bytes": 3368972,
+      "sha256": "da23ea04c3a63f7ff94496423b55d22ee583f54ab604cff1df611f2937e24a05",
+      "bytes": 3381660,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/astronaut/v002/README.md",
-        "commit": "b537db4731b774f1285d1b785f666bb5783023e7"
+        "record": "assets/models/characters/full/astronaut/v003/README.md",
+        "commit": "5d38be0751b103d00e4fe707abb6eb4f702a1d80"
       }
     },
     "astronaut.png": {
-      "sha256": "ba634bc987f81d1cb6506114bfdcc2a1b00024cf3e19fa655e0835f08a962599",
-      "bytes": 244594,
+      "sha256": "e4053b399aac4156ca4ee71624e26f492a01950d4c398ce552796ed766de0a47",
+      "bytes": 245040,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/astronaut/v002/README.md",
-        "commit": "b537db4731b774f1285d1b785f666bb5783023e7"
+        "record": "assets/models/characters/full/astronaut/v003/README.md",
+        "commit": "5d38be0751b103d00e4fe707abb6eb4f702a1d80"
       }
     },
     "bob-coat.glb": {
@@ -148,7 +148,7 @@
       }
     },
     "manifest.json": {
-      "sha256": "b04f4a33afb07801ae155dc3254d03b16d46fd0d20e704d0f765e9443bf777df",
+      "sha256": "15600bfcf1bd90a7ee9611dc222fdd5c519ff1008bd315325987bb12417611b1",
       "bytes": 19405,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
