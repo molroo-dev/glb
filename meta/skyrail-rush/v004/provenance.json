@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "files": {
+    "cart.glb": {
+      "sha256": "620164eefd196f31af1121150488d1b4d987219a12780b383d5a25d8212345f0",
+      "bytes": 984164,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/skyrail-rush/v004",
+        "commit": "642ce3d8f4cf6e87568ec7b08fe36b7d5eacddad"
+      }
+    },
+    "drone.glb": {
+      "sha256": "bcb74a9eda4670c0057b910f5b47b834566637e3dcebd5663e18137df6bad9c8",
+      "bytes": 524716,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/skyrail-rush/v004",
+        "commit": "642ce3d8f4cf6e87568ec7b08fe36b7d5eacddad"
+      }
+    },
+    "spring.glb": {
+      "sha256": "2942d08b19e90567ef25b3a08ca009b96410041aa6e13b1b04b973eee10d5f6d",
+      "bytes": 400500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/skyrail-rush/v004",
+        "commit": "642ce3d8f4cf6e87568ec7b08fe36b7d5eacddad"
+      }
+    }
+  }
+}
