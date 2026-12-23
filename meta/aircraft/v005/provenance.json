@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "files": {
+    "biplane.glb": {
+      "sha256": "21e6cfc7a4da6797b604459ba0ac8d79d599a9a6b94e076117888af0ace9201d",
+      "bytes": 1359152,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "cruiser.glb": {
+      "sha256": "62fa2c042378fbd1fc27f589d3b00f326e2555001e0da187483481ac8fe33d27",
+      "bytes": 1487372,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "delta.glb": {
+      "sha256": "0737367c324ad1a75865622d44cfbc328057743d7ef799c007d62104f56bc4e7",
+      "bytes": 2239072,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v005/README.md",
+        "commit": "03c9749ccb86b430edc2aa8c66a700eb27b548e2"
+      }
+    },
+    "monoplane.glb": {
+      "sha256": "cb4bdffa0d041c8bbdfae9cf4c622e8207257106e540d223ead821a03b9e63f1",
+      "bytes": 1295416,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    },
+    "turboprop.glb": {
+      "sha256": "99c52a8ba1c8c5f14e493ae9b0264c35979c1031c9e36105cfe01e2e641e6048",
+      "bytes": 1646404,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vehicles/meta-aircraft/v004/README.md",
+        "commit": "8f96b3a78f71fa1387c0934a509800d188fb2699"
+      }
+    }
+  }
+}
