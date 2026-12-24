@@ -2,13 +2,13 @@
   "version": 1,
   "files": {
     "birch.glb": {
-      "sha256": "2f5af31ae30d6c46dc4e3e4f97c40cdf5d3111c5658af44a56b6a4a4d4c3d0e4",
-      "bytes": 239820,
+      "sha256": "9eb5cd45f9c39fb5f152118eb099209bc3c7db3296c819e21626a86e0bb41d5e",
+      "bytes": 174552,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/buildings/midsommar-village/v001/README.md",
-        "commit": "6fcc142d242e3123ca3cafaaaa325d69093cdb55"
+        "record": "assets/models/vegetation/clay-birch/v001/README.md",
+        "commit": "69c377d5b0b81f6177868af1838547055ea2199b"
       }
     },
     "gard.glb": {
