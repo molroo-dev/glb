@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "files": {
+    "birch.glb": {
+      "sha256": "9bbc70d072c5a5de85adf779d57f0a17ee93dba6df5205dba275749add709adc",
+      "bytes": 297208,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/leafy-greens/v001/README.md",
+        "commit": "3b25ed6ead0ddcadde13458fcc9737e0b24966e4"
+      }
+    },
+    "cosmos.glb": {
+      "sha256": "da16c0472abcfe5510f3863fa77d2531226c5f328749ba7ce67d0f89b4b762c0",
+      "bytes": 36072,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/leafy-greens/v001/README.md",
+        "commit": "3b25ed6ead0ddcadde13458fcc9737e0b24966e4"
+      }
+    },
+    "weed.glb": {
+      "sha256": "ec41f34307ca2c07b0e41f376ed6efaad57210b94767e22b1066081774167684",
+      "bytes": 32104,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/vegetation/leafy-greens/v001/README.md",
+        "commit": "3b25ed6ead0ddcadde13458fcc9737e0b24966e4"
+      }
+    }
+  }
+}
