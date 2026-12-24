@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "files": {
+    "majstang.glb": {
+      "sha256": "0958a62e1b32b904568174556834df060adad124ef56858e7d9c7f5216f61940",
+      "bytes": 1528264,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/clay-majstang/v001/README.md",
+        "commit": "caf992a62d30a84ac63f5ce34af6979905affd5d"
+      }
+    }
+  }
+}
