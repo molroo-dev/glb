@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "files": {
+    "midsommar-gard.glb": {
+      "sha256": "e86220c9f2a82a18328ed11822f2c222a65156d2632745b8b35b181e77b80823",
+      "bytes": 781816,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-gard/v001/README.md",
+        "commit": "b0e67dc0d781dd5f76e30f163f4139f0d06e806b"
+      }
+    },
+    "midsommar-sign.glb": {
+      "sha256": "6a6d449d35fb9f445150e76fbd1465dbbfe5667d8e39e14f04e4d43f5eaccbd1",
+      "bytes": 51520,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-gard/v001/README.md",
+        "commit": "b0e67dc0d781dd5f76e30f163f4139f0d06e806b"
+      }
+    },
+    "midsommar-stuga.glb": {
+      "sha256": "55ef469143c082bdded145e371e7e8f499851b916450f0da113ca374232ae874",
+      "bytes": 822492,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-gard/v001/README.md",
+        "commit": "b0e67dc0d781dd5f76e30f163f4139f0d06e806b"
+      }
+    }
+  }
+}
