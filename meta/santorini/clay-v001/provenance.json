@@ -2,13 +2,13 @@
   "version": 1,
   "files": {
     "README.md": {
-      "sha256": "c16a023ca5ed892452688d59efaa2520c40faa4e0f51795437bebc07fed0b015",
-      "bytes": 1121,
+      "sha256": "c8d2ffb09f4396f38fe732cb68fcc79b4df9c0f9f360850483b42cf1a9790e40",
+      "bytes": 1325,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "./README.md",
-        "commit": "20f9fcd75a4948934aef6d1a4ecff17c26b6f137"
+        "commit": "6e73556252456ce50c0abc4904bf8b17f7a473f3"
       }
     },
     "balcony.glb": {
@@ -102,13 +102,13 @@
       }
     },
     "cave-house.glb": {
-      "sha256": "2f2a7715634b772bba5458d7821d61a67288598d2a864df3402e4fdc62324264",
-      "bytes": 196872,
+      "sha256": "07974193768c9f539ed31c0622d746aecd9cf607b0697b5eb256ffde2b12e6ac",
+      "bytes": 196936,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "./README.md",
-        "commit": "20f9fcd75a4948934aef6d1a4ecff17c26b6f137"
+        "commit": "6e73556252456ce50c0abc4904bf8b17f7a473f3"
       }
     },
     "cave-low.glb": {
@@ -212,13 +212,13 @@
       }
     },
     "lamp.glb": {
-      "sha256": "9fb243f65c296c509d01083c96aa247f6b715f184e6cd60cb60e6a28cd07670a",
-      "bytes": 10088,
+      "sha256": "137411324da012212dfdae68a69c8f214f133b0a13c5e7868114a3ace2632658",
+      "bytes": 10152,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "./README.md",
-        "commit": "20f9fcd75a4948934aef6d1a4ecff17c26b6f137"
+        "commit": "6e73556252456ce50c0abc4904bf8b17f7a473f3"
       }
     },
     "low-wall.glb": {
