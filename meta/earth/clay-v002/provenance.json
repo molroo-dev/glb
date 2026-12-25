@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "d2275461f6b5d693a2968f9e8c50c32c77f793fd4da1b5ceb6a1ed91a217e453",
+      "bytes": 568,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "fec1a2f2df6ec4f3c730d61639e25140d135fe01"
+      }
+    },
+    "flora.glb": {
+      "sha256": "ecde6bb3dd1ee00c76b5e11c7358b1288207a598d3002a827fec4244acdedd9f",
+      "bytes": 626140,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "fec1a2f2df6ec4f3c730d61639e25140d135fe01"
+      }
+    }
+  }
+}
