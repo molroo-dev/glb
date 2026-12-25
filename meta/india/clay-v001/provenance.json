@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "7428f6b57d05cc67ca20cac3cb31f24c29eb9ed3b6fcc37e1f31db62214d2210",
+      "bytes": 1508,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "592d438c0c20ddb6ff99488e90a40fe728392b14"
+      }
+    },
+    "bench.glb": {
+      "sha256": "e2cdd504abb9876c8428706f02d472e1f99a777f4660a698ff30a3446cbbc8b9",
+      "bytes": 34184,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "592d438c0c20ddb6ff99488e90a40fe728392b14"
+      }
+    },
+    "boat.glb": {
+      "sha256": "63d4ea7491ed59bebc1eda1a2563c23371478572f4bb0604571d7a482675b848",
+      "bytes": 57656,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "592d438c0c20ddb6ff99488e90a40fe728392b14"
+      }
+    },
+    "corner-tower.glb": {
+      "sha256": "077f87c5d01158732b7662de24121614072979b3ca975a97f0a5daa6b72229e2",
+      "bytes": 108952,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "592d438c0c20ddb6ff99488e90a40fe728392b14"
+      }
+    },
+    "cypress.glb": {
+      "sha256": "1dda5ff8d50188b0fb3cea12f4bf4d8d737f7723ac700bf0cc9df3793620aee2",
+      "bytes": 88812,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "592d438c0c20ddb6ff99488e90a40fe728392b14"
+      }
+    },
+    "garden-wall.glb": {
+      "sha256": "c368fd381b7fcf98233416c7c436835e647e4f315fc3713ea82bcd280954ca92",
+      "bytes": 55056,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "592d438c0c20ddb6ff99488e90a40fe728392b14"
+      }
+    },
+    "gate.glb": {
+      "sha256": "b59ab99abd26175251baf6dea1e1e05e9b9fab791863b71fd5cf5bd66389faa0",
+      "bytes": 907152,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "592d438c0c20ddb6ff99488e90a40fe728392b14"
+      }
+    },
+    "mosque.glb": {
+      "sha256": "bd6c36155d306dc9986f4c4219c7f7b2549390f7158272761682d8ea399b3391",
+      "bytes": 611208,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "592d438c0c20ddb6ff99488e90a40fe728392b14"
+      }
+    },
+    "spout.glb": {
+      "sha256": "c64e3876d5bd836718ad901a16921f638b25557bc763e3962382a66bf198c63f",
+      "bytes": 5700,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "592d438c0c20ddb6ff99488e90a40fe728392b14"
+      }
+    },
+    "taj-mahal.glb": {
+      "sha256": "ad1e0ca022a4d7222764411ef8ecb982738aab6369ca3c6cc44c18331c1869bd",
+      "bytes": 2624244,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "592d438c0c20ddb6ff99488e90a40fe728392b14"
+      }
+    },
+    "tank.glb": {
+      "sha256": "c37b99dbc994f0df23df2992abfd706c075a977929ab3aff1820ab5205e87708",
+      "bytes": 194212,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "592d438c0c20ddb6ff99488e90a40fe728392b14"
+      }
+    }
+  }
+}
