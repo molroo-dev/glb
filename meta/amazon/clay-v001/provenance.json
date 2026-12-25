@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "a20942c92714ba2a7bb72172d03f77fcc73ffc3401412043fe9896fe16751c93",
+      "bytes": 1135,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "acai-palm.glb": {
+      "sha256": "35656b836cb4c21477df0ba252caad6e528fbd1e23a5df9b28ccdec840f3be75",
+      "bytes": 415284,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "alocasia.glb": {
+      "sha256": "31acab155c6344b85398f4273c9292d8b3b52be358fada275c0bb760df109fd4",
+      "bytes": 24880,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "aroid.glb": {
+      "sha256": "ea893c8c5d988af025fabd25f458b53706b6ca1c0eed65729b4d4a0f20013b03",
+      "bytes": 25416,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "bamboo-bush.glb": {
+      "sha256": "a63eac7dc2d4acee7179572fbe6cb29af5ce1e3c15cee380a7353fb2b3e940e7",
+      "bytes": 130624,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "broadleaf-understory.glb": {
+      "sha256": "78848b300a243cb4dc1aef8b5e9c621bdeef28765556cc0938b15d0593ef573c",
+      "bytes": 32536,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "bromeliad.glb": {
+      "sha256": "524e7517fcf3dab770ac6ea10130c3d95e3f6830641cc9ba4e65984ae646aea5",
+      "bytes": 32520,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "bush-clump.glb": {
+      "sha256": "57865b4828659e6ee0b52b962e88ce41acef3e56b521a37a46f437e37ca4caf2",
+      "bytes": 38468,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "canopy.glb": {
+      "sha256": "01e3b075d4c22604aec2d16f6d04c12de4c97837fac5b988d5af4731dc33c514",
+      "bytes": 261164,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "elephant-ear.glb": {
+      "sha256": "ccd7ec82aee570f5f627a484e47a9fa9b849268a6b45fb89946598309567a848",
+      "bytes": 25084,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "fern.glb": {
+      "sha256": "ac84b6eabcb636ee1f69cb3e367d6cfbe2957fc1193bde2d5a6476d376525f69",
+      "bytes": 60884,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "heliconia-flower.glb": {
+      "sha256": "0caa81a3cd4f2e58ceb8d001f9e30eb871384d865a21bd67b457d83326787cb0",
+      "bytes": 37372,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "heliconia.glb": {
+      "sha256": "86ae3f1d5dc54d6c038cd9fdaf0dc35232c44c6daaf4c3d449f4c850c19d69ef",
+      "bytes": 37588,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "kapok.glb": {
+      "sha256": "3032817f02349be2f5af4fb4fc3893b0d3615f8ae87d1804093c28a2449d7854",
+      "bytes": 700940,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "mossy-rocks.glb": {
+      "sha256": "177cdd8f3aa6a01d5b55f22a1dd3c3f705ede33cd425122d9cbbcd8de89539c3",
+      "bytes": 30156,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "snail-vine.glb": {
+      "sha256": "4af17f5a1c695263ff118a2162cd5cd82dcd12e1656a8c64da3f907ce2f1fce8",
+      "bytes": 132764,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "understory-palm.glb": {
+      "sha256": "769031a335f620161a2bd15022d314c41f976d488aab33e66c9d6f70c811fe93",
+      "bytes": 64848,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "water-lily.glb": {
+      "sha256": "6e40762f9ac4e66f9034da98bfbd7e7175a0066b6a0269bdacbb555a63194260",
+      "bytes": 63460,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    },
+    "young-palm.glb": {
+      "sha256": "155ad774acf68c71c27d12241f104b3e9b1540b81ccd5cd55331537b6a188398",
+      "bytes": 93008,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "de4c04b562f932e4991a335bcec28f4f538426fd"
+      }
+    }
+  }
+}
