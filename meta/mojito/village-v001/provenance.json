@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "6994fe61455519a26bfdd9d914448293475b86a2d4e1d72b07716464ddea62dd",
+      "bytes": 1265,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "22b4d210459f87241bfd3249c7e7eb650a787c96"
+      }
+    },
+    "bar.glb": {
+      "sha256": "2197957e8c5651b3a5a75c77a8e4aa572da0384a3a46a23a9d1a51f16d71bba6",
+      "bytes": 491588,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "22b4d210459f87241bfd3249c7e7eb650a787c96"
+      }
+    },
+    "grand.glb": {
+      "sha256": "20ae9305765743e6b8d98d89cb6ae6c607f87607ee95169d696b4583af0dd142",
+      "bytes": 1058256,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "22b4d210459f87241bfd3249c7e7eb650a787c96"
+      }
+    },
+    "sunbed.glb": {
+      "sha256": "1809ce9b3e5cf6e04cb373fee4be034b911d42122e0a8f53087a564570af6edd",
+      "bytes": 114516,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "22b4d210459f87241bfd3249c7e7eb650a787c96"
+      }
+    },
+    "villa.glb": {
+      "sha256": "78d12edaa2f0778e537ea0de21ed06d0a38fc850d92e26ecd7a61f58cd4c703e",
+      "bytes": 689572,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "22b4d210459f87241bfd3249c7e7eb650a787c96"
+      }
+    }
+  }
+}
