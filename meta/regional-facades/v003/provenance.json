@@ -30,6 +30,16 @@
         "record": "assets/models/buildings/clay-gard/v001/README.md",
         "commit": "b0e67dc0d781dd5f76e30f163f4139f0d06e806b"
       }
+    },
+    "midsommar-barn.glb": {
+      "sha256": "b8c687441271b0ef85a6f569f3adc39396c6e3b3cad7437f02ad87b8f55585f8",
+      "bytes": 667204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-barn/v001/README.md",
+        "commit": "2085e04db9d2acd2fbef0d38a7c2c5e42a08947a"
+      }
     }
   }
 }
