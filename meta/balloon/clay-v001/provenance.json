@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "522b3bda5cd1a6c366701bc0535d3fb10cda076ce4770720a6740501751d5965",
+      "bytes": 1063,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "7968dcd0cfe3a6bd64e6cb300479d7022997ccf7"
+      }
+    },
+    "balloon-far.glb": {
+      "sha256": "72c5b124469859a4c3f4f7459cb126e469d43b498c062d3674b324d4f49806b7",
+      "bytes": 86912,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "7968dcd0cfe3a6bd64e6cb300479d7022997ccf7"
+      }
+    },
+    "balloon.glb": {
+      "sha256": "b5a28d4415ded029b3b02c2c73eb075e45287c4b83ccfb059da98a33063f7da1",
+      "bytes": 441892,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "7968dcd0cfe3a6bd64e6cb300479d7022997ccf7"
+      }
+    },
+    "chimney-cap.glb": {
+      "sha256": "ea426e32e1e3ed9a3f06f3581225a291c0de2d7a9a19ba5b4fe12fe14a85646f",
+      "bytes": 36056,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "7968dcd0cfe3a6bd64e6cb300479d7022997ccf7"
+      }
+    },
+    "chimney-house.glb": {
+      "sha256": "1874b027e470938382935dcf296b5a27157c1fcfd0329e8a1b04f83b7e58ca0e",
+      "bytes": 142436,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "7968dcd0cfe3a6bd64e6cb300479d7022997ccf7"
+      }
+    },
+    "chimney-spire.glb": {
+      "sha256": "6a26235201f2eb16f965f906993e4139303653f499cbee5b7a5701e687a0b1c4",
+      "bytes": 53808,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "7968dcd0cfe3a6bd64e6cb300479d7022997ccf7"
+      }
+    },
+    "chimney-twin.glb": {
+      "sha256": "4acc495706871283bcdd003267299d362ff73bb0e7b9768f11813bd4e5723609",
+      "bytes": 67684,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "7968dcd0cfe3a6bd64e6cb300479d7022997ccf7"
+      }
+    }
+  }
+}
