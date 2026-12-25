@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "ccd873e47b30f10ccd3778f2745be7b74f75782f456085cc905a0173a6bc2caf",
+      "bytes": 351,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "1f1468ba9423f7f604023d3991be805ac6c1e369"
+      }
+    },
+    "bush.glb": {
+      "sha256": "fb06fb0552974f5d207aa779a95fd24d84a698126b88bda0c6a73db4fc0f96e7",
+      "bytes": 78728,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "1f1468ba9423f7f604023d3991be805ac6c1e369"
+      }
+    },
+    "crag.glb": {
+      "sha256": "e1c5636b232bb5815fcf1be54d58d207281a29009d33ee7630563af95fc3fd61",
+      "bytes": 102664,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "1f1468ba9423f7f604023d3991be805ac6c1e369"
+      }
+    },
+    "pine.glb": {
+      "sha256": "596832b681117282a5e39f5cf1c736a02096acf79b1d2daeaa694103e3ee00f3",
+      "bytes": 235900,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "1f1468ba9423f7f604023d3991be805ac6c1e369"
+      }
+    }
+  }
+}

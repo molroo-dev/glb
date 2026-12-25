@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "495d97f15d1fa5abeb3bb127352a4ed677a1dac0021e49381204b8cc8cfbff46",
+      "bytes": 1338,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "1f1468ba9423f7f604023d3991be805ac6c1e369"
+      }
+    },
+    "great-wall-kit.glb": {
+      "sha256": "57036467a1daaf2c6116d5f45cbc4d9b9e53f0f1a813af3ed8247a1db02b974d",
+      "bytes": 2241452,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "1f1468ba9423f7f604023d3991be805ac6c1e369"
+      }
+    }
+  }
+}
