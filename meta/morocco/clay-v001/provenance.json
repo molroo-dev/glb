@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "2a79fdef01c534ef1723c3fb41dd0ca3689ecf51f0ff1fccb4c00978eb3fb11f",
+      "bytes": 1318,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    },
+    "aleppo-pine-young.glb": {
+      "sha256": "b96e8f46769dbead261f279f9022ed8b76525d5087f6d41fb4f7c8df2f00daf4",
+      "bytes": 185440,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    },
+    "aleppo-pine.glb": {
+      "sha256": "17ffdc9576b44fdf3b3cc3e9648737bc257e540f6946c19606b4430d59ce0014",
+      "bytes": 176208,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    },
+    "door.glb": {
+      "sha256": "f59621eda59f213efe129ed7e9a1143ddf2d899e309b8ef55f57353c5d0f7954",
+      "bytes": 28932,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    },
+    "fountain.glb": {
+      "sha256": "6803db833f55f38dc33e84e4d43c6f104f5926538ec036da1a3bbcbfe349a21b",
+      "bytes": 165520,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    },
+    "kasbah.glb": {
+      "sha256": "8abd8189c1988a3425a962a6a965a8490c06a15a2d2b8c5edc9bf9bcb84ef1d1",
+      "bytes": 712844,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    },
+    "mosque.glb": {
+      "sha256": "b124191774fdc4b18c8500ec3b8a5e1ebe3143b329196131487092bfeb055fd3",
+      "bytes": 836972,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    },
+    "pot-geranium.glb": {
+      "sha256": "4cae899013f08308888a8a020fb0169308947785a2d5d3ad23cd23036cf0ca39",
+      "bytes": 31544,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    },
+    "pot-trailing.glb": {
+      "sha256": "1a7aac0fc25891ca9302f9cfc2069210023e7be4d9a9340a406fffc8908e50bd",
+      "bytes": 29808,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    },
+    "roof.glb": {
+      "sha256": "f6953a3b399d84336c935fae584e1c88377272910c74a11e08dc3951402ef949",
+      "bytes": 53972,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    },
+    "shade-tree.glb": {
+      "sha256": "9c91f65c4a30fa45cb0431e49768f0c0a4eecd8dd189508d70742fe4f75a6e1c",
+      "bytes": 1598904,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    },
+    "spanish-mosque.glb": {
+      "sha256": "94f45cbd3a66d8dcced4bcb0399dcce292fb7d2d45ba6dd8293d7970975e1ef2",
+      "bytes": 128336,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    },
+    "window.glb": {
+      "sha256": "a3fc66b907c7e834a694220a569efab94af6e2386e2b058c219d5d8dff1f9a4c",
+      "bytes": 31604,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "5c737c77de667ec1d3fe536beca5f19aa3bfb957"
+      }
+    }
+  }
+}
