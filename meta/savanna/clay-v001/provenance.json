@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "e57b0464f338a7382804255ff98b576b5b84e9c071ceb9cb04bd8746e3f57a31",
+      "bytes": 984,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "848eb13e97a15a0805212ab5bb4f947eab40fae2"
+      }
+    },
+    "acacia.glb": {
+      "sha256": "e6f4ebf80f4ef11099e28ad9b1f0396b8dedc7e0819b9a319345c0b797fc4db5",
+      "bytes": 376780,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "848eb13e97a15a0805212ab5bb4f947eab40fae2"
+      }
+    },
+    "dead-camelthorn.glb": {
+      "sha256": "13ada124b2b8cb19c858c2aff313c9f271d2b0780fb1a747f50f34d077c6d10c",
+      "bytes": 57812,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "848eb13e97a15a0805212ab5bb4f947eab40fae2"
+      }
+    },
+    "grass.glb": {
+      "sha256": "728e2212ee69b69315bf6078c7a5105c73ea1bdfdb608de714d55722cad2f515",
+      "bytes": 5100,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "848eb13e97a15a0805212ab5bb4f947eab40fae2"
+      }
+    },
+    "jeep.glb": {
+      "sha256": "6e0888797f75024eee34b0240adeb69abc5dc5365262a59a69d5ac90dc1482fd",
+      "bytes": 248132,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "848eb13e97a15a0805212ab5bb4f947eab40fae2"
+      }
+    },
+    "termite-mound.glb": {
+      "sha256": "eb24f798a3f44a54539c8048b49d327583d63562103c92a3502d94171c7d1a70",
+      "bytes": 32524,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "848eb13e97a15a0805212ab5bb4f947eab40fae2"
+      }
+    }
+  }
+}
