@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "760848adde31f944d8f74598d490d658b5103f966e3b40a6037082673c505623",
+      "bytes": 270,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "arcade-hall.glb": {
+      "sha256": "221ff4c2cd9589f10140ef964da0d5d80eaf111b9345e00c2a7714b41a64158f",
+      "bytes": 739312,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "arcade.glb": {
+      "sha256": "d6bd7606cd23a0928c417d1cdab771dcddc9c478811511e406705dab9962593a",
+      "bytes": 702100,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "azure.glb": {
+      "sha256": "7054bd33837ba56607c39b9eb02fbbc74fcd12f1699dc33f3915523eb6adacd5",
+      "bytes": 443260,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "boat.glb": {
+      "sha256": "c242df0a7339041c17f339d1202fb916d8552cf3dcb236922cf27c539863f56a",
+      "bytes": 122852,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "canal.glb": {
+      "sha256": "839f6161a5e850190818ecaabe60434cb1c4e47e0cf2e7ddd3a006d3eaa64685",
+      "bytes": 327348,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "coach.glb": {
+      "sha256": "542f03b015d7e6d890b57a5594443ff6c7858b33ce29f424a977e526b38dd1fc",
+      "bytes": 820928,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "explorer.glb": {
+      "sha256": "d1dc91b1e9e245e05bc92f52f561070679c8102e96a35be54e0d5990204f3ef9",
+      "bytes": 567204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "flagpole.glb": {
+      "sha256": "49aff99987fc5502d4962c5e6f27a951431439c268678577aa8d3660baa35bb8",
+      "bytes": 64404,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "flora.glb": {
+      "sha256": "f8c18c5ab73ea4c3c632aa24f6a9e63e5b821b5ff2e54be1b0a316aeda7a4e56",
+      "bytes": 570868,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "freight.glb": {
+      "sha256": "43a53e8ef696d1283a433594f178b7e4b18795499dfcf15826c74ef931bf6036",
+      "bytes": 512924,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "gable-hall.glb": {
+      "sha256": "ac5446cae0957209188b309548609d4f6746d722572960f91cb8b8a8d7522c25",
+      "bytes": 675112,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "gable.glb": {
+      "sha256": "0259a7fe367b5e1e799beb237809c425dc99daa29052d3830a4b9f369f67084e",
+      "bytes": 669120,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "halt.glb": {
+      "sha256": "a5dbc485c14f192a29902038bbe26f272df9fff6eed74cdb93d4c7b7562e4cbc",
+      "bytes": 686748,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "longship.glb": {
+      "sha256": "eecb6d37b358acffec30dfdb48131eb5dfa80cda2fdbfe5fd56d8218f68d2e03",
+      "bytes": 513808,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "outrigger.glb": {
+      "sha256": "37d40bb252fc433729810248ef0bde09a6e0a50860d4f9d18e61c4f19232894c",
+      "bytes": 397744,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "palm.glb": {
+      "sha256": "be41f1ea44568a3351bf8f0f1888fda01529ee2dfe29f7873549850bd15d173f",
+      "bytes": 625920,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "pinisi.glb": {
+      "sha256": "b4e7c452dcb7743ec84ee6c6470b8c6cf4210256402d467f2838a0da175de4ae",
+      "bytes": 644184,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "pirate-caravel.glb": {
+      "sha256": "8d8b8859e9e08eadf35aa1e1efa68c820e9a8950ade47158e7b1f96b23158831",
+      "bytes": 557000,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "pirate-galleon.glb": {
+      "sha256": "b20737da312162dc4e81f89ea5831ae5b8a3fda952d881458d85f87c63f197c6",
+      "bytes": 989944,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "pirate-galley.glb": {
+      "sha256": "a4212732d23c1a3eb17dce062ba7d73b48776db74018f0578ac2a13f70c6617f",
+      "bytes": 759376,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "rail-pier.glb": {
+      "sha256": "5999dc8b90d99f029a822a750347de3bc6c19c88aa49de357b8003ba422080be",
+      "bytes": 30780,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "rocket.glb": {
+      "sha256": "faf42750c9d65765f8c032cf4772a0b0da11a10bd1037f8cdd87a6e39110ddcc",
+      "bytes": 265460,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "ship-fishing.glb": {
+      "sha256": "ba4326f84605d81c477f00a5e3cff67de4dc8d0659975d7d89ccf4b785aa0ab6",
+      "bytes": 238380,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "ship-liner.glb": {
+      "sha256": "824d43c01639f85002c1e83a67cfc8863e2dd0b5c568766b6a549e4f2603c7db",
+      "bytes": 719380,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "ship-sailboat.glb": {
+      "sha256": "54aa114efd47a9f0cae44a1e1cf9ed439be4dc93e30222548ba561e0d5de04f0",
+      "bytes": 359524,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "ship-submarine.glb": {
+      "sha256": "d0751034646520c8bb64a6aea83e855ed34cc49c56b56c41b9f24428b45e5615",
+      "bytes": 154524,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "train.glb": {
+      "sha256": "d467751722bf2487e94bd6977fef3f28bec314b5270fe059db6e9b19615404c8",
+      "bytes": 838700,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "wreck.glb": {
+      "sha256": "3c2a1d4f2cdfd1b6630ef88b9e8ae9cda80c77b6204ace82047ce00541b7c425",
+      "bytes": 520580,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    },
+    "yacht.glb": {
+      "sha256": "066cf8a0112f1ce5d58ffb22591771fdfbdefaa6090886301dbbfe27b7d0c6db",
+      "bytes": 383132,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v001/README.md",
+        "commit": "dcf2e4f557452f4c2b33282749f6075080e10c8b"
+      }
+    }
+  }
+}
