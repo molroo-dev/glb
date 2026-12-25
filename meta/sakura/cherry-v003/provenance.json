@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "199ff4c5d0645edd18d6cf0e31ca269c1882ef40ff14e46ad9818557fe017b42",
+      "bytes": 1064,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "2b2e189ecfe8feda8399901db3695d7cc8a1e1af"
+      }
+    },
+    "cherry-canal-arching.glb": {
+      "sha256": "600276428eed0b0e70d081f2f0fa25fcdc0f3d8d6d456b9c5462913a67a986c6",
+      "bytes": 3873628,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "2b2e189ecfe8feda8399901db3695d7cc8a1e1af"
+      }
+    },
+    "cherry-spreading.glb": {
+      "sha256": "f6e025341a20c1ca683f62f7cf43f16084d350c6f6110c94466d3576a8286746",
+      "bytes": 4007376,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "2b2e189ecfe8feda8399901db3695d7cc8a1e1af"
+      }
+    },
+    "cherry-upright.glb": {
+      "sha256": "dc5c404acf36b1b05581183cdcd60ce08144211428a6d68e4819f5b790eb8191",
+      "bytes": 3635372,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "2b2e189ecfe8feda8399901db3695d7cc8a1e1af"
+      }
+    }
+  }
+}
