@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "3426729a9315cfe1cb7ea9ac9a24aa11e7c456940bed33d2f4ecfc566d286a43",
+      "bytes": 972,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "4a1d6d0bbc41cc956373ecc20318ca246e9d2454"
+      }
+    },
+    "guardhouse.glb": {
+      "sha256": "4d4e23297a5f0988fc6c188f887c45772ddac42669ea66a59f07b18779bc83e6",
+      "bytes": 554820,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "4a1d6d0bbc41cc956373ecc20318ca246e9d2454"
+      }
+    },
+    "ichu.glb": {
+      "sha256": "889cb5d95a93b757f7c351b94e33d8a0c8140f4d6a28d74616f94691959fa5ef",
+      "bytes": 7268,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "4a1d6d0bbc41cc956373ecc20318ca246e9d2454"
+      }
+    },
+    "intihuatana.glb": {
+      "sha256": "5f42b01e1a4a203dbe818f6eb33594db621de582d7a414ffa5652d8830344b7e",
+      "bytes": 63940,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "4a1d6d0bbc41cc956373ecc20318ca246e9d2454"
+      }
+    },
+    "ruin-a.glb": {
+      "sha256": "5405cfcbf0a180939b8cbaf0fd55d8d4e8966947f2b216d56dfa20121f332583",
+      "bytes": 452296,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "4a1d6d0bbc41cc956373ecc20318ca246e9d2454"
+      }
+    },
+    "ruin-b.glb": {
+      "sha256": "ab73612ac9a93b3957a77902fb225b17a3c268b4c9e82fbd0283fd1f60e24402",
+      "bytes": 460732,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "4a1d6d0bbc41cc956373ecc20318ca246e9d2454"
+      }
+    },
+    "sun-temple.glb": {
+      "sha256": "a467a28f68b5953745360e62de6c3c23598c8a6da3acb677bbcb640256eb363d",
+      "bytes": 567976,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "4a1d6d0bbc41cc956373ecc20318ca246e9d2454"
+      }
+    },
+    "thatched.glb": {
+      "sha256": "0b064d1d3cf66fbb7fbc61b3c09c361bb22a53936e0e02a7a4a78d8cc3e97f2e",
+      "bytes": 556596,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "4a1d6d0bbc41cc956373ecc20318ca246e9d2454"
+      }
+    }
+  }
+}
