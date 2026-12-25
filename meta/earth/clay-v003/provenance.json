@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "24ff87e22648358ebe9936e276945278ce9af778978137b726d075e968a6fe14",
+      "bytes": 249,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v003/README.md",
+        "commit": "ca7bca8c074f952ef467ea85eafb63f0b095c230"
+      }
+    },
+    "arcade-hall.glb": {
+      "sha256": "159138dfa61aac50e703d80252e16651f281bdccaa13295533e857bc54ed3d1c",
+      "bytes": 731220,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v003/README.md",
+        "commit": "ca7bca8c074f952ef467ea85eafb63f0b095c230"
+      }
+    },
+    "arcade.glb": {
+      "sha256": "60dea23d08e04dcdb65fae0e5b288db3467a5c78b08399fc8534ee288861e707",
+      "bytes": 696400,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v003/README.md",
+        "commit": "ca7bca8c074f952ef467ea85eafb63f0b095c230"
+      }
+    },
+    "gable-hall.glb": {
+      "sha256": "0b71a33bb87428cb0ab407ff25583eccd08ccab49488439ab3205cfe1c2e55bd",
+      "bytes": 669052,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v003/README.md",
+        "commit": "ca7bca8c074f952ef467ea85eafb63f0b095c230"
+      }
+    },
+    "gable.glb": {
+      "sha256": "8111ad608fb3460dcee690c82ea9e39f14eb32a366e242e23c3725677ebbe7e2",
+      "bytes": 662324,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v003/README.md",
+        "commit": "ca7bca8c074f952ef467ea85eafb63f0b095c230"
+      }
+    },
+    "halt.glb": {
+      "sha256": "53ce56644e4828e7e489222f5220b0f9ed9ec1d77a66058ac90e8c2484bf4345",
+      "bytes": 682604,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v003/README.md",
+        "commit": "ca7bca8c074f952ef467ea85eafb63f0b095c230"
+      }
+    },
+    "palm.glb": {
+      "sha256": "610ef85e51abfa2ef44badf97ed914e5d6c44f9a05ab2d292a9bf1ae37bf8529",
+      "bytes": 619400,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/environment/earth-clay/v003/README.md",
+        "commit": "ca7bca8c074f952ef467ea85eafb63f0b095c230"
+      }
+    }
+  }
+}
