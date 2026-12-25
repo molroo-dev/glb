@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "ac0f4bbedf019708d9e50f364d9ac28dd5f55f21061b870e47257d209f50a633",
+      "bytes": 1136,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "2b53e75dd9416e619b237892003257de8805efb5"
+      }
+    },
+    "pyramid-cased.glb": {
+      "sha256": "36868fa4bd4dc945782065cd33df26d06f8352aa30a926f86da190c83e60e5b2",
+      "bytes": 806024,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "2b53e75dd9416e619b237892003257de8805efb5"
+      }
+    },
+    "pyramid.glb": {
+      "sha256": "112704af3016fd48478de6e6f99a3e1342bb96dd0a1adc78152113a97a29e69b",
+      "bytes": 842364,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "2b53e75dd9416e619b237892003257de8805efb5"
+      }
+    },
+    "sphinx.glb": {
+      "sha256": "58c3bce82d2404ae865c0b91c726f50fbb8f6d381a4345b45d743bb185c0ffee",
+      "bytes": 308952,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "2b53e75dd9416e619b237892003257de8805efb5"
+      }
+    }
+  }
+}
