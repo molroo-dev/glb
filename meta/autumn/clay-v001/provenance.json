@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "6427f7234a87836baddc31b6b7ea4fe29cf1c3673f0db5f9178b86e403f91f5d",
+      "bytes": 885,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "fdf222c972e40819c8892c3d23a08f40bafb89af"
+      }
+    },
+    "broadleaf.glb": {
+      "sha256": "1a36aa7b2e69b13212ffd81ad6727dc2e07cd472289619b52aaf1aaffd73eb6e",
+      "bytes": 123856,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "fdf222c972e40819c8892c3d23a08f40bafb89af"
+      }
+    },
+    "fir.glb": {
+      "sha256": "7ed9c46355f972927e383c2e087ce2d80bc1ca5f35c55dd4deacd28238d32b58",
+      "bytes": 82440,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "fdf222c972e40819c8892c3d23a08f40bafb89af"
+      }
+    },
+    "ginkgo-leaf.glb": {
+      "sha256": "d0ba2b247f687bbbaa68312d12815ebc4f35aac28e3d44c356004f9179b324f7",
+      "bytes": 3796,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "fdf222c972e40819c8892c3d23a08f40bafb89af"
+      }
+    },
+    "ginkgo.glb": {
+      "sha256": "a5127e4d513db6b8f56d41dd4b1403b515495103d5357313dfdbae8242d40a7a",
+      "bytes": 2221764,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "fdf222c972e40819c8892c3d23a08f40bafb89af"
+      }
+    },
+    "maple-leaf.glb": {
+      "sha256": "adbcb0cb145f7e6818c95d1d1685792bc60b7b5d8606d09f4a4283303f0adabc",
+      "bytes": 4120,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "fdf222c972e40819c8892c3d23a08f40bafb89af"
+      }
+    },
+    "maple-round.glb": {
+      "sha256": "ee096d11c6e7ca7b4202a062fbe09d90769a27f93b947ab35b773bc3ad087928",
+      "bytes": 2865624,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "fdf222c972e40819c8892c3d23a08f40bafb89af"
+      }
+    },
+    "maple-spreading.glb": {
+      "sha256": "291e008e9f6ae8bfb5a594383c33e911315c59d0d7cc7e32cd732b6b59c0e7a0",
+      "bytes": 3082108,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "fdf222c972e40819c8892c3d23a08f40bafb89af"
+      }
+    },
+    "maple-upright.glb": {
+      "sha256": "9aaacd732c2c9a33580dc8a428d49b3c1cb03366c6f61953e56f1fd257b123f9",
+      "bytes": 2814580,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "fdf222c972e40819c8892c3d23a08f40bafb89af"
+      }
+    }
+  }
+}
