@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "cbd459967cbc33021dddbbd009bec32f7d5458997e55515cdbba0a4e49deefd7",
+      "bytes": 703,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "958f363566a4e13b0be5e3cddeafaf7cde96f954"
+      }
+    },
+    "palm.glb": {
+      "sha256": "9d0a485e3f1014d2f258e25d4f97477e9c64f56537f1aadbb7c3203aca5f8880",
+      "bytes": 270552,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "958f363566a4e13b0be5e3cddeafaf7cde96f954"
+      }
+    }
+  }
+}
