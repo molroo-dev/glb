@@ -32,13 +32,33 @@
       }
     },
     "midsommar-barn.glb": {
-      "sha256": "b8c687441271b0ef85a6f569f3adc39396c6e3b3cad7437f02ad87b8f55585f8",
-      "bytes": 667204,
+      "sha256": "9c796be9d2831e3e54e35cf676706d6ef96e68dda49d1da1a386be5f37c27bec",
+      "bytes": 671668,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "assets/models/buildings/clay-barn/v001/README.md",
-        "commit": "2085e04db9d2acd2fbef0d38a7c2c5e42a08947a"
+        "commit": "7ca8e1cedca38ef98538d715d1c11e780ab5c447"
+      }
+    },
+    "midsommar-hangar.glb": {
+      "sha256": "4bc0ba45697d111e7b9bad19552a4db1056d24840b905cb8fafd01c926c5af9b",
+      "bytes": 1077208,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-works/v001/README.md",
+        "commit": "7ca8e1cedca38ef98538d715d1c11e780ab5c447"
+      }
+    },
+    "midsommar-shipyard.glb": {
+      "sha256": "063e03095671fa5c603fa8ca5badbadf4907dbadbe25a23c908c4032aaed9f62",
+      "bytes": 929880,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-works/v001/README.md",
+        "commit": "7ca8e1cedca38ef98538d715d1c11e780ab5c447"
       }
     }
   }
