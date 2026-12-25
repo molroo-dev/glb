@@ -1,0 +1,155 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "642fd5178976580f48b3c85d94f08635a6759347a6c58af503dddc8057623ad2",
+      "bytes": 1263,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "bollard.glb": {
+      "sha256": "70b73e7e8186bbc8f19a5590b3e4aa166150871ad2bb1413d514d7e64e8c6668",
+      "bytes": 5388,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "bridge.glb": {
+      "sha256": "896580dfce13f6ae194a6bd58c39e56758765032336de18b0bc292383236647a",
+      "bytes": 154564,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "campanile.glb": {
+      "sha256": "f4dea483cafe4381bf2243353dc8c9901ec208f382c38e8ed6d3da68946b4e59",
+      "bytes": 139952,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "casa-altana.glb": {
+      "sha256": "55e8229cae9e875cba96f64f7166417b1443902ad478c8e244a98717200fa18b",
+      "bytes": 214916,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "casa-shutters.glb": {
+      "sha256": "5453d8730b659e91c9be9da5f467063e4afd5956719d94e64d2c3eb35b327913",
+      "bytes": 191948,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "gate.glb": {
+      "sha256": "f066be0f0971fb59bdbb7c0971ece3a0fea5b4a358b58d91a35f49936499a2c1",
+      "bytes": 115436,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "gondola.glb": {
+      "sha256": "e8a28ac6173edf8479f2b9e61a9977c24e945cb3f7282a79616510a88b94b37d",
+      "bytes": 102656,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "kerb.glb": {
+      "sha256": "35f10661fac225f8126655302b3258de40b8c04a050807b0fe2dd39de5c47cca",
+      "bytes": 5572,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "lantern.glb": {
+      "sha256": "f46be2d951ff0a41ea5cd2fe17b6d1cf75d7425bc5de33f1f913fb7354b24ac5",
+      "bytes": 12976,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "oar.glb": {
+      "sha256": "5b220a527a315a3ca982a5747e062d6d14246d5cf8a1e2998fda8dee5985a5de",
+      "bytes": 7000,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "palazzo-gothic.glb": {
+      "sha256": "ae9891c3d7d2e3dec46e365d5d256089670ca18dde6edd05ab04a6f70789fcf5",
+      "bytes": 238548,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "palazzo-grand.glb": {
+      "sha256": "4e90869947f49c5956bb9955c5fd09a71e91ce9f1be4993167fd0b2771bd2a6d",
+      "bytes": 313124,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "palina.glb": {
+      "sha256": "2c5aa90d4a4e6cdd4dd0a19a56eac647ad42659c7fc2812d7a78f8b9bc1493b6",
+      "bytes": 24544,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    },
+    "window.glb": {
+      "sha256": "0ef6571efde81550014f931b26fb3b6ed7b459273716e49c35b7094048c25f8d",
+      "bytes": 31028,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "./README.md",
+        "commit": "ccd5b716fea167e7f69c8317ed3f49f82def9e7b"
+      }
+    }
+  }
+}
