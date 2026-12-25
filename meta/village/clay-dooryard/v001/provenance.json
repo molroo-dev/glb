@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "files": {
+    "barrel.glb": {
+      "sha256": "d72702896df72c8f39bbe62d3c49cf3f1922cd50f049d65dbeb55a85e44c01fe",
+      "bytes": 58464,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/clay-dooryard/v001/README.md",
+        "commit": "5f29c94db019a15d7325b85237ac1fc361afd5d6"
+      }
+    },
+    "board.glb": {
+      "sha256": "aca32863bd1f5801c6231a6d71f37fced842a22ebe1ef2fa3c165f397a54f8df",
+      "bytes": 15936,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/clay-dooryard/v001/README.md",
+        "commit": "5f29c94db019a15d7325b85237ac1fc361afd5d6"
+      }
+    },
+    "boulder.glb": {
+      "sha256": "37ce9841296a834ab494cfa26ba443e1b7f023ccf56c6f557eaa520986f3115b",
+      "bytes": 17416,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/clay-dooryard/v001/README.md",
+        "commit": "5f29c94db019a15d7325b85237ac1fc361afd5d6"
+      }
+    },
+    "bush.glb": {
+      "sha256": "f2906157ce7b23de6b5045703e7fe2ee687b5d9e7237f689f0505790525f7d1b",
+      "bytes": 10732,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/clay-dooryard/v001/README.md",
+        "commit": "5f29c94db019a15d7325b85237ac1fc361afd5d6"
+      }
+    },
+    "lamp.glb": {
+      "sha256": "afd1b07b0f33d76310bfc6123318fe94b1fdc1ba94e7cc0dc016c14b58d3a078",
+      "bytes": 35644,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/clay-dooryard/v001/README.md",
+        "commit": "5f29c94db019a15d7325b85237ac1fc361afd5d6"
+      }
+    },
+    "mushrooms.glb": {
+      "sha256": "36474cf4531a07c6c325eb09bc6833dca53a6e523504d91c5e27410f1b810fab",
+      "bytes": 114112,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/clay-dooryard/v001/README.md",
+        "commit": "5f29c94db019a15d7325b85237ac1fc361afd5d6"
+      }
+    },
+    "step-a.glb": {
+      "sha256": "86912a52d33cf5327cbc81e7d3a1f2c99c46545415b4c981c145d41ff018f749",
+      "bytes": 8168,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/clay-dooryard/v001/README.md",
+        "commit": "5f29c94db019a15d7325b85237ac1fc361afd5d6"
+      }
+    },
+    "step-b.glb": {
+      "sha256": "e4ea69d37775ca055761f504715ac5bdd1ae8fe9bf2578f621614bdbfe741f2c",
+      "bytes": 6640,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/props/clay-dooryard/v001/README.md",
+        "commit": "5f29c94db019a15d7325b85237ac1fc361afd5d6"
+      }
+    }
+  }
+}
