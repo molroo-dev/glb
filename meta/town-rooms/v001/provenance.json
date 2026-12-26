@@ -92,13 +92,13 @@
       }
     },
     "cyberia.glb": {
-      "sha256": "afdd570f90d0ee92e575c6ae27dcdb9d46d4b92006e6635aa1aafe1d767de1ed",
-      "bytes": 1935848,
+      "sha256": "e24d41922501837ea0b1b6fc25b8db44cc0e11ed6feeb4e3ddf18e8f8d43fe06",
+      "bytes": 2241932,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
-        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+        "commit": "89d05f35130033984b07fb493f7b3ed3e20bc426"
       }
     },
     "escape.glb": {
