@@ -160,6 +160,2286 @@
         "record": "assets/models/buildings/clay-alpine/v001/README.md",
         "commit": "65bac9a13b2121ea422c46c92331f3f5867dddce"
       }
+    },
+    "clay-argentina-barn.glb": {
+      "sha256": "a2b45de32de9492598966a5156be3c8f7ee4642dd9dcb6157a6f46962b8e1224",
+      "bytes": 353028,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-argentina-hangar.glb": {
+      "sha256": "42bd36d7d72d27995f4993ed3e05579a12ccdc86e2b0301052aa828ca97094f2",
+      "bytes": 805428,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-argentina-house.glb": {
+      "sha256": "b2aebee7c77ed2f01c3fe78b64cd536d8b6f7e2086d3209d121a22d5614dd832",
+      "bytes": 289044,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-argentina-shipyard.glb": {
+      "sha256": "3799949d47e40dc0aaa8105427e40dbc4287f6d395f88f1a1e35ff8415db4418",
+      "bytes": 457960,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-argentina-shop.glb": {
+      "sha256": "025355a26848a2f585f7d256872d7f1cd5ae10f9fe1f7992b6a973a1a33b9144",
+      "bytes": 263408,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-argentina-sign.glb": {
+      "sha256": "6494ecb424a1a7e46b5a2e95ddc58e06ecb08027d18cd4f1ee68df90c17bad24",
+      "bytes": 45188,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-austria-barn.glb": {
+      "sha256": "e9d01018ac9fe332a5aa2a49d2f0f8254bd5a36a2e75b33313da0f5dbbc1ce02",
+      "bytes": 470384,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-austria-hangar.glb": {
+      "sha256": "002e78a4f13f991c4612c00177ec855dc5e7d3eb50f2724a017ca30a8f0855ec",
+      "bytes": 508736,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-austria-house.glb": {
+      "sha256": "ce1110e804fb3051f1ee395372930f0f15f14ff3017aab70a7f559608c63e028",
+      "bytes": 560648,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-austria-shipyard.glb": {
+      "sha256": "ab646041ebf0450d5954e369836f5824be69cdf078fd5fb45a29f87f2daa94a3",
+      "bytes": 734192,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-austria-shop.glb": {
+      "sha256": "a2d4f0924393e9323b596e85506bc5442f17a8f6e7c9d027ebf0af5be135ddce",
+      "bytes": 524988,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-austria-sign.glb": {
+      "sha256": "94457fc2b8f02f2762517c0aa7e95161c224ba492387a63dec82933cbe9c3dbf",
+      "bytes": 39304,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-bangladesh-barn.glb": {
+      "sha256": "353e4c6c238b8b66eaf0a2f9acd12b6ac12d9db3b937bbbe67ab0d95e961bb60",
+      "bytes": 388380,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-bangladesh-hangar.glb": {
+      "sha256": "bcf6e5bc69f9a4a2acd698b2d64fba3e92df127ced962ace66e53c8ec44e1587",
+      "bytes": 866296,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-bangladesh-house.glb": {
+      "sha256": "716003c256655276e781dcc08bf2122a2346f5aa2aa1208e2ca89a956edbe38d",
+      "bytes": 482724,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-bangladesh-shipyard.glb": {
+      "sha256": "2f88d57f0715ec42a6ae36de85e3f33cde54461b811e5a75c8740000d85e162b",
+      "bytes": 401152,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-bangladesh-shop.glb": {
+      "sha256": "3020460336a45dd3ea6ea52ee6077baec5cf22c8110a920cad71cc9595640729",
+      "bytes": 337028,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-bangladesh-sign.glb": {
+      "sha256": "978d22893eabae5e179bab135169d20a35445cf0ab3e975bf17a25d07c983f48",
+      "bytes": 51148,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-belgium-barn.glb": {
+      "sha256": "0bc051b5204b8d004a5fac9c7fd91af1fd2d6b50fcd2ce96ed1f59af823b7310",
+      "bytes": 396652,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-belgium-hangar.glb": {
+      "sha256": "d499760939caa36d51e7b8d696e42e9a00abf59c98ab75482249f092d73427cd",
+      "bytes": 741288,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-belgium-house.glb": {
+      "sha256": "ca18ab9ee02a3b18bc690c1aadc611ac2eada9ad934006f1f7b49fd80c2a0765",
+      "bytes": 374928,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-belgium-shipyard.glb": {
+      "sha256": "c9fc4edb4f1d639e597bea80cec82f63284fe45c8093ea52684c3191be91f29e",
+      "bytes": 622024,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-belgium-shop.glb": {
+      "sha256": "51ab1c17a3bb6fa3cda80d9a7fd779c3a5aec2c0e39b96f4d15e8d0e36f84933",
+      "bytes": 381904,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-belgium-sign.glb": {
+      "sha256": "ddbe833798bd3157b79f0ef9d80f4dd69d3382d6584ef3e5fe6d3765235459be",
+      "bytes": 30000,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-cambodia-barn.glb": {
+      "sha256": "7b94de298988d176c73280a4f2d8c30775b6efd5b29ec4bacc1524bcd33818c3",
+      "bytes": 452628,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-cambodia-hangar.glb": {
+      "sha256": "77e0afdf291d157f2188b09b968fe91328cf92bce64abdde4b808ce4abb8c303",
+      "bytes": 813704,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-cambodia-house.glb": {
+      "sha256": "e6116bd3546ee875334e135c1b5f335c88207219a37b20cbf36e5fe3f290ef39",
+      "bytes": 437584,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-cambodia-shipyard.glb": {
+      "sha256": "7a1c16d2f417e8310cb1711a3a7840e279ec352f25f7362ccb14068d9d54de9e",
+      "bytes": 585052,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-cambodia-shop.glb": {
+      "sha256": "c486af6b162dc27883ffdffeb8712379dab13f4e23d82ea8a2938e5fcec8e94e",
+      "bytes": 418452,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-cambodia-sign.glb": {
+      "sha256": "1d8396fd3a89ae03f5260b1c4f9dd560f5cf737d1633d560ccd163735c7c905e",
+      "bytes": 30916,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-chile-barn.glb": {
+      "sha256": "bcfa5ff1aec83a05fe8e5762971b7e8a7e1d57a9fa96d937bbde631ec998ded5",
+      "bytes": 327924,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-chile-hangar.glb": {
+      "sha256": "73f2524c1926d885e665027d41d9240d2315dd6b67909a8ab62937e52c77d22e",
+      "bytes": 576860,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-chile-house.glb": {
+      "sha256": "3768ba9c816708cbf7f4e490668b40bbb31df216db8c28f9590188bcd109d964",
+      "bytes": 368980,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-chile-shipyard.glb": {
+      "sha256": "28ef1b0fc94c1bab51c67174cdce207466ec0c98c628e62ac775f91f20e948f5",
+      "bytes": 443488,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-chile-shop.glb": {
+      "sha256": "f039233437d23344a81acbb83b5527669750722947bb14136cb9d3739e5244e7",
+      "bytes": 250004,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-chile-sign.glb": {
+      "sha256": "54e5315c4cfd2463abfe0fb56eeaef21ec403282586fc79a536fd51470545c8c",
+      "bytes": 47584,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-colombia-barn.glb": {
+      "sha256": "6e68b621e99387e55cdde3623180749fdbf11a487398c0eb02e7f7eb4bce2c70",
+      "bytes": 359704,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-colombia-hangar.glb": {
+      "sha256": "e43d54e04d2f70ed91e03afb3f404654bcc025ad6ef4feb80c9f2277de6000c3",
+      "bytes": 910204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-colombia-house.glb": {
+      "sha256": "87f06698b222f0454aad47ebdf476daf6d835341f29130794924f7f876e136c0",
+      "bytes": 416424,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-colombia-shipyard.glb": {
+      "sha256": "8d3eec577e9fff7167188446abb3f242703d4b0be66b14bcd79e963d75c2d051",
+      "bytes": 536132,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-colombia-shop.glb": {
+      "sha256": "f3eea6082e41874283f8667cd04966a89d26e4e73b6f8215f2f82e5afd42d78b",
+      "bytes": 417840,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-colombia-sign.glb": {
+      "sha256": "c5a9d255acb7c8a83f28113ac900aafa434a3c19c17bfd56cd3628d37703a986",
+      "bytes": 46168,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-costarica-barn.glb": {
+      "sha256": "6a9cee4d3db099fd49c0653d0f094ed2f6e17aa7c7611a7a2c4ba150ad6e7c85",
+      "bytes": 599648,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-costarica-hangar.glb": {
+      "sha256": "2ac74c3b09d108fd941bee3f684cdd0131964cc4bfa69c138c39cddd87506b11",
+      "bytes": 1062468,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-costarica-house.glb": {
+      "sha256": "270a874b1f1ba13cfa824a17426b3b3f78aaa67f160d96d10aaa9711306d2ea9",
+      "bytes": 504088,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-costarica-shipyard.glb": {
+      "sha256": "a85e586a33719034eae878d6cfbd36dbe20327ae4854e8b52eaa48e1a0b2e819",
+      "bytes": 591676,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-costarica-shop.glb": {
+      "sha256": "f01fa307d7a5367680922909ea75de1f1a5e681c111549eedb4736dc6d012052",
+      "bytes": 557044,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-costarica-sign.glb": {
+      "sha256": "e7ce195af3d438dc2b3999503aef1d59c1112f157377836e01eec8d15c64acb3",
+      "bytes": 46992,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-cuba-barn.glb": {
+      "sha256": "158d9abf18650007d48de0efecb0b29a0261b9fb759c15935ef7d2106da749c1",
+      "bytes": 402508,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-cuba-hangar.glb": {
+      "sha256": "8624b9f9f4aa6206d68eda5ccc02eb7f1e33fcaaab9634e7c3d6eaa03eed9404",
+      "bytes": 1012384,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-cuba-house.glb": {
+      "sha256": "6dc4a6ed9296bdefdf7f8594f1393818d65f623e9d6213583c161ef2aee83f76",
+      "bytes": 673728,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-cuba-shipyard.glb": {
+      "sha256": "c609a67829d3b3e9901ad129df4556b63685cd60c49d3ef51fea0bdd8ef3453d",
+      "bytes": 417008,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-cuba-shop.glb": {
+      "sha256": "5110737bd3e702bb72aaa6c3de796f68f2de4a2f6b39f2836585322fcd7724cd",
+      "bytes": 615576,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-cuba-sign.glb": {
+      "sha256": "6e58e26c5bcf9135b9c623ad2411b6f5ce266a82c97cc1396a81cb2d06023a00",
+      "bytes": 49400,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-denmark-barn.glb": {
+      "sha256": "d489aff5c1f772ed3564dc57f248be11d40301c1dffbf6d92504a12148abb6e3",
+      "bytes": 379800,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-denmark-hangar.glb": {
+      "sha256": "825b9a0c6919eb89abc4b4c9e09624fe69e75a129437dc0e35aa7e4d2bc9869f",
+      "bytes": 656124,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-denmark-house.glb": {
+      "sha256": "6c1056320712c988b07ef0fe1ee47a89429f36a0863f30b8f6b57b7686d897a5",
+      "bytes": 590156,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-denmark-shipyard.glb": {
+      "sha256": "a952e92b155bc518927062fffaf3f75ce4dd393400eaf2b9a1f06e84f19a19c3",
+      "bytes": 619796,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-denmark-shop.glb": {
+      "sha256": "b99573615774abd9b59e3f4a659db18e2c34493e9cd2e519d76a4515d098a066",
+      "bytes": 490028,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-denmark-sign.glb": {
+      "sha256": "5ca2f8dbe5599c9ccec0e3ce9af8f3c5c009ed30a3da4bd7d3f76dfdcfd245d6",
+      "bytes": 40616,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-ethiopia-barn.glb": {
+      "sha256": "abc7d76f874879bf7074bdb9270493cc6dfb12e60ba04fdf68c483579ae8d9ff",
+      "bytes": 320868,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-ethiopia-hangar.glb": {
+      "sha256": "095f2a72eb17ff36e9ec82c6ba4b9322c8204f471f2b33845a8cf7fbb22e9f00",
+      "bytes": 572016,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-ethiopia-house.glb": {
+      "sha256": "9127fc12e4e4ef2aaca421883f3e97fc8944c3a8e0c24ded6d6e7cfdfcc15355",
+      "bytes": 307796,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-ethiopia-shipyard.glb": {
+      "sha256": "e3b3b71d7b5c2631ba6d043cb83aba4ac4fe7a96d3fc8e51522a621a1ae71c64",
+      "bytes": 534596,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-ethiopia-shop.glb": {
+      "sha256": "4c3d88feee61d300daa22fa48937614014d4199ad0984d1d0524e8b9fc88f621",
+      "bytes": 383804,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-ethiopia-sign.glb": {
+      "sha256": "ca6aded920c7991f4000c32e29c1e6e5b3b976a2e67cc9608964e4d451acfa11",
+      "bytes": 44184,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-fiji-barn.glb": {
+      "sha256": "010bcf990578a70e61a0632e47c8a2860c838589eaf5cdc86652dca5a23b573a",
+      "bytes": 366820,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-fiji-hangar.glb": {
+      "sha256": "e89bc1c61743fbbbe901dba78cf2c8f0fb745da64afc996d38ebb25bca02908d",
+      "bytes": 715068,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-fiji-house.glb": {
+      "sha256": "a80b4a40b539c46673840355e40d837ec0a60c3f0b868042c86c722ca8bb1f8c",
+      "bytes": 279380,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-fiji-shipyard.glb": {
+      "sha256": "55f3ea4b46cf650046ae31aa0b352c103886e2ac2fb97b35d7d9cb9bda2844f8",
+      "bytes": 580672,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-fiji-shop.glb": {
+      "sha256": "425891bb57c00c4527fac0a490ce6d36fc377b2b333af995ae8d95689e8fe413",
+      "bytes": 409336,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-fiji-sign.glb": {
+      "sha256": "0f512688292471c8a5bfc0a6b9dc55f502e97e8c9158ac8a88a0a97aa7276c43",
+      "bytes": 43892,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-finland-barn.glb": {
+      "sha256": "1ae5321fb1edfb2159e8d8edf65d123e1180922865ba942b90deb73f8889a2a8",
+      "bytes": 421340,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-finland-hangar.glb": {
+      "sha256": "00b2ea8f5a97f0fd1ce51f156b0dc49eb71a976cf7db44673f3ea84b18ab4d34",
+      "bytes": 755068,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-finland-house.glb": {
+      "sha256": "0b16eb015cf2ad1e82ccf78337e6c27d57466cff37c83d9de484633c9cf0841f",
+      "bytes": 484052,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-finland-shipyard.glb": {
+      "sha256": "9d5c6ecc605e26e0f2315f33223490136a0412b1c690afd8e3685dcf44181e62",
+      "bytes": 557844,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-finland-shop.glb": {
+      "sha256": "8a7bbe0a2806eb52cf3b256012effec7ec6cf212b8caf4a44b9f7aa0245af405",
+      "bytes": 385760,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-finland-sign.glb": {
+      "sha256": "8d70c78f283912c69b952ddb74af92b46e000e89c78aecd788cce1e5e74bb7a1",
+      "bytes": 31780,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-france-barn.glb": {
+      "sha256": "4990ed5a14c99127573447db03955956eaaab94ffea03c860cd4a48019bed718",
+      "bytes": 640688,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-france-hangar.glb": {
+      "sha256": "c3c4eb4e204abc66540c37f6e97425e45567308f3684f63d9fcb770451557526",
+      "bytes": 527036,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-france-house.glb": {
+      "sha256": "d4f61a70db211c912834ace5d40b5fb99c5294301d189b2aae487938f8e9270d",
+      "bytes": 758400,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-france-shipyard.glb": {
+      "sha256": "777cbde7e7f1b9479da8587d5cffcb63ebc9a19136d6c035e32837392d30f574",
+      "bytes": 763932,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-france-shop.glb": {
+      "sha256": "46bd6333b3ce3e7e895393eeaebf559b89627c12b451d09b2613352fef5ffc51",
+      "bytes": 669720,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-france-sign.glb": {
+      "sha256": "fa38f176b04c4e15fb5daeeb190b82aab725109be8cc858a0e63b83c6f03af9e",
+      "bytes": 41364,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-germany-barn.glb": {
+      "sha256": "bc9f9f5eaffe87a516bb5d3ff06f69b3af053d2a1aaf718182a38b6667ed1c2f",
+      "bytes": 448988,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-germany-hangar.glb": {
+      "sha256": "6a164f069f5d099db57cddd15528278e92a15651e842cda95dad6a1d536803f2",
+      "bytes": 748888,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-germany-house.glb": {
+      "sha256": "4b62d8e2f3a15f8a928eb71a3c1450117222a58dbf16c2fba2f06e96fe83bf46",
+      "bytes": 553460,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-germany-shipyard.glb": {
+      "sha256": "b7fce2837dd455a5538d272f620735697eaa2d1897f0d03c423cdbd9b46950d9",
+      "bytes": 749172,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-germany-shop.glb": {
+      "sha256": "a0d4ae869de9e7ecac498427f74f10b56345cf60ad6df8ba1fa54e5af48e584d",
+      "bytes": 718564,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-germany-sign.glb": {
+      "sha256": "7bb44fd34666e2131d6fe620f74ccef9db35e4cd31b9272d7cae695ff3959c9f",
+      "bytes": 50336,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-ghana-barn.glb": {
+      "sha256": "ad8189e93d26fe65ac6268e7376627679c1a765c55d40ae88a01e6f98d648aa3",
+      "bytes": 366356,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-ghana-hangar.glb": {
+      "sha256": "6b0a9fd062440f4073a990bc2362c5c7a88ea822c4e32630b4485aade30f254f",
+      "bytes": 646568,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-ghana-house.glb": {
+      "sha256": "c9b579b15663ce170710d3a8e22aea9e30af80cb768994a7bba6ebd4cb41aff6",
+      "bytes": 263812,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-ghana-shipyard.glb": {
+      "sha256": "e21dfceb0346ac4b23fa734b61b63280ab5a72da380f8dd07013fe1efe4f12b6",
+      "bytes": 562320,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-ghana-shop.glb": {
+      "sha256": "5e48a7586e63e29b0bb686e67a7048483cc0bbbba204cb3716ad29b2408e4dde",
+      "bytes": 323692,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-ghana-sign.glb": {
+      "sha256": "99062f355a82e1e641c8cb21cf6e7f0df3709f5dc0aaca3b951c65ef51a9b733",
+      "bytes": 37616,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-indonesia-barn.glb": {
+      "sha256": "98cece64919e10cb3da8219dd45ac92d80e0662e70a3a918e98b30f0d26544e9",
+      "bytes": 392724,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-indonesia-hangar.glb": {
+      "sha256": "c9babe610866a49cf4103e2a7bc8b8c54a761ca41556e3870ccd304591145120",
+      "bytes": 809104,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-indonesia-house.glb": {
+      "sha256": "367a578e44f10c1acd971803d0a84330e95311db91f98e396ea874b08a9a0439",
+      "bytes": 323692,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-indonesia-shipyard.glb": {
+      "sha256": "996438c51767f5c68b20f709659c59a75a2a9bdf11e378fc1f71779b023acfe9",
+      "bytes": 596896,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-indonesia-shop.glb": {
+      "sha256": "512007ffa3a330db646c879cdbb10d803e5eee4c49df597ba1d44f7c92d0a707",
+      "bytes": 401156,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-indonesia-sign.glb": {
+      "sha256": "34742c722934fe72b56ef2e70d1e8b15d5fb4849061879836504761bf643354b",
+      "bytes": 43880,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-iran-barn.glb": {
+      "sha256": "18a42ec9f4cec6519d316f4a8c86e18d5b61d4ad2b9fc06f3e98954c10c0d748",
+      "bytes": 416952,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-iran-hangar.glb": {
+      "sha256": "a2fce07c2b435cbe206f2dbe195e1413f1bc320d44c24ffc4f4a0d8f0d5b3117",
+      "bytes": 887292,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-iran-house.glb": {
+      "sha256": "2b871f7281be265603f86ab0f88d9d79e824a49522cdfe640d9b9021d29f8362",
+      "bytes": 531340,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-iran-shipyard.glb": {
+      "sha256": "bf286804df35869add352e08cdcd527188c3d2c2ba662e64dde3dcd08a1c88be",
+      "bytes": 451852,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-iran-shop.glb": {
+      "sha256": "88c856fb0ff1c73e249a71ce77c6e143b900e33f442fcde115a197772dd33306",
+      "bytes": 372144,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-iran-sign.glb": {
+      "sha256": "fc2f3720d5f009ac473810977f7f40ba18b1cf2f219e209dd9c690687eb365d5",
+      "bytes": 32656,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-kazakhstan-barn.glb": {
+      "sha256": "7a7eb864b546891694bad89313d22ac8177c9ca7864e9d8a7d2ddd93b0c1162f",
+      "bytes": 580560,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-kazakhstan-hangar.glb": {
+      "sha256": "adf23f984056c39b1218ad069d4ac17fc100b2ce9bb551a6df8db5e646a1a037",
+      "bytes": 1131748,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-kazakhstan-house.glb": {
+      "sha256": "a3d5fe618356b7686f366851e5452948b4ef4187ec29bf0135c6452157543481",
+      "bytes": 622064,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-kazakhstan-shipyard.glb": {
+      "sha256": "8d53016bef2009d921100228752a03b2b2e0e23ded498d84db19568aab5ca3bf",
+      "bytes": 645392,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-kazakhstan-shop.glb": {
+      "sha256": "f975817561beba3901225bc3cb5bb3a6627971cd6f5ee2fbc6664bc7f124f750",
+      "bytes": 568460,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-kazakhstan-sign.glb": {
+      "sha256": "aa81b115bcfe111bebabb56a508201ed49b8ce2bab4029380eaf0c4929b1e97c",
+      "bytes": 45316,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-malaysia-barn.glb": {
+      "sha256": "d00a39a494b04ea00fa60e10119d1c9f7d226e5f153363177c93d0530d18f1b5",
+      "bytes": 401500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-malaysia-hangar.glb": {
+      "sha256": "29cc634e0cf9a104b8140944df5df717c9d4188b9a6f2247701f9b7f38550b4d",
+      "bytes": 1180876,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-malaysia-house.glb": {
+      "sha256": "082d44fcdc389d7250e62329d4045256cc3b7f85f0bf9c77314f94851d46e99d",
+      "bytes": 763032,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-malaysia-shipyard.glb": {
+      "sha256": "ee775df1d4a4781a3b4b10f2d0b03f88c86c5a9ecdec4a33bb03592936689dd1",
+      "bytes": 612780,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-malaysia-shop.glb": {
+      "sha256": "8c6a749c485d5049854dadf337b8fb9190832b36a44227aa6c43f803ec65f4fd",
+      "bytes": 708556,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-malaysia-sign.glb": {
+      "sha256": "c01f51ccf0cad9ab5cd1fdc0070e991a9e7f29cd8f82868f20d05c4a4b62c410",
+      "bytes": 45944,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-mexico-barn.glb": {
+      "sha256": "d07f65b2797a5bb8bb13b29d834911785dc713f41e7b0b05f8da81cd9c40b05a",
+      "bytes": 318988,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-mexico-hangar.glb": {
+      "sha256": "b91e8ea1f86e5619fc303ecfd98ec58b5f20ccf9343758c896ef08e6bdba1e4d",
+      "bytes": 567716,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-mexico-house.glb": {
+      "sha256": "94d3bd14e28cc01460b36a521e80e41e4558eaac7622d88e43c352d22b0e4725",
+      "bytes": 304148,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-mexico-shipyard.glb": {
+      "sha256": "4b047e89363c7f896927f691446b1b66abb1ab6d4ba82963e73df600b4cf91a9",
+      "bytes": 357992,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-mexico-shop.glb": {
+      "sha256": "da44832a4763490874b4e19fe9c2fc65100b1ae83ed8e7562de656432b200644",
+      "bytes": 308788,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-mexico-sign.glb": {
+      "sha256": "9e277d8e0cd233403964bca41199d9e5b9d2f3fdac0d234622be84f1d86d8f6c",
+      "bytes": 45768,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-mongolia-barn.glb": {
+      "sha256": "8f6cc606e2c45fd3acad6b430dd344fc3776b51ea0f8e410ba17f15f7f5ff13f",
+      "bytes": 273824,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-mongolia-hangar.glb": {
+      "sha256": "81135fa1f2ac5783caece0c3121540ef771a7b6db82afe69545eb9ef15602079",
+      "bytes": 436972,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-mongolia-house.glb": {
+      "sha256": "024b187cc88e408d97ea9fc5ff258978f38935487fedb60dc03b17e0291e2c67",
+      "bytes": 161500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-mongolia-shipyard.glb": {
+      "sha256": "6cbce3deac7cb5ce70de5884be557375b163a110517b56daa965cdb1e3050fe6",
+      "bytes": 351248,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-mongolia-shop.glb": {
+      "sha256": "33e2e83e9cf41fb9bb7f69ad8bee8a40c6ce0025d4bd96a6871adb4df24ef80c",
+      "bytes": 277796,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-mongolia-sign.glb": {
+      "sha256": "cebf0f22ea02ae33b864a5b718684939c18f9fb250cff55a8160a0ccb65ea07e",
+      "bytes": 34908,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-nigeria-barn.glb": {
+      "sha256": "85b206911f3daed03985482bb790f4b4c5c7810d21a0f4c46d5643535f87eb9b",
+      "bytes": 346832,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-nigeria-hangar.glb": {
+      "sha256": "978750d837e5b23f0ff82c1cc14065ad437bc259f7c789e4f1d3df7b2638d8ba",
+      "bytes": 638500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-nigeria-house.glb": {
+      "sha256": "96c25b4153c4a06591c75bbcaa24fec735d668920e7c1f69443af6c1194fde41",
+      "bytes": 255132,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-nigeria-shipyard.glb": {
+      "sha256": "2e55fd6e1ea2a4ad5f7a8fb9e9596a9f719022206e872391944d078c49f06771",
+      "bytes": 494968,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-nigeria-shop.glb": {
+      "sha256": "6c74ea699f9e7b53a1071e80c0d024d2836f258a9df6f89ae6739a5b6b260299",
+      "bytes": 324500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-nigeria-sign.glb": {
+      "sha256": "d454e665b8e595432fbcbfa0a7e7a6a265ca2123901f1ac4e3cce29001fce4bd",
+      "bytes": 48724,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-norway-barn.glb": {
+      "sha256": "1e6495db7570472d200b4b1062d09ff0a851c66f9943c36c7422e1849b2f6e10",
+      "bytes": 517112,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-norway-hangar.glb": {
+      "sha256": "155f1f9adf14481dbc099b6335857f391e1f52eb2926216027aef29a4d927048",
+      "bytes": 913364,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-norway-house.glb": {
+      "sha256": "467301cb819e985f63b5826cf086d822f577a42543d5f56bde1e559ec40c01ed",
+      "bytes": 600204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-norway-shipyard.glb": {
+      "sha256": "4038587d159de576872a823dbb239973865d3bcae51fe6a65facde02b394c10d",
+      "bytes": 764844,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-norway-shop.glb": {
+      "sha256": "b88a94a3ead8a0861c29c62db88a18886598b20cb0e980ad13f69a64e502f480",
+      "bytes": 519416,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-norway-sign.glb": {
+      "sha256": "38fa1b6790c729119aeed1e89279d66b6ad889e5b6976f9ac1710d21fc5c0a0a",
+      "bytes": 43224,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-pakistan-barn.glb": {
+      "sha256": "ebc92646d9dd9501abaacbbe7d11c75c9c548c846c7689bee493715b5cb35b57",
+      "bytes": 391744,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-pakistan-hangar.glb": {
+      "sha256": "d375ea5701739dd91fafba8a2a3b3c2423c0fed9ec5ce5ab5b9bc01092c28d69",
+      "bytes": 869976,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-pakistan-house.glb": {
+      "sha256": "be73171870117a3006377922ec81fc510e7d348b57efa594c40dbde5dd4f3902",
+      "bytes": 557236,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-pakistan-shipyard.glb": {
+      "sha256": "0037c889b77e9ceb6517a1066e7d81c75a6bf6e34b91c2e8d6bc8fb8988595e4",
+      "bytes": 414324,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-pakistan-shop.glb": {
+      "sha256": "284e58ae37ee6244bccc7bab91a180a82c6a09f66bccf40731960f21a19f02ae",
+      "bytes": 351948,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-pakistan-sign.glb": {
+      "sha256": "82e73fa12eb77815cf21c8dc65fbab9fa2467ceb519eea0a7ef40945d27c6307",
+      "bytes": 49588,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-panama-barn.glb": {
+      "sha256": "fee0caddc8d39a80385197ed56ea09a9b9ccfff31e7fc8db481fa2e03a77d8fa",
+      "bytes": 348744,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-panama-hangar.glb": {
+      "sha256": "a3cc5aacab731d471233fd0db675ef2217661c664b6c9dbc9f3b1d08324f2ab1",
+      "bytes": 1048480,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-panama-house.glb": {
+      "sha256": "1f9b12a66bfd362489207fa48faf8c8e39006e435e5f234df9f390d436d06f50",
+      "bytes": 613296,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-panama-shipyard.glb": {
+      "sha256": "eb1483c7c0969ebaa88771728bd31145b169287c0bb22b7863760da6d2d39df5",
+      "bytes": 445168,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-panama-shop.glb": {
+      "sha256": "cd56ba649858c12c89c1354331a288293daf73e2d5c336638af5bbd3c1013ab9",
+      "bytes": 583376,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-panama-sign.glb": {
+      "sha256": "3767ddd2b1fb5756c4270eee2595367ae5903f2b40d1768497cf98a482ea79b8",
+      "bytes": 41352,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-poland-barn.glb": {
+      "sha256": "9b033b55224ed20c1283a0c955ae833c6c38471bc323fa03d8c5653caf747722",
+      "bytes": 393648,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-poland-hangar.glb": {
+      "sha256": "64a6461393ef173705ce5c7efb195c3f81090e469bead49dc7cc161208402ef6",
+      "bytes": 732632,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-poland-house.glb": {
+      "sha256": "716265bd2c987f82e4cce0b7105cf90b4230001767eb3ba4296f9fcc7d9bf113",
+      "bytes": 465780,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-poland-shipyard.glb": {
+      "sha256": "1cdcea6f1709fc468d0b4419c7c24e292a47dcd416ad986cf2857dc0e52a294d",
+      "bytes": 673060,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-poland-shop.glb": {
+      "sha256": "de1a515cf8ed6ed5e4f6ca56aab7b3b9d3d74525aa6a8014f0895763104550c8",
+      "bytes": 507516,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-poland-sign.glb": {
+      "sha256": "8c9d5583e061ec1c25e05b83cbada3dece5468aba07eba7d238b7b71a804f0f4",
+      "bytes": 50764,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-portugal-barn.glb": {
+      "sha256": "f1ebe067257790f629b12e6fee3ccd79009ce5a2815762fecd5f7a331cacc17a",
+      "bytes": 424972,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-portugal-hangar.glb": {
+      "sha256": "10000a2180467236449ee2ad8ec6adbe6a6fbbe5f97af043d7debffae64d7fdb",
+      "bytes": 901104,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-portugal-house.glb": {
+      "sha256": "2fac5a6b3b18042dddbe6eba362fc30d235188cd4775fc0a79c867e47a010191",
+      "bytes": 820752,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-portugal-shipyard.glb": {
+      "sha256": "f23452b7e51e5ec20357596be50007a643c8857f05ff9a21f466f1fbbd7d6611",
+      "bytes": 600748,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-portugal-shop.glb": {
+      "sha256": "aadbb1f10d9f5d7346ffd787efd75d7434dc315f8fed66ff1203e0e27e4943c1",
+      "bytes": 610708,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-portugal-sign.glb": {
+      "sha256": "c124359ac75e221280a71c0e6ee256aee5a3960ae3d6d804eb01bdc53a434caf",
+      "bytes": 48944,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-russia-barn.glb": {
+      "sha256": "3c23335fcbc94a047d7b0aaecf126879dc72bdf019a085f98b52cb1f84870633",
+      "bytes": 665640,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-russia-hangar.glb": {
+      "sha256": "377fd9b5d44049c0b83a46ce72aa569c7e3baf66b6b3f1b3744a6ab99f4e3137",
+      "bytes": 1135472,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-russia-house.glb": {
+      "sha256": "319bfc9559a7947a14f6c6000be816e954d5c10d7161eae3b145d66eb1a6bb9c",
+      "bytes": 684884,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-russia-shipyard.glb": {
+      "sha256": "f47c9dd76ac545e2119d4aa88d3d23a5c1742b34ea8a9ad1a665da7bbebfa1e3",
+      "bytes": 681932,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-russia-shop.glb": {
+      "sha256": "cd4a2caee8c74700794e0d2ed99230e990b9b9b3c0b859de7bbe9203b04ff6a5",
+      "bytes": 591204,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-russia-sign.glb": {
+      "sha256": "efb9e893686f3a25cbb5d4d9ded3677200184d30a6b2359f56220d853a88fdfa",
+      "bytes": 47760,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-saudi-barn.glb": {
+      "sha256": "cabeaa4fa7ef0d876303a382cac47f7120ab45830b83f8169e5d708b5282e815",
+      "bytes": 407688,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-saudi-hangar.glb": {
+      "sha256": "1bcdc1d7b2588a4597c159fdc6bb4e133576cfd3ce3e7268bf4aa542dd16f51f",
+      "bytes": 620056,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-saudi-house.glb": {
+      "sha256": "bfe7d71ac7320df8bdbead7a472a9bf5029afc431aafeaed3711b102e054c75d",
+      "bytes": 273716,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-saudi-shipyard.glb": {
+      "sha256": "ce5bf131d8f4c62622b3add175d5942bc7d06e9c65a2531a2b7e7fa3ddf86d72",
+      "bytes": 568960,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-saudi-shop.glb": {
+      "sha256": "0834dbc8686823d4d5e1d1c4f7227289e0d5b437b409e84ede8912fefed21c37",
+      "bytes": 300840,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-saudi-sign.glb": {
+      "sha256": "50ea4af3c6a6e22f6364cafc6f25a1e70061e98166455343ac5d699f364e5639",
+      "bytes": 31056,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-singapore-barn.glb": {
+      "sha256": "b4dd24ba0ec3f92fc6b8404be51525a08e3bfb93c2367da3099bbbbc1701764d",
+      "bytes": 400108,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-singapore-hangar.glb": {
+      "sha256": "930a414e6aa10ca57165510ff886e82ebeec5a78c1eafbd355dceae0c588642b",
+      "bytes": 567744,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-singapore-house.glb": {
+      "sha256": "8c72d11e9119f188d5b3a51604fcbb27ce2bef2c0dcf77d073368695d3071118",
+      "bytes": 421932,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-singapore-shipyard.glb": {
+      "sha256": "0f1b927b6ba68387ceb863b43c9f2d0b7299afe8183e777870f8c707d000a1ca",
+      "bytes": 524804,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-singapore-shop.glb": {
+      "sha256": "c36be33a362ff97c448b5e46ecce41784038d853ea13f9b7a17e3fe6b6147908",
+      "bytes": 608076,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-singapore-sign.glb": {
+      "sha256": "44fa8b45223d9132dd38b8c11bd3c80a5761d06e9e8f563f6945aad15e50205c",
+      "bytes": 43212,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-southafrica-barn.glb": {
+      "sha256": "6a9c24864c406ef85a137f8198c6d8f5d4d00f0c6603065c0c3f9785dbffed1f",
+      "bytes": 372504,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-southafrica-hangar.glb": {
+      "sha256": "706901d2ff485f75baec88012eda1e48502cf59ae18f010eff6532c3b8fe9f65",
+      "bytes": 905040,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-southafrica-house.glb": {
+      "sha256": "b82fc4c3ccbd09a9d3732c08ad6d5138e30e8063f5f9b8684bb57a4dbe6c092b",
+      "bytes": 496832,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-southafrica-shipyard.glb": {
+      "sha256": "6784022b3d94dfd903efe721ebd0104bce0d2e97cad8f266328cb17b040914b6",
+      "bytes": 501220,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-southafrica-shop.glb": {
+      "sha256": "5f0d7ecea9fb7e8725a60a7f8797a1360f8535e4c225fd4a4973cf3a12993902",
+      "bytes": 473768,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-southafrica-sign.glb": {
+      "sha256": "803f89a9dcdeaca47086684b75917de071d3ac549205b7791009c4e8665ec873",
+      "bytes": 44444,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-spain-barn.glb": {
+      "sha256": "17fb4a13f942344be47e31a2888bed1ba1b9c8bc77ad676dcd816164bb407532",
+      "bytes": 400332,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-spain-hangar.glb": {
+      "sha256": "7b8f199f32e8e3680231148609e38dbbf66d506d4262ab8e47021fdf776ba7f3",
+      "bytes": 692880,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-spain-house.glb": {
+      "sha256": "3590adb1ea8e8b27efcce1d3c3affea83fcd6e48d9fe684552418e39540c2f56",
+      "bytes": 422200,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-spain-shipyard.glb": {
+      "sha256": "75b96d0845b37a8bc7b467351b4358976ba956dfa9576cfbc3351f91ee0fcdc2",
+      "bytes": 530496,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-spain-shop.glb": {
+      "sha256": "c28b9a209b7d99bd61520cbc4dd3135efb017746e50bc207ecee06545afcabbc",
+      "bytes": 484116,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-spain-sign.glb": {
+      "sha256": "50db1311dd0213db5c343acb8677318e163484ffe66367eef80772d54ad231f3",
+      "bytes": 45500,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-srilanka-barn.glb": {
+      "sha256": "1969be00f60f03d66bf371d9d80796b043feb34a22510971e8d62749ecb10b06",
+      "bytes": 436380,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-srilanka-hangar.glb": {
+      "sha256": "25b24790cf7ac2d5113f35a5a4d210fefc7244ca8df69c9bba81b10680a302d9",
+      "bytes": 876304,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-srilanka-house.glb": {
+      "sha256": "186575f8738d86fe668b209997558903df2c7af97cbd3b91e8d3ad912ccf0d4c",
+      "bytes": 356568,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-srilanka-shipyard.glb": {
+      "sha256": "81f990ee58de2d851858b4e209f1adcacd317ecab13496a99e109ebaf0699e5c",
+      "bytes": 528644,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-srilanka-shop.glb": {
+      "sha256": "1e9741eeeec3921dcf9f6a4c73d20fd470a11fb997a2faa9a326ce628c6e30cd",
+      "bytes": 415152,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-srilanka-sign.glb": {
+      "sha256": "307414d17c42cbdab036e8f03674a6c3e05d4daa9c8b8084f978558000a90427",
+      "bytes": 43528,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-tanzania-barn.glb": {
+      "sha256": "c5e5faceb6b431c2056541c248a9e3058778136087652038155c76c8144b5441",
+      "bytes": 359448,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-tanzania-hangar.glb": {
+      "sha256": "5298f8d9aaf115555765fcd427595cea05ad23cd0d8ee7055cf3266b8f78243b",
+      "bytes": 854944,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-tanzania-house.glb": {
+      "sha256": "859e05d308e32e1c1bdab78a329b3dbc50a1f9ff81c6116bf14cc4f28df6bff4",
+      "bytes": 272720,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-tanzania-shipyard.glb": {
+      "sha256": "c477a767bbc6a88c70c1b28ce0759653da2744b0fd0264a3d849f392f04ebd8d",
+      "bytes": 468788,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-tanzania-shop.glb": {
+      "sha256": "1b712d1a45a3fef66fe5e1d59b470eb5646004b3fa0486c9f83647cf0c2477b0",
+      "bytes": 297540,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-tanzania-sign.glb": {
+      "sha256": "fa58a6b3006c69dc36bb2a27803e2b7e70da06b846f78780135a1a27652eb2fd",
+      "bytes": 44908,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-tunisia-barn.glb": {
+      "sha256": "49d7dd1e47a065704399acef4308f74c82a3ff465e5f2f989a52f69d19af10d0",
+      "bytes": 348828,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-tunisia-hangar.glb": {
+      "sha256": "18e12f7b8970000d54194c92ba5670c1afd9dd46f901c5d2e1e18e86b30e58ec",
+      "bytes": 736244,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-tunisia-house.glb": {
+      "sha256": "4b25ea69c25b651e71716a0fb76d35c2be2076ca0db601ea3f89416878b6a179",
+      "bytes": 417012,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-tunisia-shipyard.glb": {
+      "sha256": "a206a387c5d8c3f9c4f8fa1bb222598864a64df14c9a7179078d019f6a5a4f4c",
+      "bytes": 392764,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-tunisia-shop.glb": {
+      "sha256": "0c86b203ef16c7866cca5ac52adc9e7019db90f66c1fe2586d4822f3e46db289",
+      "bytes": 325316,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-tunisia-sign.glb": {
+      "sha256": "00032255aa2d881e1347bb844c956752ac62056b18cef5d3783e868f9b8a901c",
+      "bytes": 45628,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-uae-barn.glb": {
+      "sha256": "8c12a51580a8f6964ef279d646e839bf128a697a0f123d4abe3caab33cd46bc0",
+      "bytes": 391368,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-uae-hangar.glb": {
+      "sha256": "8a41cc6788fd827211e95069401a5664f01537f2dbcfee6cb51f9d453cf309e6",
+      "bytes": 840296,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-uae-house.glb": {
+      "sha256": "380984211b460ae9b0bdb79fb69819d77005b4f23a6742ce3e49ff3af50a3bc8",
+      "bytes": 385900,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-uae-shipyard.glb": {
+      "sha256": "491eaf217c74db30aa3200857ba97d8bcabbcb92b857961fde98f44235276039",
+      "bytes": 569820,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-uae-shop.glb": {
+      "sha256": "26502e14d11d3b45b5c29ac6f505ba0780ba5c22f09f9cb050b6a560e833e819",
+      "bytes": 334536,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-uae-sign.glb": {
+      "sha256": "57a3694ca70474278e442a869ab2a8cd8ff4f545c88bde6a48776ddd3c41ca28",
+      "bytes": 30056,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-uzbekistan-barn.glb": {
+      "sha256": "401a5a966bbb91561de2d6a990f50978d177305e5c56205a1981efa77bf07ec7",
+      "bytes": 446072,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-uzbekistan-hangar.glb": {
+      "sha256": "10a9f5688092f4552f5196ae69458ff573169c7890bf21079072e6e9645e9256",
+      "bytes": 930952,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-uzbekistan-house.glb": {
+      "sha256": "18179b6bf97e4856b44a776ea8f42ba256821b55e84eca2a3c43c402ef53822f",
+      "bytes": 516780,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-uzbekistan-shipyard.glb": {
+      "sha256": "7ac66667eb348a641a8a4f6bf01391716b86f997e024f3d42e79f3c19e9e9de9",
+      "bytes": 549980,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-uzbekistan-shop.glb": {
+      "sha256": "355a9fa359ad453850f559e6195dd5fccbd8c0f216e6d95ce2a6b6bfb241e358",
+      "bytes": 475756,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
+    },
+    "clay-uzbekistan-sign.glb": {
+      "sha256": "21d21ac997d3741d3c5d83d4d90aa91219bd7d3a1a328ead57734cd3fc6b3978",
+      "bytes": 28960,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-village/v001/README.md",
+        "commit": "8eb5f911fd2b77bb109ddc31d2fc02f09bb009b2"
+      }
     }
   }
 }
