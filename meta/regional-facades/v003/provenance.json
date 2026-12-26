@@ -60,6 +60,106 @@
         "record": "assets/models/buildings/clay-works/v001/README.md",
         "commit": "7ca8e1cedca38ef98538d715d1c11e780ab5c447"
       }
+    },
+    "swissclay-chalet.glb": {
+      "sha256": "273c1d81f50d0aa093ff6c7fa61b56d80e8e9294dfdb192f3c26d177a7ef5f34",
+      "bytes": 990200,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-alpine/v001/README.md",
+        "commit": "65bac9a13b2121ea422c46c92331f3f5867dddce"
+      }
+    },
+    "swissclay-shop.glb": {
+      "sha256": "737553b1e91cba06f80da2b9cd5db799fa95f5cf3eef6c8b7549d73f9aea3de1",
+      "bytes": 918876,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-alpine/v001/README.md",
+        "commit": "65bac9a13b2121ea422c46c92331f3f5867dddce"
+      }
+    },
+    "swissclay-sign.glb": {
+      "sha256": "4dc1266936bc6383356bfce4359533596f36d5813202f5ea6b717e1f490a82db",
+      "bytes": 58040,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-alpine/v001/README.md",
+        "commit": "65bac9a13b2121ea422c46c92331f3f5867dddce"
+      }
+    },
+    "swissclay-barn.glb": {
+      "sha256": "2d991fb833c9feaec74ed65f232c3a77220294b93db5a0661d0a36302df99a7b",
+      "bytes": 739320,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-alpine/v001/README.md",
+        "commit": "65bac9a13b2121ea422c46c92331f3f5867dddce"
+      }
+    },
+    "swissclay-hangar.glb": {
+      "sha256": "3409edbf4a3511e0f50cb77b1433747d96a4d04d58a5b7d01ed7d33f247bff8c",
+      "bytes": 1405664,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-alpine/v001/README.md",
+        "commit": "65bac9a13b2121ea422c46c92331f3f5867dddce"
+      }
+    },
+    "swissclay-shipyard.glb": {
+      "sha256": "533a6be4a519ad9228c780b6c853a03375b7155b9a1dfbb9364d03cb618db952",
+      "bytes": 1104036,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-alpine/v001/README.md",
+        "commit": "65bac9a13b2121ea422c46c92331f3f5867dddce"
+      }
+    },
+    "swissclay-woodpile.glb": {
+      "sha256": "d86a983559576186d3a2a9e6e5e068fbd3b386124a37ddb635b4d26ffaa581e3",
+      "bytes": 86784,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-alpine/v001/README.md",
+        "commit": "65bac9a13b2121ea422c46c92331f3f5867dddce"
+      }
+    },
+    "swissclay-bells.glb": {
+      "sha256": "f7f55b4b4ae6efa7e4ded4462b21a7fe9a90e08b706bcd940316a5df4424e26f",
+      "bytes": 18424,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-alpine/v001/README.md",
+        "commit": "65bac9a13b2121ea422c46c92331f3f5867dddce"
+      }
+    },
+    "swissclay-churns.glb": {
+      "sha256": "968f48511d8652b1019fd86d5903d0e33bcd63efada3e92ae0368441b96d7725",
+      "bytes": 44884,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-alpine/v001/README.md",
+        "commit": "65bac9a13b2121ea422c46c92331f3f5867dddce"
+      }
+    },
+    "swissclay-trough.glb": {
+      "sha256": "5ead125d20e7ed6a4fab30537cad6a24a5b7fb577cb577f671d7e662b73d882a",
+      "bytes": 23216,
+      "license": "own",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/buildings/clay-alpine/v001/README.md",
+        "commit": "65bac9a13b2121ea422c46c92331f3f5867dddce"
+      }
     }
   }
 }
