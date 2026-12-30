@@ -8,7 +8,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/arch-fiend/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "archer.glb": {
@@ -18,7 +18,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/archer/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "archimechi.glb": {
@@ -28,37 +28,37 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/archimechi/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "ares-dragoon-mounted.glb": {
-      "sha256": "2fd7ca309a3ef7deafe19764c61cd79ca022b55db65fcd26288088f34de389c3",
-      "bytes": 1923792,
+      "sha256": "56d32d626912b909eb87091b558667e4a2dce530fff74bbe4cb697c20a9f6723",
+      "bytes": 2330872,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/ares-dragoon/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "record": "assets/models/characters/full/ares-dragoon/v002",
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "ares-paladin-mounted.glb": {
-      "sha256": "adc356f3200cdc0b58c0ab645e1e9add44486f5aa085229ea86717b753eeef71",
-      "bytes": 1951396,
+      "sha256": "496fd7595134a6862596cfbf6f31c1d26dc8a28d50530c511df39bba4fee3e41",
+      "bytes": 2342664,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/ares-paladin/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "record": "assets/models/characters/full/ares-paladin/v002",
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "ares.glb": {
-      "sha256": "c4aa17f18a9a2d5a964e9b13fd5811894371ecefedd9cb1b47d909e3d125dcdc",
-      "bytes": 1379128,
+      "sha256": "cf8f28e39dd5298ed6e1c83f9e7f2e9aff0ad60982bc2ad202b06105b5129029",
+      "bytes": 1791492,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/ares/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "record": "assets/models/characters/full/ares/v003",
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-archer.glb": {
@@ -68,7 +68,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter6-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-archimechi.glb": {
@@ -78,7 +78,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter25-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-ares-dragoon.glb": {
@@ -88,7 +88,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-ares-paladin.glb": {
@@ -98,7 +98,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-ares.glb": {
@@ -108,7 +108,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter1-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-beastman-boss.glb": {
@@ -118,7 +118,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter4-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-beastman.glb": {
@@ -128,7 +128,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter4-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-berserker.glb": {
@@ -138,7 +138,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter15-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-canaan.glb": {
@@ -148,7 +148,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter10-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-catarina.glb": {
@@ -158,7 +158,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter5-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-cavalry.glb": {
@@ -168,7 +168,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter5-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-charger.glb": {
@@ -178,7 +178,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter6-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-cycline.glb": {
@@ -188,7 +188,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter15-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-dark-assassin.glb": {
@@ -198,7 +198,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter20-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-dark-gunner.glb": {
@@ -208,7 +208,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter10-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-dark-knight.glb": {
@@ -218,7 +218,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter17-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-dark-mage.glb": {
@@ -228,7 +228,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter10-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-dark-priest.glb": {
@@ -238,7 +238,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter4-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-dark-warrior.glb": {
@@ -248,7 +248,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter10-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-dragon-knight.glb": {
@@ -258,7 +258,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter24-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-dragonkin-warrior.glb": {
@@ -268,7 +268,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter24-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-dragonkin.glb": {
@@ -278,7 +278,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter25-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-elf.glb": {
@@ -288,7 +288,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter13-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-elite.glb": {
@@ -298,7 +298,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter3-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-faker-sniper.glb": {
@@ -308,7 +308,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-faker.glb": {
@@ -318,7 +318,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter6-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-guard.glb": {
@@ -328,7 +328,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter1-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-hano-crusader.glb": {
@@ -338,7 +338,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-hano-warlord.glb": {
@@ -348,7 +348,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-hano.glb": {
@@ -358,7 +358,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter1-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-hawater-crusader.glb": {
@@ -368,7 +368,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-hawater-warlord.glb": {
@@ -378,7 +378,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-hawater.glb": {
@@ -388,7 +388,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter1-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-hell-warrior.glb": {
@@ -398,7 +398,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter25-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-high-priest.glb": {
@@ -408,7 +408,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter18-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-hiolf.glb": {
@@ -418,7 +418,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter21-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-ironclad.glb": {
@@ -428,7 +428,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter8-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-karas.glb": {
@@ -438,7 +438,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter17-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-kerry-fighter.glb": {
@@ -448,7 +448,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-kerry.glb": {
@@ -458,7 +458,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter7-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-kyle.glb": {
@@ -468,7 +468,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter1-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-lancelot.glb": {
@@ -478,7 +478,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter18-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-leopard.glb": {
@@ -488,7 +488,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter15-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-lonka.glb": {
@@ -498,7 +498,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter15-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-mage.glb": {
@@ -508,7 +508,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter4-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-marin-bishop.glb": {
@@ -518,7 +518,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-marin.glb": {
@@ -528,7 +528,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter5-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-maul.glb": {
@@ -538,7 +538,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter21-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-mech-captain.glb": {
@@ -548,7 +548,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter23-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-mech-gunner.glb": {
@@ -558,7 +558,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter23-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-mech-soldier.glb": {
@@ -568,7 +568,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter23-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-mercenary.glb": {
@@ -578,7 +578,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter6-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-mia-dragonsword.glb": {
@@ -588,7 +588,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-mia.glb": {
@@ -598,7 +598,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter12-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-mitty.glb": {
@@ -608,7 +608,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter16-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-ninja.glb": {
@@ -618,7 +618,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter16-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-panarosia.glb": {
@@ -628,7 +628,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter19-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-priest.glb": {
@@ -638,7 +638,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter4-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-ratter-dragoon.glb": {
@@ -648,7 +648,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-ratter-paladin.glb": {
@@ -658,7 +658,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-ratter.glb": {
@@ -668,7 +668,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter6-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-rollen.glb": {
@@ -678,7 +678,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter21-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-rona-dragoon.glb": {
@@ -688,7 +688,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-rona-paladin.glb": {
@@ -698,7 +698,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-rona.glb": {
@@ -708,7 +708,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter8-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-roteman.glb": {
@@ -718,7 +718,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter23-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-royal-cavalry.glb": {
@@ -728,7 +728,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter5-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-saen-archmage.glb": {
@@ -738,7 +738,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-saen.glb": {
@@ -748,7 +748,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter11-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-sandiras.glb": {
@@ -758,7 +758,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter25-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-sara.glb": {
@@ -768,7 +768,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter22-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-saul-blademaster.glb": {
@@ -778,7 +778,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-saul-hero.glb": {
@@ -788,7 +788,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-saul.glb": {
@@ -798,7 +798,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter1-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-shadow.glb": {
@@ -808,7 +808,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter20-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-shaman.glb": {
@@ -818,7 +818,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter18-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-sniper.glb": {
@@ -828,7 +828,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter18-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-soldier.glb": {
@@ -838,7 +838,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter3-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-sophia-bishop.glb": {
@@ -848,7 +848,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-sophia.glb": {
@@ -858,7 +858,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter10-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-syria-sniper.glb": {
@@ -868,7 +868,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-syria.glb": {
@@ -878,7 +878,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter2-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-thief-boss.glb": {
@@ -888,7 +888,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter1-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-thief.glb": {
@@ -898,7 +898,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter1-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-tino-blademaster.glb": {
@@ -908,7 +908,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-tino.glb": {
@@ -918,7 +918,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter3-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-wina.glb": {
@@ -928,7 +928,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter18-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-wind-demon.glb": {
@@ -938,7 +938,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter22-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-yuni-archmage.glb": {
@@ -948,7 +948,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-yuni-summoner.glb": {
@@ -958,7 +958,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "arms-yuni.glb": {
@@ -968,7 +968,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/chapter1-arms/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "bastion.glb": {
@@ -978,7 +978,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-bastion/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "beastman-boss.glb": {
@@ -988,7 +988,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/beastman-boss/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "beastman.glb": {
@@ -998,7 +998,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/beastman/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "berserker.glb": {
@@ -1008,7 +1008,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/berserker/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "brawler.glb": {
@@ -1018,7 +1018,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/brawler/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "bridge.glb": {
@@ -1028,7 +1028,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-bridge/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "bridges.glb": {
@@ -1038,7 +1038,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-bridge/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "camp.glb": {
@@ -1048,7 +1048,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-camp/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "canaan.glb": {
@@ -1058,7 +1058,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/canaan/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "catarina.glb": {
@@ -1068,7 +1068,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/catarina/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "cavalry.glb": {
@@ -1078,7 +1078,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/cavalry/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "cave.glb": {
@@ -1088,7 +1088,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-cave/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "charger.glb": {
@@ -1098,7 +1098,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/charger/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "conduit.glb": {
@@ -1108,7 +1108,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-conduit/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "core.glb": {
@@ -1118,7 +1118,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-core/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "crags.glb": {
@@ -1128,7 +1128,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-crags/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "cycline-champion.glb": {
@@ -1138,7 +1138,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/cycline-champion/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "cycline-fighter.glb": {
@@ -1148,7 +1148,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/cycline-fighter/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "cycline.glb": {
@@ -1158,7 +1158,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/cycline/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dark-assassin.glb": {
@@ -1168,7 +1168,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dark-assassin/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dark-brawler.glb": {
@@ -1178,7 +1178,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dark-brawler/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dark-dragon.glb": {
@@ -1188,7 +1188,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dark-dragon/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dark-gunner.glb": {
@@ -1198,7 +1198,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dark-gunner/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dark-knight.glb": {
@@ -1208,7 +1208,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dark-knight/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dark-mage.glb": {
@@ -1218,7 +1218,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dark-mage/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dark-priest.glb": {
@@ -1228,7 +1228,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dark-priest/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dark-warrior.glb": {
@@ -1238,7 +1238,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dark-warrior/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "darkus.glb": {
@@ -1248,7 +1248,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/darkus/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "demon.glb": {
@@ -1258,7 +1258,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/demon/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dragon-knight-mounted.glb": {
@@ -1268,7 +1268,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dragon-knight/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dragon-knight.glb": {
@@ -1278,7 +1278,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dragon-knight/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dragon.glb": {
@@ -1288,7 +1288,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/animals/fd2-dragon/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dragonkin-mage.glb": {
@@ -1298,7 +1298,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dragonkin-mage/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dragonkin-warrior.glb": {
@@ -1308,7 +1308,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dragonkin-warrior/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "dragonkin.glb": {
@@ -1318,7 +1318,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dragonkin/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "earth-demon.glb": {
@@ -1328,7 +1328,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/earth-demon/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "elf.glb": {
@@ -1338,7 +1338,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/elf/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "elite.glb": {
@@ -1348,7 +1348,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/elite/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "faker-sniper.glb": {
@@ -1358,7 +1358,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/faker-sniper/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "faker.glb": {
@@ -1368,7 +1368,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/faker/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "fiend.glb": {
@@ -1378,7 +1378,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/fiend/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "fire-demon.glb": {
@@ -1388,7 +1388,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/fire-demon/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "fire-dragon-29.glb": {
@@ -1398,7 +1398,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dark-dragon/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "fire-dragon.glb": {
@@ -1408,7 +1408,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/fire-dragon/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "flame-dragon.glb": {
@@ -1418,7 +1418,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/flame-dragon/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "flyrock.glb": {
@@ -1428,7 +1428,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-flyrock/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "gorge.glb": {
@@ -1438,7 +1438,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-gorge/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "grove.glb": {
@@ -1448,7 +1448,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-grove/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "guard.glb": {
@@ -1458,7 +1458,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/guard/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "hano-crusader.glb": {
@@ -1468,7 +1468,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/hano-crusader/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "hano-warlord.glb": {
@@ -1478,7 +1478,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/hano-warlord/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "hano.glb": {
@@ -1488,7 +1488,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/hano/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "harbour.glb": {
@@ -1498,7 +1498,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-harbour/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "hawater-crusader.glb": {
@@ -1508,7 +1508,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/hawater-crusader/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "hawater-warlord.glb": {
@@ -1518,7 +1518,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/hawater-warlord/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "hawater.glb": {
@@ -1528,7 +1528,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/hawater/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "hell-warrior.glb": {
@@ -1538,7 +1538,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/hell-warrior/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "high-priest.glb": {
@@ -1548,7 +1548,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/high-priest/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "hiolf.glb": {
@@ -1558,7 +1558,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/hiolf/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "horse-ares-paladin.glb": {
@@ -1568,7 +1568,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/animals/fd2-horse/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "horse-lancelot.glb": {
@@ -1578,7 +1578,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/animals/fd2-horse/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "horse-ratter-paladin.glb": {
@@ -1588,7 +1588,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/animals/fd2-horse/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "horse-rona-paladin.glb": {
@@ -1598,7 +1598,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/animals/fd2-horse/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "ice.glb": {
@@ -1608,7 +1608,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-ice/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "ironclad.glb": {
@@ -1618,7 +1618,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/ironclad/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "isle.glb": {
@@ -1628,7 +1628,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-isle/v003",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "karas.glb": {
@@ -1638,7 +1638,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/karas/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "karis.glb": {
@@ -1648,7 +1648,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/karis/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "kerry-fighter.glb": {
@@ -1658,7 +1658,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/kerry-fighter/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "kerry.glb": {
@@ -1668,7 +1668,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/kerry/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "king.glb": {
@@ -1678,7 +1678,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/king/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "kyle.glb": {
@@ -1688,7 +1688,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/kyle/v003",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "lancelot-mounted.glb": {
@@ -1698,7 +1698,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/lancelot/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "lancelot.glb": {
@@ -1708,7 +1708,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/lancelot/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "leopard.glb": {
@@ -1718,7 +1718,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/leopard/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "loder.glb": {
@@ -1728,7 +1728,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-loder/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "lonka.glb": {
@@ -1738,7 +1738,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/lonka/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "lotia.glb": {
@@ -1748,7 +1748,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-lotia/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "mage.glb": {
@@ -1758,7 +1758,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/mage/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "magma.glb": {
@@ -1768,7 +1768,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-magma/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "marin-bishop.glb": {
@@ -1778,7 +1778,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/marin-bishop/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "marin.glb": {
@@ -1788,7 +1788,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/marin/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "maul.glb": {
@@ -1798,7 +1798,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/maul/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "mech-assault.glb": {
@@ -1808,7 +1808,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/mech-assault/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "mech-captain.glb": {
@@ -1818,7 +1818,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/mech-captain/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "mech-guard.glb": {
@@ -1828,7 +1828,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/mech-guard/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "mech-gunner.glb": {
@@ -1838,7 +1838,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/mech-gunner/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "mech-soldier.glb": {
@@ -1848,7 +1848,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/mech-soldier/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "mech-turret.glb": {
@@ -1858,7 +1858,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/mech-turret/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "mercenary.glb": {
@@ -1868,7 +1868,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/mercenary/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "mia-dragonsword.glb": {
@@ -1878,7 +1878,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/mia-dragonsword/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "mia.glb": {
@@ -1888,7 +1888,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/mia/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "mire.glb": {
@@ -1898,7 +1898,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-mire/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "mitty.glb": {
@@ -1908,7 +1908,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/mitty/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "ninja.glb": {
@@ -1918,7 +1918,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/ninja/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "palace.glb": {
@@ -1928,7 +1928,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-palace/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "panarosia.glb": {
@@ -1938,7 +1938,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/panarosia/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "priest.glb": {
@@ -1948,7 +1948,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/priest/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "queen.glb": {
@@ -1958,7 +1958,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/queen/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "ratter-dragoon-mounted.glb": {
@@ -1968,7 +1968,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/ratter-dragoon/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "ratter-paladin-mounted.glb": {
@@ -1978,7 +1978,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/ratter-paladin/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "ratter.glb": {
@@ -1988,7 +1988,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/ratter/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "ride-dragon.glb": {
@@ -1998,7 +1998,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/animals/fd2-dragon/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "ride-horse.glb": {
@@ -2008,7 +2008,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/animals/fd2-horse/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "rollen.glb": {
@@ -2018,7 +2018,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/rollen/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "rona-dragoon-mounted.glb": {
@@ -2028,7 +2028,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/rona-dragoon/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "rona-paladin-mounted.glb": {
@@ -2038,7 +2038,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/rona-paladin/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "rona.glb": {
@@ -2048,7 +2048,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/rona/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "roteman.glb": {
@@ -2058,7 +2058,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/roteman/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "royal-cavalry.glb": {
@@ -2068,7 +2068,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/royal-cavalry/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "saen-archmage.glb": {
@@ -2078,7 +2078,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/saen-archmage/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "saen.glb": {
@@ -2088,7 +2088,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/saen/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "sanctum.glb": {
@@ -2098,7 +2098,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-sanctum/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "sandiras.glb": {
@@ -2108,7 +2108,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/sandiras/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "sara-mounted.glb": {
@@ -2118,7 +2118,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/sara/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "sara-village.glb": {
@@ -2128,7 +2128,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-sara/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "sara.glb": {
@@ -2138,37 +2138,37 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/sara/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "saul-blademaster.glb": {
-      "sha256": "b41b97fa45e0b5d3af85ebd76d8465810b6e326e596ddc8b3ea8bf178778dbe8",
-      "bytes": 1770292,
+      "sha256": "9477efa2cb5f549a8251b90c8bb10ac92d511ad0788d3c705425ecaefb82cd0d",
+      "bytes": 2378388,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/saul-blademaster/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "record": "assets/models/characters/full/saul-blademaster/v002",
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "saul-hero.glb": {
-      "sha256": "dae9a6a3217543bc69692e7b2ac803017b4acc2e7e9d27d3caa8b5d98aa17e2b",
-      "bytes": 1971372,
+      "sha256": "3776003dd75d52a70e9f987eb7769b8713c627f3b9daf0725c70605525727894",
+      "bytes": 2520396,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/saul-hero/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "record": "assets/models/characters/full/saul-hero/v002",
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "saul.glb": {
-      "sha256": "5d6e676b7322af9d7b7815a6404407247db27f823f90daa3fcb803e376a0ca47",
-      "bytes": 1439340,
+      "sha256": "3a6205cbae87513f23d51cb2972aa2e8693b2e26132d34da29731a5528ddc714",
+      "bytes": 1817012,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/saul/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "record": "assets/models/characters/full/saul/v003",
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "shadow.glb": {
@@ -2178,7 +2178,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/shadow/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "shaman.glb": {
@@ -2188,7 +2188,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/shaman/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "shrine.glb": {
@@ -2198,7 +2198,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-shrine/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "skyrock.glb": {
@@ -2208,7 +2208,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-skyrock/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "sniper.glb": {
@@ -2218,7 +2218,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/sniper/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "soldier.glb": {
@@ -2228,7 +2228,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/soldier/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "sophia-bishop.glb": {
@@ -2238,7 +2238,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/sophia-bishop/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "sophia.glb": {
@@ -2248,7 +2248,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/sophia/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "stele.glb": {
@@ -2258,7 +2258,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-stele/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "syria-sniper.glb": {
@@ -2268,7 +2268,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/syria-sniper/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "syria.glb": {
@@ -2278,7 +2278,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/syria/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "thief-boss.glb": {
@@ -2288,7 +2288,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/thief-boss/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "thief.glb": {
@@ -2298,7 +2298,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/thief/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "thunder-dragon.glb": {
@@ -2308,7 +2308,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/dark-dragon/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "tino-blademaster.glb": {
@@ -2318,7 +2318,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/tino-blademaster/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "tino.glb": {
@@ -2328,7 +2328,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/tino/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "title-castle.glb": {
@@ -2338,7 +2338,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/title-set/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "title-seal.glb": {
@@ -2348,7 +2348,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/props/fd2/title-set/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "tower.glb": {
@@ -2358,7 +2358,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-tower/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "townsman.glb": {
@@ -2368,7 +2368,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/townsman/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "townswoman.glb": {
@@ -2378,7 +2378,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/townswoman/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "void-demon.glb": {
@@ -2388,7 +2388,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/void-demon/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "water-demon.glb": {
@@ -2398,7 +2398,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/water-demon/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "water.glb": {
@@ -2408,7 +2408,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/water/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "wina.glb": {
@@ -2418,7 +2418,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/wina/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "wind-demon.glb": {
@@ -2428,7 +2428,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/wind-demon/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "wreck.glb": {
@@ -2438,7 +2438,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/environment/fd2-wreck/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "yuni-archmage.glb": {
@@ -2448,7 +2448,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/yuni-archmage/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "yuni-summoner.glb": {
@@ -2458,7 +2458,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/yuni-summoner/v001",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     },
     "yuni.glb": {
@@ -2468,7 +2468,7 @@
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/yuni/v002",
-        "commit": "7b6061b1a9419982f63916892e66fd297a7b2b1d"
+        "commit": "86766ae564f5a580649bbdc51b6b4c872554dc49"
       }
     }
   }
