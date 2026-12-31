@@ -662,13 +662,12 @@
       }
     },
     "arms-ratter.glb": {
-      "sha256": "9bd3630366b98de678cd4dc0e61c484e5a17283889293c4f222ba3b9f908d6ef",
-      "bytes": 53428,
+      "sha256": "fe92ca499934c186f6d7c2d79fd7e3a72c98404bf0edbc4eccd53f349cd0e4a9",
+      "bytes": 76780,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/props/fd2/chapter6-arms/v001",
-        "commit": "766ac0a5968e9a4e0e7f165c92b4816a3c87a1c5"
+        "record": "assets/models/props/fd2/chapter6-arms/v002"
       }
     },
     "arms-rollen.glb": {
