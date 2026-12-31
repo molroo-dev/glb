@@ -92,13 +92,12 @@
       }
     },
     "arms-ares-paladin.glb": {
-      "sha256": "e8fbb9061785f7b132eeb5f2179e97cea70c4dcb1682bd9a309e337c8f2e94fd",
-      "bytes": 66916,
+      "sha256": "ade37aa40d1eef55d6c5ab09ddb1df5294d79a69080f8542998376fa66818f3b",
+      "bytes": 96048,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/props/fd2/promoted-arms/v001",
-        "commit": "766ac0a5968e9a4e0e7f165c92b4816a3c87a1c5"
+        "record": "assets/models/props/fd2/promoted-arms/v002"
       }
     },
     "arms-ares.glb": {
@@ -332,23 +331,21 @@
       }
     },
     "arms-hano-crusader.glb": {
-      "sha256": "30e6b48bca55e4043c812d3dae7ce5917cae0b41a84037ae24673d0027f38f8e",
-      "bytes": 67600,
+      "sha256": "dc725f546d12cee6a247db75de833eda239f0eecc54faf9a159514d0f3606bef",
+      "bytes": 74976,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "766ac0a5968e9a4e0e7f165c92b4816a3c87a1c5"
+        "record": "assets/models/props/fd2/promoted-foot-arms/v002"
       }
     },
     "arms-hano-warlord.glb": {
-      "sha256": "61a6d04767618afd7393cba71e6b4a579a65dede655fe68ea0bd92726851f2de",
-      "bytes": 126856,
+      "sha256": "7640bfdabc4509eef223113703cab43d7ba1a89a68a378524699ca698cd7a8d7",
+      "bytes": 99980,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "766ac0a5968e9a4e0e7f165c92b4816a3c87a1c5"
+        "record": "assets/models/props/fd2/promoted-foot-arms/v002"
       }
     },
     "arms-hano.glb": {
@@ -362,23 +359,21 @@
       }
     },
     "arms-hawater-crusader.glb": {
-      "sha256": "3653737c8d3dc5d0092f6693485bc6263bbcf9f11c0cfd777f612b99650f9f9b",
-      "bytes": 213800,
+      "sha256": "74e6ddd16e3a13ab6c7572fb22f4aecb0a36eef74527b2862901fe352327ccf8",
+      "bytes": 222648,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "766ac0a5968e9a4e0e7f165c92b4816a3c87a1c5"
+        "record": "assets/models/props/fd2/promoted-foot-arms/v002"
       }
     },
     "arms-hawater-warlord.glb": {
-      "sha256": "8e3202b61e03f63580fe3d2d0a44e71d5a312dbdc5148dee9ecdf00c4faf0480",
-      "bytes": 213796,
+      "sha256": "e5fca11f7f82953d9af8dac3fe754b97c4d0b9db45a1987b89921fadf9db0225",
+      "bytes": 222644,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "766ac0a5968e9a4e0e7f165c92b4816a3c87a1c5"
+        "record": "assets/models/props/fd2/promoted-foot-arms/v002"
       }
     },
     "arms-hawater.glb": {
@@ -512,13 +507,12 @@
       }
     },
     "arms-marin-bishop.glb": {
-      "sha256": "603579b3068e56e70e02f4c3df1fbc2caf4a1853682e2bcc36a99bc5e86cb5a1",
-      "bytes": 66240,
+      "sha256": "2bd4cbcf4ccf548f3ab9919ed701b13c54a27e94ff465a608f942c300f4d4ea5",
+      "bytes": 89988,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "766ac0a5968e9a4e0e7f165c92b4816a3c87a1c5"
+        "record": "assets/models/props/fd2/promoted-foot-arms/v002"
       }
     },
     "arms-marin.glb": {
@@ -642,23 +636,21 @@
       }
     },
     "arms-ratter-dragoon.glb": {
-      "sha256": "825bf7991ff44f991f8a4afcd87e7adb1064d20b1615fa2ba0e0d9359f29c937",
-      "bytes": 109688,
+      "sha256": "6a2739ea72270b272750646f9a79f057d20499a32a1db4fb75f3114ade2f6395",
+      "bytes": 101204,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/props/fd2/promoted-arms/v001",
-        "commit": "766ac0a5968e9a4e0e7f165c92b4816a3c87a1c5"
+        "record": "assets/models/props/fd2/promoted-arms/v002"
       }
     },
     "arms-ratter-paladin.glb": {
-      "sha256": "603f00bc9e7c9a5639740c05c5b6ca3c7d093c5228d62fe90dc43c515d697aa2",
-      "bytes": 79108,
+      "sha256": "9604ebe825ad9cabbf198a69df29f2a835c154f3e92923ae5539cc47be977ec9",
+      "bytes": 99040,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/props/fd2/promoted-arms/v001",
-        "commit": "766ac0a5968e9a4e0e7f165c92b4816a3c87a1c5"
+        "record": "assets/models/props/fd2/promoted-arms/v002"
       }
     },
     "arms-ratter.glb": {
@@ -691,13 +683,12 @@
       }
     },
     "arms-rona-paladin.glb": {
-      "sha256": "ba531fb709a83923d3d20ac406617d1826915567c3a3c30427e325866a4e8597",
-      "bytes": 59516,
+      "sha256": "6da9f2447ac8a211e16ebd1f17e11e5087e3bcc897fef25c14788866295372a7",
+      "bytes": 52016,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/props/fd2/promoted-arms/v001",
-        "commit": "766ac0a5968e9a4e0e7f165c92b4816a3c87a1c5"
+        "record": "assets/models/props/fd2/promoted-arms/v002"
       }
     },
     "arms-rona.glb": {
@@ -841,13 +832,12 @@
       }
     },
     "arms-sophia-bishop.glb": {
-      "sha256": "4869395a17fed5243605f9f41097c2d520d63686637865f0529949585b503269",
-      "bytes": 80752,
+      "sha256": "ae9819e60b08ced453aebc94c6c7f5b88613dd0578a4b85473163089549e55cc",
+      "bytes": 94140,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/props/fd2/promoted-foot-arms/v001",
-        "commit": "766ac0a5968e9a4e0e7f165c92b4816a3c87a1c5"
+        "record": "assets/models/props/fd2/promoted-foot-arms/v002"
       }
     },
     "arms-sophia.glb": {
