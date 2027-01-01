@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "19a6446cf7c806f745c82c6f5486bce828f93d92b156640b499c951fe090728c",
+      "bytes": 518,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/bob-coat/v045/README.md",
+        "commit": "672c3c83ec985e87a92a0ed0a64dca3d49a9e432"
+      }
+    },
+    "bob-coat.glb": {
+      "sha256": "99bf8f2eb4c7821a79509c7d8aeaf35418a4e7c634736c490d0014f77ca758a5",
+      "bytes": 6422324,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/bob-coat/v045/README.md",
+        "commit": "672c3c83ec985e87a92a0ed0a64dca3d49a9e432"
+      }
+    },
+    "bob-coat.png": {
+      "sha256": "9f3cbf3f83902bf7d919832961d8b218012b128d02b98004db861fb0c22b94fd",
+      "bytes": 146412,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/bob-coat/v045/README.md",
+        "commit": "672c3c83ec985e87a92a0ed0a64dca3d49a9e432"
+      }
+    },
+    "boy.glb": {
+      "sha256": "8aad209b2cb5df03b77c2ebbe5f30359d86641b59fb29e759df679ab2bfda145",
+      "bytes": 4933316,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v003/README.md",
+        "commit": "d47f3cb5eed57fca89390fce20edd0de93562c21"
+      }
+    },
+    "boy.png": {
+      "sha256": "cf178e6bb9d8485c1b266a1b7bec59dd9c4e1b8a258e9f7af27b681d73c3d9eb",
+      "bytes": 123623,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/bob-coat/v045/README.md",
+        "commit": "672c3c83ec985e87a92a0ed0a64dca3d49a9e432"
+      }
+    },
+    "father.glb": {
+      "sha256": "944fee618af2efe6618b14a3648240b749ff9abb56238abf955cf1e866a676fc",
+      "bytes": 7268832,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v003/README.md",
+        "commit": "d47f3cb5eed57fca89390fce20edd0de93562c21"
+      }
+    },
+    "father.png": {
+      "sha256": "1742486968f6308fc69fda1fc1db4f3e10105443771c323484934092d1683d34",
+      "bytes": 123343,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/bob-coat/v045/README.md",
+        "commit": "672c3c83ec985e87a92a0ed0a64dca3d49a9e432"
+      }
+    },
+    "flower-hat-girl.glb": {
+      "sha256": "46ce9967d0ea8acb9f5c3a09caf4a265d4887a7af585d1f5d8150d4de81e7ee6",
+      "bytes": 5826496,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v003/README.md",
+        "commit": "d47f3cb5eed57fca89390fce20edd0de93562c21"
+      }
+    },
+    "flower-hat-girl.png": {
+      "sha256": "0e21815891b04a1da95d9cb42fbe79e529bbf5bd2927c65fe04c110a8b5c7a67",
+      "bytes": 136142,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/bob-coat/v045/README.md",
+        "commit": "672c3c83ec985e87a92a0ed0a64dca3d49a9e432"
+      }
+    },
+    "long-hair-cardigan.glb": {
+      "sha256": "498743a0de11c84b3601a805f06e9e2ce525b762a95de3cbbcca13d53f5c4680",
+      "bytes": 7535356,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v003/README.md",
+        "commit": "d47f3cb5eed57fca89390fce20edd0de93562c21"
+      }
+    },
+    "long-hair-cardigan.png": {
+      "sha256": "6c56da49c203c8ec8625e42352374de5c162952393c82cdebd7120efe4712c82",
+      "bytes": 118194,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/full/bob-coat/v045/README.md",
+        "commit": "672c3c83ec985e87a92a0ed0a64dca3d49a9e432"
+      }
+    }
+  }
+}
