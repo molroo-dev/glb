@@ -340,12 +340,13 @@
       }
     },
     "arms-hano-warlord.glb": {
-      "sha256": "7640bfdabc4509eef223113703cab43d7ba1a89a68a378524699ca698cd7a8d7",
-      "bytes": 99980,
+      "sha256": "909b91ce7d9e5742260b4aa3e940eb162791d97d306a7f376286112843acd393",
+      "bytes": 478192,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/props/fd2/promoted-foot-arms/v002"
+        "record": "assets/models/props/fd2/promoted-foot-arms/v003",
+        "commit": "1fb26a2c61823a5b48f363514dc0ad92e62132c6"
       }
     },
     "arms-hano.glb": {
