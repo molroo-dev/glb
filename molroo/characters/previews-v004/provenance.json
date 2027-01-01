@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "files": {
+    "README.md": {
+      "sha256": "cc4f298c83eae555a7099c9e23844528ce9f92f6e70ed6cde8f62b44e58ea04c",
+      "bytes": 375,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v003/README.md",
+        "commit": "d47f3cb5eed57fca89390fce20edd0de93562c21"
+      }
+    },
+    "bob-coat.png": {
+      "sha256": "af62912f55fab3ca66d0e4898ffe4549503eca3401bb740f899b5e77fcdcaad4",
+      "bytes": 146460,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v003/README.md",
+        "commit": "d47f3cb5eed57fca89390fce20edd0de93562c21"
+      }
+    },
+    "boy.png": {
+      "sha256": "bc697782113e622428c6f7d78dbbab8b6e76dbd10d0f916fa42974a111c29bb6",
+      "bytes": 123557,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v003/README.md",
+        "commit": "d47f3cb5eed57fca89390fce20edd0de93562c21"
+      }
+    },
+    "father.png": {
+      "sha256": "054cf653a95be7cef3cebaf8766539a46ef411e8feaa391e1f4c8bc769a3cfbd",
+      "bytes": 122892,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v003/README.md",
+        "commit": "d47f3cb5eed57fca89390fce20edd0de93562c21"
+      }
+    },
+    "flower-hat-girl.png": {
+      "sha256": "400d2f604075791b6a4df50c9c8ab2982b9f106bd99ce38199bf81ca1c67137c",
+      "bytes": 136201,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v003/README.md",
+        "commit": "d47f3cb5eed57fca89390fce20edd0de93562c21"
+      }
+    },
+    "long-hair-cardigan.png": {
+      "sha256": "5b8e5d3244ec6b99761b014cd5adf2f5c222cdf078331a84c3548d9a44d6a2af",
+      "bytes": 118178,
+      "license": "LicenseRef-Molroo-Characters",
+      "source": {
+        "kind": "handmade",
+        "record": "assets/models/characters/surface/v003/README.md",
+        "commit": "d47f3cb5eed57fca89390fce20edd0de93562c21"
+      }
+    }
+  }
+}
