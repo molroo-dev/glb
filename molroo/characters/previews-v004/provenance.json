@@ -12,8 +12,8 @@
       }
     },
     "bob-coat.png": {
-      "sha256": "323b40f4038f88964cef40095629a7fd7f086295587ad88cfe10b53e10a620e2",
-      "bytes": 146533,
+      "sha256": "792f0088ebbb0b490f2612941f6210c827af7d758f6c9ae9c256fe37015ee2ac",
+      "bytes": 146482,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -22,8 +22,8 @@
       }
     },
     "boy.png": {
-      "sha256": "d53d0e65c3a7a8a3ee63ae9b83b99013f54bcbae3715c2bf50145f370b9a1702",
-      "bytes": 123597,
+      "sha256": "66729cff12e8836523f5cfa81c60f6d24eb1aeb7ba0b0cf5a0b441361dec1d84",
+      "bytes": 123615,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -32,8 +32,8 @@
       }
     },
     "father.png": {
-      "sha256": "8ffd5c2250af1f4ecad849715c6c2c8d3612459549ae3e04a678a51c3a850fef",
-      "bytes": 122967,
+      "sha256": "19dcda4b0a94dc4fb8fed1569d151f24b363dc39d7de1847a03cbb2716a4bb43",
+      "bytes": 122955,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -42,8 +42,8 @@
       }
     },
     "flower-hat-girl.png": {
-      "sha256": "a5f2696db68fe9b6cefdcb15384194ec26f790b0149f0b84a0a768ed895498d2",
-      "bytes": 136311,
+      "sha256": "7c09128e7d305ba7325f332e73fc4d3ca5f8d1f220e159b9bd127a513834877c",
+      "bytes": 136260,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
@@ -52,8 +52,8 @@
       }
     },
     "long-hair-cardigan.png": {
-      "sha256": "8736b3d37c14bf5d1ce2fce0663550984481fb0734dc15024dddf84b2e4ec6c4",
-      "bytes": 118236,
+      "sha256": "3180f78a5200497a98fb83724f208198cb1f845c8eea7b0e10b9f3a9873cd46a",
+      "bytes": 118212,
       "license": "LicenseRef-Molroo-Characters",
       "source": {
         "kind": "handmade",
