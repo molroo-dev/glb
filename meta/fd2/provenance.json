@@ -2,13 +2,13 @@
   "version": 1,
   "files": {
     "arch-fiend.glb": {
-      "sha256": "3fd63327c88b18be73df05a88fd401ddb32a5096dfd18b2fb7717aba34f4faab",
-      "bytes": 1517628,
+      "sha256": "9c37a773e3a52e04eec5dd1be509181d2c5e656f368bb7a026654a3f833bbc72",
+      "bytes": 1515988,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/arch-fiend/v001",
-        "commit": "55ec3d46ee9af494e6e1fe8300a7003e0a7b6f88"
+        "record": "assets/models/characters/full/arch-fiend/v002",
+        "commit": "cbfc9c6590cf13c1027b812cb96440e61ca54a66"
       }
     },
     "archer.glb": {
