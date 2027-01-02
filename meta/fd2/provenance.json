@@ -1012,13 +1012,13 @@
       }
     },
     "brawler.glb": {
-      "sha256": "9c4101aa240608969daf06653878e9f6c860e609df1d5928cffd588b01d4204e",
-      "bytes": 1634124,
+      "sha256": "2b3eae61d508da9050e4655118a56f6c1262d0bfb59118b8c5e18a06bc06aa1d",
+      "bytes": 1620872,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/brawler/v002",
-        "commit": "55ec3d46ee9af494e6e1fe8300a7003e0a7b6f88"
+        "record": "assets/models/characters/full/brawler/v003",
+        "commit": "fba2b556288432c6f5e15655d21f9cd2abc5bcad"
       }
     },
     "bridge.glb": {
@@ -1182,13 +1182,13 @@
       }
     },
     "dark-brawler.glb": {
-      "sha256": "dae2bf5c0e28f747487b3ca930c4b38b3adb524529ddeedd25889bef50f07886",
-      "bytes": 1570392,
+      "sha256": "4bde6ca7b4b62955836078c8428394d51c50f988dd832cd79e99dc6df7ae8655",
+      "bytes": 1557416,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/dark-brawler/v002",
-        "commit": "55ec3d46ee9af494e6e1fe8300a7003e0a7b6f88"
+        "record": "assets/models/characters/full/dark-brawler/v003",
+        "commit": "fba2b556288432c6f5e15655d21f9cd2abc5bcad"
       }
     },
     "dark-dragon.glb": {
@@ -1512,13 +1512,13 @@
       }
     },
     "hawater-crusader.glb": {
-      "sha256": "b4cfb6629c853ada1b4c1c98c12ff9637883ee99a140e865376da43cd67df356",
-      "bytes": 2417296,
+      "sha256": "012bf58dd9ca78f4dbc976e6a0e52b46f99d96bf1bc184515f0f137a778cf4ee",
+      "bytes": 2380508,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/hawater-crusader/v002",
-        "commit": "55ec3d46ee9af494e6e1fe8300a7003e0a7b6f88"
+        "record": "assets/models/characters/full/hawater-crusader/v003",
+        "commit": "fba2b556288432c6f5e15655d21f9cd2abc5bcad"
       }
     },
     "hawater-warlord.glb": {
@@ -1532,13 +1532,13 @@
       }
     },
     "hawater.glb": {
-      "sha256": "142a127866ed7c862bb51126f0cbd58a4acf293be2afac407ea0a88739a30500",
-      "bytes": 1799780,
+      "sha256": "add0e7ccf6338a525d9a083045aac5f6636aae3efc28df2f34e923199a06572f",
+      "bytes": 1755048,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/hawater/v002",
-        "commit": "55ec3d46ee9af494e6e1fe8300a7003e0a7b6f88"
+        "record": "assets/models/characters/full/hawater/v003",
+        "commit": "fba2b556288432c6f5e15655d21f9cd2abc5bcad"
       }
     },
     "hell-warrior.glb": {
@@ -2182,13 +2182,13 @@
       }
     },
     "shadow.glb": {
-      "sha256": "252663f2224158924557fa51c692775ec2d0aa200020cc2c2a94342a1e12e387",
-      "bytes": 1466564,
+      "sha256": "5b3a94b918bde90736cc6d4948090fac2c41d303c4c7822d02a448213df252ef",
+      "bytes": 1473440,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/shadow/v001",
-        "commit": "55ec3d46ee9af494e6e1fe8300a7003e0a7b6f88"
+        "record": "assets/models/characters/full/shadow/v002",
+        "commit": "fba2b556288432c6f5e15655d21f9cd2abc5bcad"
       }
     },
     "shaman.glb": {
@@ -2412,13 +2412,13 @@
       }
     },
     "water-demon.glb": {
-      "sha256": "3be3ef30001b74da7f4a61d0a4e0cb166126aa74b06a98a9b55acd3814ec6647",
-      "bytes": 4102508,
+      "sha256": "668bba921cdd825692bdd47690a8cf2497721d81b6806c669e0fe15d32ef5f1a",
+      "bytes": 4266084,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/water-demon/v003",
-        "commit": "55ec3d46ee9af494e6e1fe8300a7003e0a7b6f88"
+        "record": "assets/models/characters/full/water-demon/v004",
+        "commit": "fba2b556288432c6f5e15655d21f9cd2abc5bcad"
       }
     },
     "water.glb": {
