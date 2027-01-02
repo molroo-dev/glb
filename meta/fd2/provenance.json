@@ -1442,13 +1442,13 @@
       }
     },
     "gorge.glb": {
-      "sha256": "b6f4a2927bebd939f96d673343ac9d00e584aaefbbf170d8a6448e75bbf04aeb",
-      "bytes": 10002548,
+      "sha256": "c171f0aa5efa56bf44fa9e9f01960cca7d025199fff68f6f3a7babd5e510fbcd",
+      "bytes": 12026156,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/environment/fd2-gorge/v002",
-        "commit": "55ec3d46ee9af494e6e1fe8300a7003e0a7b6f88"
+        "record": "assets/models/environment/fd2-gorge/v003",
+        "commit": "1b4119ebf66ef92dd5831cd766a3d0402ef93ed5"
       }
     },
     "grove.glb": {
