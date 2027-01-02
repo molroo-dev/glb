@@ -1142,33 +1142,33 @@
       }
     },
     "cycline-champion.glb": {
-      "sha256": "1db2f3e7b5e03d4f98e25d995914f057d05ca7a27ec3c3df4fce726191b7b473",
-      "bytes": 1600332,
+      "sha256": "931632037f597669e0e04a41c651f5c35b16557f0cd3128f23316befcf052055",
+      "bytes": 1599352,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/cycline-champion/v002",
-        "commit": "4303f8b5ef745f5bdcef69fc5a3f346111a2c693"
+        "commit": "41e09bdec6f829bba90f33a50624dcf1f6338d19"
       }
     },
     "cycline-fighter.glb": {
-      "sha256": "2b77c281142e6845807eda91dfd18b92d01815311da3ef814178f70ebe7ce4f4",
-      "bytes": 1738976,
+      "sha256": "31898f7998944bf3392839133939f08e866efbb266310bb6fa67039d34ff4c0e",
+      "bytes": 1737996,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/cycline-fighter/v002",
-        "commit": "4303f8b5ef745f5bdcef69fc5a3f346111a2c693"
+        "commit": "41e09bdec6f829bba90f33a50624dcf1f6338d19"
       }
     },
     "cycline.glb": {
-      "sha256": "2c8721dc535740f6ae03faa0819247f484b08c2899c915358e29129109a7ad9f",
-      "bytes": 1465280,
+      "sha256": "79e88a136d3bdc3e6482454497ee2d9d42e609809c4873aee240e0160ae78322",
+      "bytes": 1464292,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "assets/models/characters/full/cycline/v002",
-        "commit": "4303f8b5ef745f5bdcef69fc5a3f346111a2c693"
+        "commit": "41e09bdec6f829bba90f33a50624dcf1f6338d19"
       }
     },
     "dark-assassin.glb": {
