@@ -112,13 +112,13 @@
       }
     },
     "forge.glb": {
-      "sha256": "89cbd69677d42f4faaf0141191cbab0cd1dc3c0461e7d0f4b1943be3bc85aa29",
-      "bytes": 357636,
+      "sha256": "3b02ea92c964bf34e89f734e7082d6e042c1e07c46f844a181aaa21d2cb497bd",
+      "bytes": 328948,
       "license": "own",
       "source": {
         "kind": "handmade",
         "record": "assets/models/buildings/meta-town-rooms/v001/README.md",
-        "commit": "048cf4e4ba005b306532188907df377ff5ccbf8f"
+        "commit": "575b285fb4a1a1c3515500d97e36ae89f0f6963a"
       }
     },
     "myroom.glb": {
