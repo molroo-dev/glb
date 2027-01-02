@@ -2182,13 +2182,13 @@
       }
     },
     "shadow.glb": {
-      "sha256": "5b3a94b918bde90736cc6d4948090fac2c41d303c4c7822d02a448213df252ef",
-      "bytes": 1473440,
+      "sha256": "48f846ff90a9d33d74e0eb983f3a7e8d23510ab11e5e68c52a9aad5bf1674620",
+      "bytes": 1459912,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/shadow/v002",
-        "commit": "fba2b556288432c6f5e15655d21f9cd2abc5bcad"
+        "record": "assets/models/characters/full/shadow/v003",
+        "commit": "15d9443a9315f733be57abfa6876f8faf4ee486e"
       }
     },
     "shaman.glb": {
