@@ -1862,13 +1862,13 @@
       }
     },
     "mech-turret.glb": {
-      "sha256": "2c459df596e973eab3ce321f39813ef57c322b806d09505b5d5a03fad95eae28",
-      "bytes": 1434712,
+      "sha256": "165052dac6c67d81644973a0b2c1736bca321107c80787d69548b76c3c7fd0c4",
+      "bytes": 1445432,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/mech-turret/v001",
-        "commit": "55ec3d46ee9af494e6e1fe8300a7003e0a7b6f88"
+        "record": "assets/models/characters/full/mech-turret/v002",
+        "commit": "26d6fb9b0c1e92a62250267338487d788965ebd2"
       }
     },
     "mercenary.glb": {
