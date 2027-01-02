@@ -2062,13 +2062,13 @@
       }
     },
     "roteman.glb": {
-      "sha256": "dc32adba86a4d560ed023dbf290e124228de9a2adae05315e73c99c57d310202",
-      "bytes": 1605504,
+      "sha256": "46b58cb9a1fbdc865d59b04384d84df8c2006da29f752e9fa3d71473f71226b7",
+      "bytes": 2111132,
       "license": "own",
       "source": {
         "kind": "handmade",
-        "record": "assets/models/characters/full/roteman/v001",
-        "commit": "55ec3d46ee9af494e6e1fe8300a7003e0a7b6f88"
+        "record": "assets/models/characters/full/roteman/v002",
+        "commit": "dfebfd61d928c4a9ba7987ae1055db4890e3266a"
       }
     },
     "royal-cavalry.glb": {
